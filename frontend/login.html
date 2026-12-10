@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — AgriTrace Portal Access</title>
+  <link rel="stylesheet" href="/static/css/main.css">
+  <style>
+    .login-container {
+      max-width: 480px;
+      margin: 50px auto 60px;
+      padding: 0 20px;
+    }
+    .login-card {
+      background: #ffffff;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 36px;
+      box-shadow: var(--shadow-xl);
+    }
+    .login-header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    .login-header h2 {
+      font-size: 26px;
+      color: var(--primary-900);
+      margin-top: 10px;
+    }
+    .login-header p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+    .demo-accounts {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px dashed var(--border-subtle);
+    }
+    .demo-accounts-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 12px;
+      text-align: center;
+    }
+    .demo-buttons-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="/" class="brand-logo">
+        <div class="brand-icon">🌱</div>
+        <div class="brand-text">
+          <span class="brand-title">Agri<span>Trace</span></span>
+          <span class="brand-tagline">Secure Authentication</span>
+        </div>
+      </a>
+
+      <div class="nav-actions">
+        <a href="/public-trace.html" class="btn btn-outline btn-sm">Public Trace (No Login)</a>
+        <a href="/" class="btn btn-secondary btn-sm">Back Home</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Login Form Section -->
+  <main class="login-container">
+    <div class="login-card">
+      <div class="login-header">
+        <div class="brand-icon" style="margin: 0 auto; width: 50px; height: 50px; font-size: 26px;">🔒</div>
+        <h2>Sign In to AgriTrace</h2>
+        <p>Select your authorized role to access dashboard</p>
+      </div>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label class="form-label" for="email">Email Address</label>
+          <input type="text" id="email" class="form-control" placeholder="user@agritrace.local" required autocomplete="email">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="password">Password</label>
+          <input type="password" id="password" class="form-control" placeholder="••••••••" required autocomplete="current-password">
+        </div>
+
+        <button type="submit" id="loginBtn" class="btn btn-primary" style="width: 100%; padding: 12px; font-size: 15px; margin-top: 8px;">
+          Sign In
+        </button>
+      </form>
+
+      <!-- Development Quick Credentials Selector -->
+      <div class="demo-accounts">
+        <div class="demo-accounts-title">⚡ Quick Development Login Accounts</div>
+        <div class="demo-buttons-grid">
+          <button type="button" class="btn btn-outline btn-sm" onclick="fillCredentials('admin@agritrace.local', 'Admin@123')">
+            👑 Admin
+          </button>
+          <button type="button" class="btn btn-outline btn-sm" onclick="fillCredentials('farmer@agritrace.local', 'Farmer@123')">
+            🚜 Farmer
+          </button>
+          <button type="button" class="btn btn-outline btn-sm" onclick="fillCredentials('rider@agritrace.local', 'Rider@123')">
+            🚚 Rider 1
+          </button>
+          <button type="button" class="btn btn-outline btn-sm" onclick="fillCredentials('shopA@agritrace.local', 'Shop@123')">
+            🏪 Shop A
+          </button>
+          <button type="button" class="btn btn-outline btn-sm" onclick="fillCredentials('shopB@agritrace.local', 'Shop@123')">
+            🏪 Shop B
+          </button>
+          <button type="button" class="btn btn-outline btn-sm" onclick="fillCredentials('shopC@agritrace.local', 'Shop@123')">
+            🏪 Shop C
+          </button>
+          <button type="button" class="btn btn-outline btn-sm" onclick="fillCredentials('shopD@agritrace.local', 'Shop@123')">
+            🏪 Shop D
+          </button>
+          <button type="button" class="btn btn-outline btn-sm" onclick="fillCredentials('shopE@agritrace.local', 'Shop@123')">
+            🏪 Shop E
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/auth.js"></script>
+</body>
+</html>

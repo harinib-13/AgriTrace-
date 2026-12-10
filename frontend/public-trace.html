@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Public Trace — Certified Agricultural Retail Shops</title>
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/static/css/trace.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="/" class="brand-logo">
+        <div class="brand-icon">🌱</div>
+        <div class="brand-text">
+          <span class="brand-title">Agri<span>Trace</span></span>
+          <span class="brand-tagline">Public Storefront Explorer</span>
+        </div>
+      </a>
+
+      <div class="nav-actions">
+        <a href="/" class="btn btn-outline btn-sm">Home</a>
+        <a href="/login.html" class="btn btn-secondary btn-sm">Staff Login</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Section -->
+  <main class="container" style="padding: 48px 24px 80px;">
+    <div class="section-header" style="text-align:left; max-width:800px; margin-bottom:36px;">
+      <span class="section-tag">Consumer Transparency Portal</span>
+      <h1 class="section-title">Select a Certified Retail Shop</h1>
+      <p class="section-subtitle">
+        AgriTrace empowers consumers to verify the exact origin, harvest date, and cold-chain transport route of any agricultural produce. Choose your local retail outlet below to inspect its delivered batches.
+      </p>
+    </div>
+
+    <!-- Live Verified Shops Grid -->
+    <div id="publicShopsGrid" class="shops-grid">
+      <p>Loading certified retail shops from database...</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom" style="border:none;">
+      <div>AgriTrace Public Transparency Network • No Login Required for Consumers</div>
+      <div>Powered by Persistent SQLite Ledger</div>
+    </div>
+  </footer>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/public.js"></script>
+</body>
+</html>

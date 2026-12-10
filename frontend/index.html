@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriTrace — Farm → Shop → Customer Supply-Chain Traceability</title>
+  <link rel="stylesheet" href="/static/css/main.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="/" class="brand-logo">
+        <div class="brand-icon">🌱</div>
+        <div class="brand-text">
+          <span class="brand-title">Agri<span>Trace</span></span>
+          <span class="brand-tagline">Farm → Shop → Customer</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="/" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+        <li><a href="/public-trace.html" class="nav-link">Trace Product</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="/public-trace.html" class="btn btn-outline">Public Trace</a>
+        <a href="/login.html" class="btn btn-primary">Login Portal</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-tag">
+          <span>🛡️</span> Verified Agricultural Digital Ledger
+        </div>
+        <h1 class="hero-title">
+          From Farm to Shop.<br>
+          <span>Complete Transparency</span> at Every Step.
+        </h1>
+        <p class="hero-description">
+          AgriTrace bridges the gap between honest farmers, modern retail shops, and conscious consumers. Experience end-to-end supply chain transparency powered by real-time geolocation, smart cold-chain transit, and individual crop QR traceability.
+        </p>
+        <div class="hero-buttons">
+          <a href="/login.html" class="btn btn-primary btn-lg">Get Started</a>
+          <a href="/public-trace.html" class="btn btn-secondary btn-lg">Trace a Product (No Login)</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card-preview">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+            <span class="badge badge-fully-accepted">✓ Live Traceability Seal</span>
+            <span style="font-size:12px; font-weight:700; color:var(--text-muted);">CROP-2026-0001</span>
+          </div>
+          <img src="/static/images/tomato.png" alt="Tomato Sample Batch" style="border-radius:12px; width:100%; height:220px; object-fit:cover; margin-bottom:16px;">
+          <h3 style="font-size:22px; margin-bottom:4px;">FRESH ORGANIC TOMATO</h3>
+          <p style="font-size:13px; color:var(--text-muted); margin-bottom:16px;">Green Valley Agro Farm → Shop A (FC Road)</p>
+          <div style="display:flex; justify-content:space-between; align-items:center; padding:12px; background:var(--bg-page); border-radius:8px;">
+            <div>
+              <div style="font-size:11px; text-transform:uppercase; color:var(--text-muted);">Verified Batch</div>
+              <strong>15 KG Delivered</strong>
+            </div>
+            <a href="/trace.html?crop_id=CROP-2026-0001&shop_id=SHOP-001" class="btn btn-primary btn-sm">Explore Journey →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- How It Works Section -->
+  <section class="section" id="how-it-works" style="background:#ffffff;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Decentralized Workflow</span>
+        <h2 class="section-title">The Farm-to-Consumer Digital Journey</h2>
+        <p class="section-subtitle">Every harvest undergoes strict verification checkpoints, ensuring total integrity and preventing counterfeit produce.</p>
+      </div>
+
+      <div class="workflow-steps">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3 style="font-size:18px; margin-bottom:8px;">Crop Registration</h3>
+          <p style="font-size:13px; color:var(--text-secondary);">Farmer registers harvested batch with photo, variety, GPS coordinates, and initial harvest volume.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3 style="font-size:18px; margin-bottom:8px;">Shop Request</h3>
+          <p style="font-size:13px; color:var(--text-secondary);">Automated smart router calculates Haversine distance and dispatches offers to nearby verified retail stores.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3 style="font-size:18px; margin-bottom:8px;">Smart Transport</h3>
+          <p style="font-size:13px; color:var(--text-secondary);">First-rider-wins dispatch locks regional couriers to pickup and transfer produce under tracked cold-chain conditions.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">4</div>
+          <h3 style="font-size:18px; margin-bottom:8px;">QR Verification</h3>
+          <p style="font-size:13px; color:var(--text-secondary);">Upon retail shelf delivery, unique batch QRs are generated. Customers scan stickers for the complete origin story.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature Cards Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Core Architecture</span>
+        <h2 class="section-title">Built for Modern Agricultural Transparency</h2>
+        <p class="section-subtitle">Comprehensive capabilities for farm operations, supply logistics, and consumer trust.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🚜</div>
+          <h3>Farm Registration</h3>
+          <p>Digitize land holdings, GPS geo-boundaries, certified acreages, and farmer credential profiles with persistent audit records.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">📦</div>
+          <h3>Crop Tracking</h3>
+          <p>Automated generation of sequential identifiers (CROP-YYYY-####) with real-time balance tracking and partial quantity acceptance logic.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🏪</div>
+          <h3>Shop Management</h3>
+          <p>Multi-shop inventory management supporting partial orders (e.g. 15 KG to Shop A, 10 KG to Shop B, 5 KG to Shop C) with strict balance enforcement.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🚚</div>
+          <h3>Smart Transportation</h3>
+          <p>High-concurrency first-rider assignment prevents duplicate routes, logging live transit milestones from farm gate to retail docking bays.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">📱</div>
+          <h3>QR Traceability</h3>
+          <p>Dynamic QR generation per crop-shop allocation. High-resolution downloadable stickers and printable packaging labels.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3>Data Analytics</h3>
+          <p>Integrated data science modules for price trend forecasting, arrival volume metrics, anomaly detection, and food loss prevention indices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-title">Agri<span>Trace</span></div>
+          <p>The national standard in agricultural supply chain transparency. Connecting farm origins to consumer tables.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Public Services</h4>
+          <ul>
+            <li><a href="/public-trace.html">Explore All Shops</a></li>
+            <li><a href="/trace.html?crop_id=CROP-2026-0001&shop_id=SHOP-001">Sample Tomato Trace</a></li>
+            <li><a href="/trace.html?crop_id=CROP-2026-0002&shop_id=SHOP-001">Sample Onion Trace</a></li>
+            <li><a href="/trace.html?crop_id=CROP-2026-0003&shop_id=SHOP-001">Sample Potato Trace</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Authorized Portals</h4>
+          <ul>
+            <li><a href="/login.html">Admin Command Center</a></li>
+            <li><a href="/login.html">Farmer Portal</a></li>
+            <li><a href="/login.html">Shop Manager Portal</a></li>
+            <li><a href="/login.html">Rider Dispatch Portal</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="/docs/">Architecture Docs</a></li>
+            <li><a href="/docs/">REST API Reference</a></li>
+            <li><a href="/docs/">Data Science Analytics</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 AgriTrace Network. All rights reserved. Persistent SQLite Ledger Engine.</div>
+        <div>Farm → Shop → Customer</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/static/js/api.js"></script>
+</body>
+</html>

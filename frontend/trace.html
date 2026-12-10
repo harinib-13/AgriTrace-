@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Traceability — AgriTrace</title>
+  <meta name="description" content="Complete farm-to-shop product traceability. Scan QR to verify farmer origin, transport journey, and shop details.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/static/css/trace.css">
+  <style>
+    /* ── Mobile-first premium trace page styles ── */
+    :root {
+      --green-deep: #1b4332;
+      --green-mid: #2d6a4f;
+      --green-bright: #40916c;
+      --green-light: #52b788;
+      --green-pale: #d8f3dc;
+      --amber: #f59e0b;
+      --red-soft: #ef4444;
+      --text-on-dark: #f0fdf4;
+    }
+
+    body { font-family: 'Inter', sans-serif; background: #f4f7f4; margin: 0; }
+
+    /* Loading & error states */
+    .trace-loading {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      min-height: 60vh; gap: 16px; color: var(--green-mid);
+    }
+    .trace-spinner {
+      width: 48px; height: 48px; border: 4px solid var(--green-pale);
+      border-top-color: var(--green-bright); border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .trace-not-found {
+      max-width: 540px; margin: 80px auto; background: #fff;
+      border-radius: 20px; padding: 60px 36px; text-align: center;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    }
+    .trace-not-found .icon { font-size: 64px; margin-bottom: 16px; }
+    .trace-not-found h1 { color: var(--red-soft); font-size: 28px; margin: 0 0 12px; }
+    .trace-not-found p { color: #6b7280; font-size: 16px; line-height: 1.6; margin: 0; }
+
+    /* ── Hero verified banner ── */
+    .trace-hero {
+      background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 50%, #40916c 100%);
+      color: #fff; padding: 36px 24px 32px; position: relative; overflow: hidden;
+    }
+    .trace-hero::before {
+      content: ''; position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .trace-hero-inner {
+      max-width: 900px; margin: 0 auto; position: relative;
+      display: flex; justify-content: space-between; align-items: flex-start;
+      flex-wrap: wrap; gap: 20px;
+    }
+    .trace-verified-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.15); backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.3); border-radius: 100px;
+      padding: 6px 16px; font-size: 13px; font-weight: 700; letter-spacing: 0.5px;
+      margin-bottom: 14px;
+    }
+    .trace-verified-pill .check { font-size: 16px; }
+    .trace-hero h1 {
+      font-size: clamp(28px, 6vw, 44px); font-weight: 900; margin: 0 0 8px;
+      line-height: 1.1; letter-spacing: -1px;
+    }
+    .trace-hero-sub { font-size: 14px; opacity: 0.85; }
+    .trace-hero-meta {
+      display: flex; flex-direction: column; align-items: flex-end; gap: 10px;
+    }
+    .trace-status-pill {
+      padding: 8px 18px; border-radius: 100px; font-size: 13px; font-weight: 800;
+      letter-spacing: 0.5px; text-transform: uppercase;
+    }
+    .status-delivered { background: #d1fae5; color: #065f46; }
+    .status-in-transit { background: #fef3c7; color: #92400e; }
+    .status-pending { background: #e0e7ff; color: #3730a3; }
+    .status-accepted { background: #d1fae5; color: #065f46; }
+    .status-default { background: rgba(255,255,255,0.2); color: #fff; }
+
+    /* ── Breadcrumb path ── */
+    .trace-journey-path {
+      max-width: 900px; margin: 24px auto 0; padding: 0 24px;
+      display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+      font-size: 13px; font-weight: 600; color: var(--green-mid);
+    }
+    .trace-journey-path .step { background: #fff; border: 1px solid #d1fae5;
+      border-radius: 100px; padding: 5px 14px; }
+    .trace-journey-path .arrow { color: #9ca3af; font-size: 16px; }
+
+    /* ── Content wrapper ── */
+    .trace-content { max-width: 900px; margin: 0 auto; padding: 24px 20px 80px; }
+
+    /* ── Section card ── */
+    .trace-section {
+      background: #fff; border-radius: 16px; padding: 24px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06); margin-bottom: 20px;
+      border: 1px solid #e8f5e9;
+    }
+    .trace-section-header {
+      display: flex; align-items: center; gap: 12px;
+      border-bottom: 2px solid #f0fdf4; padding-bottom: 14px; margin-bottom: 18px;
+    }
+    .trace-section-icon {
+      width: 40px; height: 40px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--green-deep), var(--green-bright));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px; flex-shrink: 0;
+    }
+    .trace-section-title { font-size: 16px; font-weight: 800; color: var(--green-deep); text-transform: uppercase; letter-spacing: 0.5px; }
+    .trace-section-tag { font-size: 11px; color: #6b7280; margin-top: 2px; }
+
+    /* ── Product hero row ── */
+    .product-hero-row {
+      display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap; margin-bottom: 20px;
+    }
+    .product-hero-img {
+      width: 110px; height: 110px; border-radius: 14px; object-fit: cover;
+      border: 3px solid var(--green-pale); flex-shrink: 0;
+    }
+    .product-hero-info { flex: 1; min-width: 0; }
+    .product-hero-name {
+      font-size: 28px; font-weight: 900; color: var(--green-deep); line-height: 1.1;
+      margin: 0 0 4px; text-transform: uppercase;
+    }
+    .product-hero-variety { font-size: 14px; color: var(--green-bright); font-weight: 600; margin-bottom: 10px; }
+    .product-hero-id {
+      display: inline-block; background: var(--green-pale); color: var(--green-deep);
+      font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 8px;
+      letter-spacing: 0.5px; font-family: monospace;
+    }
+
+    /* ── Key-value rows ── */
+    .kv-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px;
+    }
+    .kv-item {
+      background: #f9fafb; border-radius: 10px; padding: 12px 14px;
+      border: 1px solid #e5e7eb;
+    }
+    .kv-label { font-size: 11px; color: #9ca3af; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+    .kv-value { font-size: 15px; font-weight: 700; color: #111827; word-break: break-word; }
+    .kv-value.mono { font-family: monospace; color: var(--green-deep); }
+
+    /* ── Geotag badge ── */
+    .geotag-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 100px; font-size: 12px; font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .geotag-verified { background: #d1fae5; color: #065f46; }
+    .geotag-missing { background: #f3f4f6; color: #9ca3af; }
+
+    /* ── Shop journey ── */
+    .shop-journey-flow {
+      display: flex; flex-direction: column; gap: 0;
+    }
+    .shop-step {
+      display: flex; gap: 16px; align-items: flex-start;
+    }
+    .shop-step-connector {
+      display: flex; flex-direction: column; align-items: center; flex-shrink: 0;
+    }
+    .shop-step-dot {
+      width: 36px; height: 36px; border-radius: 50%; border: 3px solid var(--green-bright);
+      background: #fff; display: flex; align-items: center; justify-content: center;
+      font-size: 16px; flex-shrink: 0; z-index: 1;
+    }
+    .shop-step-dot.active { background: var(--green-bright); color: #fff; }
+    .shop-step-line { width: 3px; flex: 1; background: #d1fae5; min-height: 20px; }
+    .shop-step-body {
+      flex: 1; background: #f9fafb; border: 1px solid #e5e7eb;
+      border-radius: 12px; padding: 16px 18px; margin-bottom: 12px;
+    }
+    .shop-step-name { font-size: 16px; font-weight: 800; color: var(--green-deep); margin-bottom: 4px; }
+    .shop-step-location { font-size: 13px; color: #6b7280; margin-bottom: 10px; }
+    .shop-step-kv { display: flex; flex-wrap: wrap; gap: 8px; }
+    .shop-kv-chip {
+      background: #fff; border: 1px solid #e5e7eb; border-radius: 8px;
+      padding: 6px 12px; font-size: 12px;
+    }
+    .shop-kv-chip span { font-weight: 700; color: var(--green-deep); }
+    .shop-status-badge {
+      display: inline-block; padding: 3px 10px; border-radius: 100px;
+      font-size: 11px; font-weight: 800; text-transform: uppercase; float: right;
+    }
+    .status-badge-accepted { background: #d1fae5; color: #065f46; }
+    .status-badge-pending { background: #fef3c7; color: #92400e; }
+    .status-badge-rejected { background: #fee2e2; color: #991b1b; }
+    .status-badge-delivered { background: #dbeafe; color: #1e40af; }
+
+    /* ── Pricing grid ── */
+    .price-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px;
+    }
+    .price-card {
+      background: linear-gradient(135deg, #f0fdf4, #d1fae5);
+      border: 1px solid #a7f3d0; border-radius: 12px; padding: 16px 18px; text-align: center;
+    }
+    .price-card.predicted { background: linear-gradient(135deg, #fffbeb, #fef3c7); border-color: #fde68a; }
+    .price-card.missing { background: #f9fafb; border-color: #e5e7eb; }
+    .price-label { font-size: 11px; color: #6b7280; font-weight: 600; text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 8px; }
+    .price-amount { font-size: 22px; font-weight: 900; color: var(--green-deep); line-height: 1; }
+    .price-amount.predicted-val { color: #92400e; }
+    .price-amount.not-recorded { font-size: 14px; color: #9ca3af; font-weight: 600; }
+    .price-tag { font-size: 10px; color: #9ca3af; margin-top: 4px; }
+
+    /* ── Transport journey ── */
+    .transport-card {
+      border: 1px solid #e5e7eb; border-radius: 14px; padding: 20px; margin-bottom: 14px;
+      background: #f9fafb;
+    }
+    .transport-header {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 14px; flex-wrap: wrap; gap: 8px;
+    }
+    .transport-code { font-family: monospace; font-size: 13px; color: #6b7280; font-weight: 700; }
+    .transport-driver-row { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; flex-wrap: wrap; }
+    .transport-driver-avatar {
+      width: 48px; height: 48px; border-radius: 50%; background: var(--green-pale);
+      display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0;
+    }
+    .transport-driver-name { font-size: 16px; font-weight: 800; color: var(--green-deep); }
+    .transport-driver-vehicle { font-size: 13px; color: #6b7280; margin-top: 2px; font-family: monospace; }
+    .transport-route-row {
+      display: flex; align-items: center; gap: 10px; background: #fff;
+      border: 1px solid #d1fae5; border-radius: 10px; padding: 12px 14px; flex-wrap: wrap;
+    }
+    .transport-route-loc { flex: 1; min-width: 100px; font-size: 13px; font-weight: 700; color: #111; }
+    .transport-route-arrow { font-size: 20px; color: var(--green-bright); flex-shrink: 0; }
+    .transport-timestamps { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .ts-chip {
+      background: #fff; border: 1px solid #e5e7eb; border-radius: 8px;
+      padding: 6px 10px; font-size: 11px; flex: 1; min-width: 100px;
+    }
+    .ts-chip-label { color: #9ca3af; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 2px; font-size: 10px; }
+    .ts-chip-val { font-weight: 700; color: #111; font-size: 12px; }
+
+    /* Transport status timeline */
+    .transport-updates-list { margin-top: 14px; border-top: 1px solid #e5e7eb; padding-top: 14px; }
+    .transport-update-item {
+      display: flex; gap: 12px; align-items: flex-start; margin-bottom: 10px;
+    }
+    .tu-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--green-bright); margin-top: 5px; flex-shrink: 0; }
+    .tu-body { flex: 1; font-size: 13px; }
+    .tu-status { font-weight: 700; color: var(--green-deep); }
+    .tu-meta { color: #9ca3af; font-size: 12px; margin-top: 2px; }
+
+    /* ── Timeline ── */
+    .timeline-list { position: relative; padding-left: 28px; margin-top: 4px; }
+    .timeline-list::before {
+      content: ''; position: absolute; left: 11px; top: 8px; bottom: 8px;
+      width: 2px; background: #d1fae5;
+    }
+    .tl-item { position: relative; margin-bottom: 24px; }
+    .tl-item:last-child { margin-bottom: 0; }
+    .tl-dot {
+      position: absolute; left: -28px; top: 4px; width: 24px; height: 24px;
+      border-radius: 50%; background: var(--green-bright); border: 3px solid #fff;
+      box-shadow: 0 0 0 2px var(--green-bright); display: flex; align-items: center;
+      justify-content: center; font-size: 11px; color: #fff; font-weight: 800;
+    }
+    .tl-dot.latest { background: #1b4332; box-shadow: 0 0 0 2px #1b4332; }
+    .tl-body { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 12px; padding: 14px 16px; }
+    .tl-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+    .tl-title { font-size: 14px; font-weight: 800; color: var(--green-deep); }
+    .tl-date { font-size: 11px; color: var(--green-bright); font-weight: 600; white-space: nowrap; }
+    .tl-desc { font-size: 13px; color: #4b5563; line-height: 1.5; margin-bottom: 6px; }
+    .tl-footer { display: flex; flex-wrap: wrap; gap: 12px; font-size: 11px; color: #9ca3af; }
+
+    /* ── QR section ── */
+    .qr-section-inner {
+      display: flex; gap: 24px; align-items: center; flex-wrap: wrap;
+    }
+    .qr-img-wrap {
+      width: 160px; height: 160px; background: #fff; padding: 10px;
+      border: 2px solid var(--green-pale); border-radius: 16px; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .qr-img-wrap img { width: 140px; height: 140px; object-fit: contain; }
+    .qr-info { flex: 1; min-width: 200px; }
+    .qr-product-name { font-size: 20px; font-weight: 900; color: var(--green-deep); margin-bottom: 4px; }
+    .qr-product-id { font-family: monospace; font-size: 15px; color: var(--green-bright); font-weight: 700; margin-bottom: 4px; }
+    .qr-url { font-size: 11px; color: #9ca3af; word-break: break-all; margin-bottom: 16px; }
+    .qr-actions-row { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn-qr-download, .btn-qr-print {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 10px 18px; border-radius: 10px; font-size: 13px; font-weight: 700;
+      cursor: pointer; border: none; text-decoration: none;
+    }
+    .btn-qr-download { background: var(--green-deep); color: #fff; }
+    .btn-qr-download:hover { background: var(--green-mid); }
+    .btn-qr-print { background: var(--green-pale); color: var(--green-deep); border: 1px solid #a7f3d0; }
+    .btn-qr-print:hover { background: #a7f3d0; }
+
+    /* ── Responsive ── */
+    @media (max-width: 600px) {
+      .trace-hero { padding: 28px 18px 24px; }
+      .trace-content { padding: 16px 14px 60px; }
+      .trace-section { padding: 18px 16px; }
+      .qr-section-inner { flex-direction: column; align-items: flex-start; }
+      .product-hero-row { flex-direction: column; }
+      .product-hero-img { width: 80px; height: 80px; }
+      .trace-hero-meta { align-items: flex-start; }
+    }
+
+    @media print {
+      .trace-hero, .navbar, .footer, .btn-qr-download, .btn-qr-print { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" style="position:sticky; top:0; z-index:100;">
+    <div class="container nav-container">
+      <a href="/" class="brand-logo">
+        <div class="brand-icon">🌱</div>
+        <div class="brand-text">
+          <span class="brand-title">Agri<span>Trace</span></span>
+          <span class="brand-tagline">Farm → Shop → Customer</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <a href="/public-trace" class="btn btn-outline btn-sm">All Shops</a>
+        <a href="/" class="btn btn-secondary btn-sm">Home</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Loading state -->
+  <div id="traceLoading" class="trace-loading">
+    <div class="trace-spinner"></div>
+    <div style="font-weight:600;">Loading product trace…</div>
+  </div>
+
+  <!-- Not found state -->
+  <div id="traceNotFound" style="display:none;">
+    <div class="trace-not-found">
+      <div class="icon">❌</div>
+      <h1>Product Not Found</h1>
+      <p id="traceNotFoundMsg">This QR code is invalid or the product does not exist in the AgriTrace database.</p>
+      <a href="/" class="btn btn-primary" style="margin-top:24px;">Return to Home</a>
+    </div>
+  </div>
+
+  <!-- Main trace page (hidden until loaded) -->
+  <div id="tracePage" style="display:none;">
+
+    <!-- Hero verified banner -->
+    <div class="trace-hero">
+      <div class="trace-hero-inner">
+        <div>
+          <div class="trace-verified-pill">
+            <span class="check" id="heroCheckIcon">✓</span>
+            <span id="heroVerifiedLabel">PRODUCT VERIFIED</span>
+          </div>
+          <h1 id="heroProductName">Loading…</h1>
+          <div class="trace-hero-sub">
+            Product ID: <strong id="heroProductId" style="font-family:monospace;">—</strong>
+            &nbsp;·&nbsp; Quantity: <strong id="heroQuantity">—</strong>
+          </div>
+        </div>
+        <div class="trace-hero-meta">
+          <div id="heroStatusPill" class="trace-status-pill status-default">—</div>
+          <div style="font-size:12px; opacity:0.8;" id="heroQrStatus">QR: VALID</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Journey breadcrumb -->
+    <div class="trace-journey-path" id="journeyPath">
+      <span class="step">🌱 Farm</span>
+      <span class="arrow">→</span>
+      <span class="step">🏪 Shop</span>
+      <span class="arrow">→</span>
+      <span class="step">📱 Customer</span>
+    </div>
+
+    <!-- Content -->
+    <div class="trace-content">
+
+      <!-- 1. Product Details -->
+      <div class="trace-section">
+        <div class="trace-section-header">
+          <div class="trace-section-icon">🍅</div>
+          <div>
+            <div class="trace-section-title">Product Details</div>
+            <div class="trace-section-tag">Registered crop information</div>
+          </div>
+        </div>
+        <div class="product-hero-row">
+          <img id="prodImage" src="/static/images/default-crop.png" alt="Product" class="product-hero-img">
+          <div class="product-hero-info">
+            <div class="product-hero-name" id="prodName">—</div>
+            <div class="product-hero-variety" id="prodVariety">—</div>
+            <div class="product-hero-id" id="prodId">—</div>
+          </div>
+        </div>
+        <div class="kv-grid">
+          <div class="kv-item">
+            <div class="kv-label">Quantity</div>
+            <div class="kv-value" id="prodQuantity">—</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Current Status</div>
+            <div class="kv-value" id="prodStatus">—</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Harvest Date</div>
+            <div class="kv-value" id="prodHarvestDate">—</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Registered</div>
+            <div class="kv-value" id="prodRegistered">—</div>
+          </div>
+          <div class="kv-item" style="grid-column: 1 / -1;">
+            <div class="kv-label">Current Location</div>
+            <div class="kv-value" id="prodLocation">—</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Farmer / Farm Origin -->
+      <div class="trace-section">
+        <div class="trace-section-header">
+          <div class="trace-section-icon">👨‍🌾</div>
+          <div>
+            <div class="trace-section-title">Farmer / Farm Origin</div>
+            <div class="trace-section-tag">Producer and origin details</div>
+          </div>
+        </div>
+        <div class="kv-grid" style="margin-bottom:16px;">
+          <div class="kv-item">
+            <div class="kv-label">Farmer Name</div>
+            <div class="kv-value" id="farmerName">—</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Farmer ID</div>
+            <div class="kv-value mono" id="farmerCode">—</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Contact</div>
+            <div class="kv-value" style="color:#9ca3af;">Not shared publicly</div>
+          </div>
+        </div>
+        <div class="kv-grid">
+          <div class="kv-item">
+            <div class="kv-label">Farm Name</div>
+            <div class="kv-value" id="farmName">—</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Village</div>
+            <div class="kv-value" id="farmVillage">—</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">District</div>
+            <div class="kv-value" id="farmDistrict">—</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">State</div>
+            <div class="kv-value" id="farmState">—</div>
+          </div>
+          <div class="kv-item">
+            <div class="kv-label">Farm Area</div>
+            <div class="kv-value" id="farmArea">—</div>
+          </div>
+        </div>
+        <!-- Geotag -->
+        <div style="margin-top:16px;">
+          <div id="geotagBadge" class="geotag-badge geotag-missing">📍 Location Not Available</div>
+          <div id="geotagCoords" class="kv-grid" style="display:none;">
+            <div class="kv-item">
+              <div class="kv-label">Latitude</div>
+              <div class="kv-value mono" id="farmLat">—</div>
+            </div>
+            <div class="kv-item">
+              <div class="kv-label">Longitude</div>
+              <div class="kv-value mono" id="farmLon">—</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Shop Journey -->
+      <div class="trace-section">
+        <div class="trace-section-header">
+          <div class="trace-section-icon">🏪</div>
+          <div>
+            <div class="trace-section-title">Shop Journey</div>
+            <div class="trace-section-tag">All shops connected to this product</div>
+          </div>
+        </div>
+        <div id="shopJourneyContainer">
+          <div style="color:#9ca3af; font-size:14px;">No shop allocations recorded yet.</div>
+        </div>
+      </div>
+
+      <!-- 4. Price Details -->
+      <div class="trace-section">
+        <div class="trace-section-header">
+          <div class="trace-section-icon">💰</div>
+          <div>
+            <div class="trace-section-title">Price Details</div>
+            <div class="trace-section-tag">Transparent pricing — actual transactions</div>
+          </div>
+        </div>
+        <div id="pricingContainer" class="price-grid"></div>
+      </div>
+
+      <!-- 5. Transport Journey -->
+      <div class="trace-section">
+        <div class="trace-section-header">
+          <div class="trace-section-icon">🚚</div>
+          <div>
+            <div class="trace-section-title">Transport Journey</div>
+            <div class="trace-section-tag">Driver, vehicle and delivery details</div>
+          </div>
+        </div>
+        <div id="transportContainer">
+          <div style="color:#9ca3af; font-size:14px;">No transport records available.</div>
+        </div>
+      </div>
+
+      <!-- 6. Complete Timeline -->
+      <div class="trace-section">
+        <div class="trace-section-header">
+          <div class="trace-section-icon">📋</div>
+          <div>
+            <div class="trace-section-title">Complete Product Timeline</div>
+            <div class="trace-section-tag">Immutable chronological journey audit</div>
+          </div>
+        </div>
+        <div class="timeline-list" id="timelineContainer">
+          <div style="color:#9ca3af; font-size:14px;">No journey events recorded yet.</div>
+        </div>
+      </div>
+
+      <!-- 7. QR Code & Verification -->
+      <div class="trace-section">
+        <div class="trace-section-header">
+          <div class="trace-section-icon">📲</div>
+          <div>
+            <div class="trace-section-title">QR Verification & Download</div>
+            <div class="trace-section-tag">Scan or print this product's QR code</div>
+          </div>
+        </div>
+        <div class="qr-section-inner">
+          <div class="qr-img-wrap">
+            <img id="qrCodeImg" src="" alt="QR Code" style="display:none;">
+            <div id="qrCodePlaceholder" style="text-align:center; color:#9ca3af; font-size:13px; padding:8px;">
+              QR generated after<br>shop acceptance
+            </div>
+          </div>
+          <div class="qr-info">
+            <div class="qr-product-name" id="qrProductName">—</div>
+            <div class="qr-product-id" id="qrProductId">—</div>
+            <div class="qr-url" id="qrTraceUrl">—</div>
+            <div class="qr-actions-row">
+              <a id="qrDownloadBtn" class="btn-qr-download" href="#" download style="display:none;">
+                ⬇ Download QR
+              </a>
+              <a id="qrPrintBtn" class="btn-qr-print" href="#" style="display:none;">
+                🖨 Print Label
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /.trace-content -->
+  </div><!-- /#tracePage -->
+
+  <footer class="footer">
+    <div class="container footer-bottom" style="border:none;">
+      <div>AgriTrace Public Trace Engine — Complete Farm-to-Shop Chain of Custody</div>
+      <div>Farm → Shop → Customer</div>
+    </div>
+  </footer>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/trace.js"></script>
+</body>
+</html>

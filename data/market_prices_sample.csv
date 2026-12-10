@@ -1,0 +1,2881 @@
+date,crop,market,price_per_kg,arrival_quantity_kg,demand_score
+2026-01-01,Tomato,Green Valley Mandi,29.24,2615,1.0
+2026-01-01,Tomato,Metro Wholesale Hub,25.22,714,0.98
+2026-01-01,Tomato,North City Agro Hub,31.95,267,1.0
+2026-01-01,Tomato,Southern Central Market,26.55,805,0.92
+2026-01-01,Onion,Green Valley Mandi,32.6,1625,0.82
+2026-01-01,Onion,Metro Wholesale Hub,34.04,660,0.88
+2026-01-01,Onion,North City Agro Hub,29.73,1705,0.82
+2026-01-01,Onion,Southern Central Market,30.43,1896,1.0
+2026-01-01,Potato,Green Valley Mandi,22.64,2204,0.98
+2026-01-01,Potato,Metro Wholesale Hub,22.5,522,1.0
+2026-01-01,Potato,North City Agro Hub,22.5,602,1.0
+2026-01-01,Potato,Southern Central Market,22.67,3200,0.97
+2026-01-01,Carrot,Green Valley Mandi,42.06,1228,0.9
+2026-01-01,Carrot,Metro Wholesale Hub,46.95,810,1.0
+2026-01-01,Carrot,North City Agro Hub,41.85,492,1.0
+2026-01-01,Carrot,Southern Central Market,37.48,1095,0.81
+2026-01-01,Brinjal,Green Valley Mandi,28.85,1127,1.0
+2026-01-01,Brinjal,Metro Wholesale Hub,27.17,2847,0.97
+2026-01-01,Brinjal,North City Agro Hub,28.31,218,1.0
+2026-01-01,Brinjal,Southern Central Market,31.46,2605,1.0
+2026-01-01,Cabbage,Green Valley Mandi,19.9,3048,0.92
+2026-01-01,Cabbage,Metro Wholesale Hub,18.23,409,1.0
+2026-01-01,Cabbage,North City Agro Hub,19.23,2607,0.82
+2026-01-01,Cabbage,Southern Central Market,24.09,1758,1.0
+2026-01-02,Tomato,Green Valley Mandi,29.24,2710,0.96
+2026-01-02,Tomato,Metro Wholesale Hub,32.07,1829,1.0
+2026-01-02,Tomato,North City Agro Hub,21.78,283,0.97
+2026-01-02,Tomato,Southern Central Market,24.79,1878,1.0
+2026-01-02,Onion,Green Valley Mandi,31.78,1554,1.0
+2026-01-02,Onion,Metro Wholesale Hub,30.36,454,1.0
+2026-01-02,Onion,North City Agro Hub,30.31,3268,0.92
+2026-01-02,Onion,Southern Central Market,33.59,3075,1.0
+2026-01-02,Potato,Green Valley Mandi,23.01,3145,1.0
+2026-01-02,Potato,Metro Wholesale Hub,27.76,3157,1.0
+2026-01-02,Potato,North City Agro Hub,22.58,952,0.94
+2026-01-02,Potato,Southern Central Market,27.52,3040,1.0
+2026-01-02,Carrot,Green Valley Mandi,40.35,1577,0.98
+2026-01-02,Carrot,Metro Wholesale Hub,39.34,1314,0.96
+2026-01-02,Carrot,North City Agro Hub,39.93,1912,1.0
+2026-01-02,Carrot,Southern Central Market,37.98,3406,1.0
+2026-01-02,Brinjal,Green Valley Mandi,25.54,1139,0.92
+2026-01-02,Brinjal,Metro Wholesale Hub,30.59,1858,0.97
+2026-01-02,Brinjal,North City Agro Hub,29.85,678,1.0
+2026-01-02,Brinjal,Southern Central Market,31.18,998,1.0
+2026-01-02,Cabbage,Green Valley Mandi,25.19,984,1.0
+2026-01-02,Cabbage,Metro Wholesale Hub,20.33,2286,1.0
+2026-01-02,Cabbage,North City Agro Hub,23.8,497,1.0
+2026-01-02,Cabbage,Southern Central Market,21.1,815,1.0
+2026-01-03,Tomato,Green Valley Mandi,28.91,2435,0.97
+2026-01-03,Tomato,Metro Wholesale Hub,28.69,947,0.98
+2026-01-03,Tomato,North City Agro Hub,26.01,2480,1.0
+2026-01-03,Tomato,Southern Central Market,30.22,653,1.0
+2026-01-03,Onion,Green Valley Mandi,30.71,3251,0.95
+2026-01-03,Onion,Metro Wholesale Hub,31.77,2377,1.0
+2026-01-03,Onion,North City Agro Hub,33.23,1947,1.0
+2026-01-03,Onion,Southern Central Market,31.85,3160,0.98
+2026-01-03,Potato,Green Valley Mandi,25.31,1318,1.0
+2026-01-03,Potato,Metro Wholesale Hub,27.91,3160,0.99
+2026-01-03,Potato,North City Agro Hub,25.29,2318,1.0
+2026-01-03,Potato,Southern Central Market,25.23,230,1.0
+2026-01-03,Carrot,Green Valley Mandi,41.4,216,0.95
+2026-01-03,Carrot,Metro Wholesale Hub,41.1,2483,0.89
+2026-01-03,Carrot,North City Agro Hub,37.69,2550,1.0
+2026-01-03,Carrot,Southern Central Market,38.79,2663,0.87
+2026-01-03,Brinjal,Green Valley Mandi,33.07,2370,1.0
+2026-01-03,Brinjal,Metro Wholesale Hub,28.5,1413,0.99
+2026-01-03,Brinjal,North City Agro Hub,28.44,3410,0.89
+2026-01-03,Brinjal,Southern Central Market,32.86,2282,1.0
+2026-01-03,Cabbage,Green Valley Mandi,22.7,2103,1.0
+2026-01-03,Cabbage,Metro Wholesale Hub,19.15,2584,0.93
+2026-01-03,Cabbage,North City Agro Hub,19.99,3303,1.0
+2026-01-03,Cabbage,Southern Central Market,22.35,3389,1.0
+2026-01-04,Tomato,Green Valley Mandi,26.88,3008,0.83
+2026-01-04,Tomato,Metro Wholesale Hub,26.68,2037,0.93
+2026-01-04,Tomato,North City Agro Hub,29.43,2081,1.0
+2026-01-04,Tomato,Southern Central Market,29.57,3467,0.95
+2026-01-04,Onion,Green Valley Mandi,33.14,3095,0.9
+2026-01-04,Onion,Metro Wholesale Hub,35.17,2518,1.0
+2026-01-04,Onion,North City Agro Hub,29.55,2870,0.87
+2026-01-04,Onion,Southern Central Market,33.75,3213,1.0
+2026-01-04,Potato,Green Valley Mandi,26.28,2834,1.0
+2026-01-04,Potato,Metro Wholesale Hub,28.32,2826,1.0
+2026-01-04,Potato,North City Agro Hub,24.21,1439,1.0
+2026-01-04,Potato,Southern Central Market,25.41,318,0.94
+2026-01-04,Carrot,Green Valley Mandi,46.78,1145,0.9
+2026-01-04,Carrot,Metro Wholesale Hub,39.96,323,1.0
+2026-01-04,Carrot,North City Agro Hub,39.81,619,1.0
+2026-01-04,Carrot,Southern Central Market,44.89,912,1.0
+2026-01-04,Brinjal,Green Valley Mandi,29.17,370,1.0
+2026-01-04,Brinjal,Metro Wholesale Hub,36.97,2303,1.0
+2026-01-04,Brinjal,North City Agro Hub,25.93,2824,0.95
+2026-01-04,Brinjal,Southern Central Market,29.88,458,0.83
+2026-01-04,Cabbage,Green Valley Mandi,24.26,1549,1.0
+2026-01-04,Cabbage,Metro Wholesale Hub,22.16,1025,0.97
+2026-01-04,Cabbage,North City Agro Hub,27.41,2378,1.0
+2026-01-04,Cabbage,Southern Central Market,23.94,2218,1.0
+2026-01-05,Tomato,Green Valley Mandi,25.52,1374,0.91
+2026-01-05,Tomato,Metro Wholesale Hub,28.72,522,1.0
+2026-01-05,Tomato,North City Agro Hub,21.21,771,0.78
+2026-01-05,Tomato,Southern Central Market,24.33,2232,0.8
+2026-01-05,Onion,Green Valley Mandi,32.22,1436,1.0
+2026-01-05,Onion,Metro Wholesale Hub,33.46,3026,1.0
+2026-01-05,Onion,North City Agro Hub,30.86,432,1.0
+2026-01-05,Onion,Southern Central Market,32.81,2133,1.0
+2026-01-05,Potato,Green Valley Mandi,25.6,1480,1.0
+2026-01-05,Potato,Metro Wholesale Hub,23.78,2000,1.0
+2026-01-05,Potato,North City Agro Hub,24.94,3371,1.0
+2026-01-05,Potato,Southern Central Market,24.1,1252,1.0
+2026-01-05,Carrot,Green Valley Mandi,39.84,589,1.0
+2026-01-05,Carrot,Metro Wholesale Hub,43.7,3095,1.0
+2026-01-05,Carrot,North City Agro Hub,43.35,1130,1.0
+2026-01-05,Carrot,Southern Central Market,42.7,2862,0.96
+2026-01-05,Brinjal,Green Valley Mandi,31.27,1427,1.0
+2026-01-05,Brinjal,Metro Wholesale Hub,29.64,3271,1.0
+2026-01-05,Brinjal,North City Agro Hub,30.77,2677,1.0
+2026-01-05,Brinjal,Southern Central Market,30.3,3178,1.0
+2026-01-05,Cabbage,Green Valley Mandi,26.58,1256,1.0
+2026-01-05,Cabbage,Metro Wholesale Hub,22.72,235,1.0
+2026-01-05,Cabbage,North City Agro Hub,24.13,3337,1.0
+2026-01-05,Cabbage,Southern Central Market,28.1,1679,1.0
+2026-01-06,Tomato,Green Valley Mandi,27.12,2419,0.86
+2026-01-06,Tomato,Metro Wholesale Hub,31.56,2805,1.0
+2026-01-06,Tomato,North City Agro Hub,29.61,389,0.94
+2026-01-06,Tomato,Southern Central Market,24.41,3129,1.0
+2026-01-06,Onion,Green Valley Mandi,31.57,671,0.96
+2026-01-06,Onion,Metro Wholesale Hub,35.17,533,1.0
+2026-01-06,Onion,North City Agro Hub,34.25,440,0.98
+2026-01-06,Onion,Southern Central Market,35.03,468,1.0
+2026-01-06,Potato,Green Valley Mandi,22.02,2882,0.82
+2026-01-06,Potato,Metro Wholesale Hub,23.98,475,1.0
+2026-01-06,Potato,North City Agro Hub,26.41,1599,1.0
+2026-01-06,Potato,Southern Central Market,24.88,1746,1.0
+2026-01-06,Carrot,Green Valley Mandi,42.44,2661,0.95
+2026-01-06,Carrot,Metro Wholesale Hub,42.87,1437,1.0
+2026-01-06,Carrot,North City Agro Hub,43.36,937,1.0
+2026-01-06,Carrot,Southern Central Market,41.81,3476,1.0
+2026-01-06,Brinjal,Green Valley Mandi,31.88,3398,0.95
+2026-01-06,Brinjal,Metro Wholesale Hub,37.33,2495,1.0
+2026-01-06,Brinjal,North City Agro Hub,37.02,2128,1.0
+2026-01-06,Brinjal,Southern Central Market,31.36,2246,1.0
+2026-01-06,Cabbage,Green Valley Mandi,21.54,1730,0.93
+2026-01-06,Cabbage,Metro Wholesale Hub,26.22,456,0.91
+2026-01-06,Cabbage,North City Agro Hub,24.49,1221,1.0
+2026-01-06,Cabbage,Southern Central Market,25.06,736,1.0
+2026-01-07,Tomato,Green Valley Mandi,26.65,3278,1.0
+2026-01-07,Tomato,Metro Wholesale Hub,29.76,2874,1.0
+2026-01-07,Tomato,North City Agro Hub,25.66,3400,1.0
+2026-01-07,Tomato,Southern Central Market,30.64,1746,1.0
+2026-01-07,Onion,Green Valley Mandi,29.96,386,0.91
+2026-01-07,Onion,Metro Wholesale Hub,34.6,3499,1.0
+2026-01-07,Onion,North City Agro Hub,33.96,2737,1.0
+2026-01-07,Onion,Southern Central Market,33.16,626,0.86
+2026-01-07,Potato,Green Valley Mandi,26.25,954,1.0
+2026-01-07,Potato,Metro Wholesale Hub,28.6,1381,1.0
+2026-01-07,Potato,North City Agro Hub,26.78,1917,0.98
+2026-01-07,Potato,Southern Central Market,26.23,3012,1.0
+2026-01-07,Carrot,Green Valley Mandi,47.1,3092,1.0
+2026-01-07,Carrot,Metro Wholesale Hub,39.4,294,0.97
+2026-01-07,Carrot,North City Agro Hub,43.56,2523,1.0
+2026-01-07,Carrot,Southern Central Market,40.86,247,0.98
+2026-01-07,Brinjal,Green Valley Mandi,34.59,1494,0.9
+2026-01-07,Brinjal,Metro Wholesale Hub,34.16,1349,1.0
+2026-01-07,Brinjal,North City Agro Hub,35.7,1508,1.0
+2026-01-07,Brinjal,Southern Central Market,34.4,3333,1.0
+2026-01-07,Cabbage,Green Valley Mandi,19.69,1715,0.94
+2026-01-07,Cabbage,Metro Wholesale Hub,23.93,1284,1.0
+2026-01-07,Cabbage,North City Agro Hub,20.69,450,1.0
+2026-01-07,Cabbage,Southern Central Market,21.19,1340,1.0
+2026-01-08,Tomato,Green Valley Mandi,30.09,2402,1.0
+2026-01-08,Tomato,Metro Wholesale Hub,29.13,334,0.97
+2026-01-08,Tomato,North City Agro Hub,28.92,784,0.94
+2026-01-08,Tomato,Southern Central Market,26.66,1402,0.96
+2026-01-08,Onion,Green Valley Mandi,39.16,329,1.0
+2026-01-08,Onion,Metro Wholesale Hub,35.54,469,1.0
+2026-01-08,Onion,North City Agro Hub,33.97,2860,1.0
+2026-01-08,Onion,Southern Central Market,32.41,890,1.0
+2026-01-08,Potato,Green Valley Mandi,25.56,2240,0.8
+2026-01-08,Potato,Metro Wholesale Hub,24.68,2666,0.79
+2026-01-08,Potato,North City Agro Hub,27.69,1888,1.0
+2026-01-08,Potato,Southern Central Market,23.82,1676,1.0
+2026-01-08,Carrot,Green Valley Mandi,38.23,1088,1.0
+2026-01-08,Carrot,Metro Wholesale Hub,41.78,1262,1.0
+2026-01-08,Carrot,North City Agro Hub,40.63,595,0.9
+2026-01-08,Carrot,Southern Central Market,42.8,2441,1.0
+2026-01-08,Brinjal,Green Valley Mandi,32.23,486,1.0
+2026-01-08,Brinjal,Metro Wholesale Hub,38.19,2659,1.0
+2026-01-08,Brinjal,North City Agro Hub,29.66,1136,0.98
+2026-01-08,Brinjal,Southern Central Market,35.74,2083,0.96
+2026-01-08,Cabbage,Green Valley Mandi,20.75,535,1.0
+2026-01-08,Cabbage,Metro Wholesale Hub,23.1,730,0.96
+2026-01-08,Cabbage,North City Agro Hub,22.77,772,0.93
+2026-01-08,Cabbage,Southern Central Market,17.99,3441,0.98
+2026-01-09,Tomato,Green Valley Mandi,29.94,3399,0.94
+2026-01-09,Tomato,Metro Wholesale Hub,31.14,1051,1.0
+2026-01-09,Tomato,North City Agro Hub,31.79,3266,0.97
+2026-01-09,Tomato,Southern Central Market,35.65,1123,1.0
+2026-01-09,Onion,Green Valley Mandi,32.89,1268,1.0
+2026-01-09,Onion,Metro Wholesale Hub,35.24,999,0.78
+2026-01-09,Onion,North City Agro Hub,35.19,1152,0.96
+2026-01-09,Onion,Southern Central Market,31.69,1787,1.0
+2026-01-09,Potato,Green Valley Mandi,24.91,1310,1.0
+2026-01-09,Potato,Metro Wholesale Hub,25.04,2448,1.0
+2026-01-09,Potato,North City Agro Hub,27.87,1756,1.0
+2026-01-09,Potato,Southern Central Market,22.12,3267,0.86
+2026-01-09,Carrot,Green Valley Mandi,43.47,3296,0.98
+2026-01-09,Carrot,Metro Wholesale Hub,43.76,2978,1.0
+2026-01-09,Carrot,North City Agro Hub,43.39,865,1.0
+2026-01-09,Carrot,Southern Central Market,41.75,2888,0.99
+2026-01-09,Brinjal,Green Valley Mandi,33.27,1384,1.0
+2026-01-09,Brinjal,Metro Wholesale Hub,31.87,2894,1.0
+2026-01-09,Brinjal,North City Agro Hub,27.45,1726,0.86
+2026-01-09,Brinjal,Southern Central Market,35.17,1858,1.0
+2026-01-09,Cabbage,Green Valley Mandi,25.36,1466,1.0
+2026-01-09,Cabbage,Metro Wholesale Hub,26.77,2259,1.0
+2026-01-09,Cabbage,North City Agro Hub,20.85,659,1.0
+2026-01-09,Cabbage,Southern Central Market,25.82,1960,1.0
+2026-01-10,Tomato,Green Valley Mandi,31.28,700,1.0
+2026-01-10,Tomato,Metro Wholesale Hub,28.09,2655,0.92
+2026-01-10,Tomato,North City Agro Hub,31.0,2716,1.0
+2026-01-10,Tomato,Southern Central Market,29.95,2910,1.0
+2026-01-10,Onion,Green Valley Mandi,34.15,2831,0.94
+2026-01-10,Onion,Metro Wholesale Hub,33.75,2583,0.97
+2026-01-10,Onion,North City Agro Hub,37.0,2490,1.0
+2026-01-10,Onion,Southern Central Market,30.74,1340,1.0
+2026-01-10,Potato,Green Valley Mandi,22.38,1724,1.0
+2026-01-10,Potato,Metro Wholesale Hub,27.27,2217,1.0
+2026-01-10,Potato,North City Agro Hub,27.1,2498,1.0
+2026-01-10,Potato,Southern Central Market,27.37,703,1.0
+2026-01-10,Carrot,Green Valley Mandi,47.53,1599,1.0
+2026-01-10,Carrot,Metro Wholesale Hub,43.28,3254,1.0
+2026-01-10,Carrot,North City Agro Hub,40.35,3449,0.99
+2026-01-10,Carrot,Southern Central Market,49.17,1516,1.0
+2026-01-10,Brinjal,Green Valley Mandi,32.43,2849,1.0
+2026-01-10,Brinjal,Metro Wholesale Hub,34.95,3235,0.85
+2026-01-10,Brinjal,North City Agro Hub,29.6,2633,0.86
+2026-01-10,Brinjal,Southern Central Market,29.07,1693,0.96
+2026-01-10,Cabbage,Green Valley Mandi,24.21,1844,1.0
+2026-01-10,Cabbage,Metro Wholesale Hub,26.83,1395,1.0
+2026-01-10,Cabbage,North City Agro Hub,29.45,243,1.0
+2026-01-10,Cabbage,Southern Central Market,22.28,3371,1.0
+2026-01-11,Tomato,Green Valley Mandi,30.42,481,0.93
+2026-01-11,Tomato,Metro Wholesale Hub,31.09,2164,1.0
+2026-01-11,Tomato,North City Agro Hub,31.13,892,1.0
+2026-01-11,Tomato,Southern Central Market,30.8,829,1.0
+2026-01-11,Onion,Green Valley Mandi,35.01,2063,0.99
+2026-01-11,Onion,Metro Wholesale Hub,38.56,1654,0.84
+2026-01-11,Onion,North City Agro Hub,38.21,712,0.89
+2026-01-11,Onion,Southern Central Market,35.82,3322,1.0
+2026-01-11,Potato,Green Valley Mandi,23.57,2325,0.91
+2026-01-11,Potato,Metro Wholesale Hub,26.19,715,1.0
+2026-01-11,Potato,North City Agro Hub,29.43,289,1.0
+2026-01-11,Potato,Southern Central Market,25.33,2417,0.95
+2026-01-11,Carrot,Green Valley Mandi,41.78,2354,1.0
+2026-01-11,Carrot,Metro Wholesale Hub,42.22,1002,1.0
+2026-01-11,Carrot,North City Agro Hub,44.87,2939,1.0
+2026-01-11,Carrot,Southern Central Market,47.21,876,0.99
+2026-01-11,Brinjal,Green Valley Mandi,34.57,242,1.0
+2026-01-11,Brinjal,Metro Wholesale Hub,28.92,3145,1.0
+2026-01-11,Brinjal,North City Agro Hub,31.79,1056,1.0
+2026-01-11,Brinjal,Southern Central Market,36.38,1084,0.93
+2026-01-11,Cabbage,Green Valley Mandi,21.89,2021,1.0
+2026-01-11,Cabbage,Metro Wholesale Hub,20.71,3329,0.92
+2026-01-11,Cabbage,North City Agro Hub,23.73,3065,1.0
+2026-01-11,Cabbage,Southern Central Market,27.52,2839,1.0
+2026-01-12,Tomato,Green Valley Mandi,30.44,1086,1.0
+2026-01-12,Tomato,Metro Wholesale Hub,36.73,1051,1.0
+2026-01-12,Tomato,North City Agro Hub,31.77,3448,1.0
+2026-01-12,Tomato,Southern Central Market,28.13,1098,1.0
+2026-01-12,Onion,Green Valley Mandi,35.84,1104,0.96
+2026-01-12,Onion,Metro Wholesale Hub,40.36,2938,1.0
+2026-01-12,Onion,North City Agro Hub,35.99,2181,1.0
+2026-01-12,Onion,Southern Central Market,32.84,3217,1.0
+2026-01-12,Potato,Green Valley Mandi,22.74,1912,0.85
+2026-01-12,Potato,Metro Wholesale Hub,26.48,2190,1.0
+2026-01-12,Potato,North City Agro Hub,25.82,1152,0.9
+2026-01-12,Potato,Southern Central Market,30.7,1180,1.0
+2026-01-12,Carrot,Green Valley Mandi,40.97,2390,1.0
+2026-01-12,Carrot,Metro Wholesale Hub,43.59,909,1.0
+2026-01-12,Carrot,North City Agro Hub,41.91,1838,1.0
+2026-01-12,Carrot,Southern Central Market,39.12,2744,1.0
+2026-01-12,Brinjal,Green Valley Mandi,33.26,2471,1.0
+2026-01-12,Brinjal,Metro Wholesale Hub,29.45,2903,0.95
+2026-01-12,Brinjal,North City Agro Hub,34.93,1098,1.0
+2026-01-12,Brinjal,Southern Central Market,28.94,502,1.0
+2026-01-12,Cabbage,Green Valley Mandi,25.16,810,1.0
+2026-01-12,Cabbage,Metro Wholesale Hub,28.01,2616,1.0
+2026-01-12,Cabbage,North City Agro Hub,26.75,2484,1.0
+2026-01-12,Cabbage,Southern Central Market,24.21,1815,1.0
+2026-01-13,Tomato,Green Valley Mandi,32.66,795,1.0
+2026-01-13,Tomato,Metro Wholesale Hub,33.63,312,1.0
+2026-01-13,Tomato,North City Agro Hub,28.88,3250,1.0
+2026-01-13,Tomato,Southern Central Market,34.41,2987,1.0
+2026-01-13,Onion,Green Valley Mandi,37.93,322,1.0
+2026-01-13,Onion,Metro Wholesale Hub,32.07,597,1.0
+2026-01-13,Onion,North City Agro Hub,36.14,1321,1.0
+2026-01-13,Onion,Southern Central Market,34.93,1240,1.0
+2026-01-13,Potato,Green Valley Mandi,31.2,1251,1.0
+2026-01-13,Potato,Metro Wholesale Hub,29.76,2232,1.0
+2026-01-13,Potato,North City Agro Hub,27.79,3298,1.0
+2026-01-13,Potato,Southern Central Market,30.64,1526,1.0
+2026-01-13,Carrot,Green Valley Mandi,49.33,3083,1.0
+2026-01-13,Carrot,Metro Wholesale Hub,39.38,2634,0.82
+2026-01-13,Carrot,North City Agro Hub,42.54,1370,1.0
+2026-01-13,Carrot,Southern Central Market,41.07,970,0.91
+2026-01-13,Brinjal,Green Valley Mandi,33.5,1468,1.0
+2026-01-13,Brinjal,Metro Wholesale Hub,30.91,3334,1.0
+2026-01-13,Brinjal,North City Agro Hub,36.05,3317,1.0
+2026-01-13,Brinjal,Southern Central Market,39.36,751,1.0
+2026-01-13,Cabbage,Green Valley Mandi,26.0,2205,1.0
+2026-01-13,Cabbage,Metro Wholesale Hub,21.66,782,1.0
+2026-01-13,Cabbage,North City Agro Hub,24.03,2772,0.99
+2026-01-13,Cabbage,Southern Central Market,24.35,3398,1.0
+2026-01-14,Tomato,Green Valley Mandi,35.36,2496,1.0
+2026-01-14,Tomato,Metro Wholesale Hub,32.67,940,1.0
+2026-01-14,Tomato,North City Agro Hub,32.32,2156,0.93
+2026-01-14,Tomato,Southern Central Market,29.71,3095,1.0
+2026-01-14,Onion,Green Valley Mandi,34.28,3132,1.0
+2026-01-14,Onion,Metro Wholesale Hub,37.17,2017,1.0
+2026-01-14,Onion,North City Agro Hub,35.37,1429,0.97
+2026-01-14,Onion,Southern Central Market,38.02,1836,1.0
+2026-01-14,Potato,Green Valley Mandi,26.52,3008,1.0
+2026-01-14,Potato,Metro Wholesale Hub,19.11,2154,0.81
+2026-01-14,Potato,North City Agro Hub,26.59,2437,1.0
+2026-01-14,Potato,Southern Central Market,23.71,3099,1.0
+2026-01-14,Carrot,Green Valley Mandi,45.29,3006,1.0
+2026-01-14,Carrot,Metro Wholesale Hub,44.82,2962,1.0
+2026-01-14,Carrot,North City Agro Hub,46.48,2241,1.0
+2026-01-14,Carrot,Southern Central Market,42.19,3106,1.0
+2026-01-14,Brinjal,Green Valley Mandi,33.39,1305,1.0
+2026-01-14,Brinjal,Metro Wholesale Hub,32.09,2899,1.0
+2026-01-14,Brinjal,North City Agro Hub,33.88,221,1.0
+2026-01-14,Brinjal,Southern Central Market,35.86,3437,0.95
+2026-01-14,Cabbage,Green Valley Mandi,22.41,2292,1.0
+2026-01-14,Cabbage,Metro Wholesale Hub,29.55,553,1.0
+2026-01-14,Cabbage,North City Agro Hub,26.43,3377,1.0
+2026-01-14,Cabbage,Southern Central Market,28.83,3275,1.0
+2026-01-15,Tomato,Green Valley Mandi,30.9,1193,1.0
+2026-01-15,Tomato,Metro Wholesale Hub,31.11,2121,1.0
+2026-01-15,Tomato,North City Agro Hub,35.01,350,0.97
+2026-01-15,Tomato,Southern Central Market,32.94,281,1.0
+2026-01-15,Onion,Green Valley Mandi,39.93,2454,1.0
+2026-01-15,Onion,Metro Wholesale Hub,31.77,3490,0.96
+2026-01-15,Onion,North City Agro Hub,32.4,739,0.79
+2026-01-15,Onion,Southern Central Market,37.64,928,1.0
+2026-01-15,Potato,Green Valley Mandi,28.63,2359,1.0
+2026-01-15,Potato,Metro Wholesale Hub,27.46,3313,0.96
+2026-01-15,Potato,North City Agro Hub,32.63,1512,1.0
+2026-01-15,Potato,Southern Central Market,30.26,958,1.0
+2026-01-15,Carrot,Green Valley Mandi,40.89,3052,1.0
+2026-01-15,Carrot,Metro Wholesale Hub,45.28,812,1.0
+2026-01-15,Carrot,North City Agro Hub,44.87,2744,1.0
+2026-01-15,Carrot,Southern Central Market,45.17,2266,1.0
+2026-01-15,Brinjal,Green Valley Mandi,34.51,2828,1.0
+2026-01-15,Brinjal,Metro Wholesale Hub,31.44,613,1.0
+2026-01-15,Brinjal,North City Agro Hub,32.33,861,1.0
+2026-01-15,Brinjal,Southern Central Market,32.17,2120,1.0
+2026-01-15,Cabbage,Green Valley Mandi,28.12,1224,1.0
+2026-01-15,Cabbage,Metro Wholesale Hub,25.33,439,1.0
+2026-01-15,Cabbage,North City Agro Hub,24.89,2180,0.82
+2026-01-15,Cabbage,Southern Central Market,28.58,3038,1.0
+2026-01-16,Tomato,Green Valley Mandi,29.79,998,1.0
+2026-01-16,Tomato,Metro Wholesale Hub,38.21,2518,1.0
+2026-01-16,Tomato,North City Agro Hub,31.65,1277,1.0
+2026-01-16,Tomato,Southern Central Market,30.02,1357,1.0
+2026-01-16,Onion,Green Valley Mandi,33.7,2072,1.0
+2026-01-16,Onion,Metro Wholesale Hub,38.68,860,1.0
+2026-01-16,Onion,North City Agro Hub,39.71,304,1.0
+2026-01-16,Onion,Southern Central Market,40.74,3074,1.0
+2026-01-16,Potato,Green Valley Mandi,30.45,1320,1.0
+2026-01-16,Potato,Metro Wholesale Hub,28.49,2897,1.0
+2026-01-16,Potato,North City Agro Hub,33.4,1937,1.0
+2026-01-16,Potato,Southern Central Market,27.28,399,1.0
+2026-01-16,Carrot,Green Valley Mandi,42.58,3076,0.98
+2026-01-16,Carrot,Metro Wholesale Hub,41.63,2806,0.97
+2026-01-16,Carrot,North City Agro Hub,44.15,2032,1.0
+2026-01-16,Carrot,Southern Central Market,41.87,3487,1.0
+2026-01-16,Brinjal,Green Valley Mandi,34.3,858,1.0
+2026-01-16,Brinjal,Metro Wholesale Hub,32.95,301,1.0
+2026-01-16,Brinjal,North City Agro Hub,33.56,3065,0.89
+2026-01-16,Brinjal,Southern Central Market,36.54,1604,1.0
+2026-01-16,Cabbage,Green Valley Mandi,23.14,3459,0.88
+2026-01-16,Cabbage,Metro Wholesale Hub,22.3,2593,1.0
+2026-01-16,Cabbage,North City Agro Hub,28.9,3172,1.0
+2026-01-16,Cabbage,Southern Central Market,22.12,2154,0.95
+2026-01-17,Tomato,Green Valley Mandi,36.07,2619,1.0
+2026-01-17,Tomato,Metro Wholesale Hub,33.38,3199,1.0
+2026-01-17,Tomato,North City Agro Hub,31.0,3405,0.99
+2026-01-17,Tomato,Southern Central Market,33.19,1824,1.0
+2026-01-17,Onion,Green Valley Mandi,37.74,1669,1.0
+2026-01-17,Onion,Metro Wholesale Hub,30.79,2156,1.0
+2026-01-17,Onion,North City Agro Hub,35.47,3399,0.94
+2026-01-17,Onion,Southern Central Market,38.4,1273,0.98
+2026-01-17,Potato,Green Valley Mandi,27.21,3400,1.0
+2026-01-17,Potato,Metro Wholesale Hub,24.49,442,0.98
+2026-01-17,Potato,North City Agro Hub,28.57,1312,0.97
+2026-01-17,Potato,Southern Central Market,27.73,1020,1.0
+2026-01-17,Carrot,Green Valley Mandi,48.13,751,1.0
+2026-01-17,Carrot,Metro Wholesale Hub,46.5,1766,1.0
+2026-01-17,Carrot,North City Agro Hub,45.33,2131,1.0
+2026-01-17,Carrot,Southern Central Market,43.62,569,1.0
+2026-01-17,Brinjal,Green Valley Mandi,34.2,1952,1.0
+2026-01-17,Brinjal,Metro Wholesale Hub,34.05,3281,0.96
+2026-01-17,Brinjal,North City Agro Hub,34.57,337,0.88
+2026-01-17,Brinjal,Southern Central Market,34.73,3064,1.0
+2026-01-17,Cabbage,Green Valley Mandi,28.87,1813,0.87
+2026-01-17,Cabbage,Metro Wholesale Hub,24.2,298,1.0
+2026-01-17,Cabbage,North City Agro Hub,29.15,866,1.0
+2026-01-17,Cabbage,Southern Central Market,27.07,1664,1.0
+2026-01-18,Tomato,Green Valley Mandi,32.05,2485,1.0
+2026-01-18,Tomato,Metro Wholesale Hub,32.45,2238,1.0
+2026-01-18,Tomato,North City Agro Hub,33.03,300,1.0
+2026-01-18,Tomato,Southern Central Market,33.02,2432,1.0
+2026-01-18,Onion,Green Valley Mandi,38.13,1499,0.98
+2026-01-18,Onion,Metro Wholesale Hub,34.6,2370,1.0
+2026-01-18,Onion,North City Agro Hub,36.37,3073,1.0
+2026-01-18,Onion,Southern Central Market,37.38,2636,1.0
+2026-01-18,Potato,Green Valley Mandi,27.92,1279,1.0
+2026-01-18,Potato,Metro Wholesale Hub,31.15,2715,1.0
+2026-01-18,Potato,North City Agro Hub,27.79,2898,1.0
+2026-01-18,Potato,Southern Central Market,28.83,219,1.0
+2026-01-18,Carrot,Green Valley Mandi,41.79,1507,0.88
+2026-01-18,Carrot,Metro Wholesale Hub,42.32,1680,1.0
+2026-01-18,Carrot,North City Agro Hub,42.93,949,0.9
+2026-01-18,Carrot,Southern Central Market,44.95,2405,0.99
+2026-01-18,Brinjal,Green Valley Mandi,32.81,1453,1.0
+2026-01-18,Brinjal,Metro Wholesale Hub,34.68,1781,1.0
+2026-01-18,Brinjal,North City Agro Hub,31.06,2114,0.85
+2026-01-18,Brinjal,Southern Central Market,40.35,2724,1.0
+2026-01-18,Cabbage,Green Valley Mandi,28.02,3353,1.0
+2026-01-18,Cabbage,Metro Wholesale Hub,25.9,3259,1.0
+2026-01-18,Cabbage,North City Agro Hub,24.64,1803,1.0
+2026-01-18,Cabbage,Southern Central Market,24.35,1214,0.95
+2026-01-19,Tomato,Green Valley Mandi,33.11,1227,1.0
+2026-01-19,Tomato,Metro Wholesale Hub,36.45,1099,1.0
+2026-01-19,Tomato,North City Agro Hub,30.2,797,1.0
+2026-01-19,Tomato,Southern Central Market,30.24,1933,1.0
+2026-01-19,Onion,Green Valley Mandi,35.16,2072,1.0
+2026-01-19,Onion,Metro Wholesale Hub,40.15,2015,1.0
+2026-01-19,Onion,North City Agro Hub,36.97,3339,1.0
+2026-01-19,Onion,Southern Central Market,39.68,3117,1.0
+2026-01-19,Potato,Green Valley Mandi,26.91,2216,0.99
+2026-01-19,Potato,Metro Wholesale Hub,31.53,3170,1.0
+2026-01-19,Potato,North City Agro Hub,25.55,2775,0.96
+2026-01-19,Potato,Southern Central Market,30.67,1598,1.0
+2026-01-19,Carrot,Green Valley Mandi,42.98,2258,1.0
+2026-01-19,Carrot,Metro Wholesale Hub,50.22,754,1.0
+2026-01-19,Carrot,North City Agro Hub,46.24,915,1.0
+2026-01-19,Carrot,Southern Central Market,47.72,2004,1.0
+2026-01-19,Brinjal,Green Valley Mandi,33.27,2161,0.92
+2026-01-19,Brinjal,Metro Wholesale Hub,35.45,650,1.0
+2026-01-19,Brinjal,North City Agro Hub,32.65,1613,1.0
+2026-01-19,Brinjal,Southern Central Market,37.1,3471,1.0
+2026-01-19,Cabbage,Green Valley Mandi,28.08,1104,1.0
+2026-01-19,Cabbage,Metro Wholesale Hub,23.91,1371,0.97
+2026-01-19,Cabbage,North City Agro Hub,26.75,423,1.0
+2026-01-19,Cabbage,Southern Central Market,25.11,1982,1.0
+2026-01-20,Tomato,Green Valley Mandi,33.6,1958,1.0
+2026-01-20,Tomato,Metro Wholesale Hub,29.84,2409,0.91
+2026-01-20,Tomato,North City Agro Hub,36.95,1735,1.0
+2026-01-20,Tomato,Southern Central Market,33.01,3360,1.0
+2026-01-20,Onion,Green Valley Mandi,38.12,863,1.0
+2026-01-20,Onion,Metro Wholesale Hub,34.48,1686,1.0
+2026-01-20,Onion,North City Agro Hub,34.93,2394,1.0
+2026-01-20,Onion,Southern Central Market,35.44,702,0.91
+2026-01-20,Potato,Green Valley Mandi,31.8,1919,1.0
+2026-01-20,Potato,Metro Wholesale Hub,26.9,2692,1.0
+2026-01-20,Potato,North City Agro Hub,29.1,2780,1.0
+2026-01-20,Potato,Southern Central Market,26.09,1388,0.95
+2026-01-20,Carrot,Green Valley Mandi,40.18,1510,1.0
+2026-01-20,Carrot,Metro Wholesale Hub,50.16,1901,1.0
+2026-01-20,Carrot,North City Agro Hub,44.76,3474,1.0
+2026-01-20,Carrot,Southern Central Market,43.81,3270,1.0
+2026-01-20,Brinjal,Green Valley Mandi,34.98,1456,1.0
+2026-01-20,Brinjal,Metro Wholesale Hub,36.19,1205,1.0
+2026-01-20,Brinjal,North City Agro Hub,34.33,772,1.0
+2026-01-20,Brinjal,Southern Central Market,32.18,3419,1.0
+2026-01-20,Cabbage,Green Valley Mandi,29.49,637,1.0
+2026-01-20,Cabbage,Metro Wholesale Hub,32.93,2723,1.0
+2026-01-20,Cabbage,North City Agro Hub,26.8,1515,0.98
+2026-01-20,Cabbage,Southern Central Market,25.84,424,0.99
+2026-01-21,Tomato,Green Valley Mandi,33.0,3387,1.0
+2026-01-21,Tomato,Metro Wholesale Hub,28.35,1870,0.94
+2026-01-21,Tomato,North City Agro Hub,30.51,2314,1.0
+2026-01-21,Tomato,Southern Central Market,34.21,2345,0.98
+2026-01-21,Onion,Green Valley Mandi,36.33,391,1.0
+2026-01-21,Onion,Metro Wholesale Hub,35.45,600,1.0
+2026-01-21,Onion,North City Agro Hub,35.33,2484,1.0
+2026-01-21,Onion,Southern Central Market,36.9,3489,1.0
+2026-01-21,Potato,Green Valley Mandi,29.95,1210,1.0
+2026-01-21,Potato,Metro Wholesale Hub,30.11,1606,1.0
+2026-01-21,Potato,North City Agro Hub,25.44,1413,1.0
+2026-01-21,Potato,Southern Central Market,31.88,2620,1.0
+2026-01-21,Carrot,Green Valley Mandi,43.42,263,0.78
+2026-01-21,Carrot,Metro Wholesale Hub,47.02,652,1.0
+2026-01-21,Carrot,North City Agro Hub,41.16,239,1.0
+2026-01-21,Carrot,Southern Central Market,42.37,2008,1.0
+2026-01-21,Brinjal,Green Valley Mandi,37.85,523,1.0
+2026-01-21,Brinjal,Metro Wholesale Hub,31.88,1271,1.0
+2026-01-21,Brinjal,North City Agro Hub,34.43,1440,1.0
+2026-01-21,Brinjal,Southern Central Market,32.67,2790,0.82
+2026-01-21,Cabbage,Green Valley Mandi,25.19,2470,1.0
+2026-01-21,Cabbage,Metro Wholesale Hub,22.86,2974,0.98
+2026-01-21,Cabbage,North City Agro Hub,32.25,2375,1.0
+2026-01-21,Cabbage,Southern Central Market,27.55,2225,1.0
+2026-01-22,Tomato,Green Valley Mandi,33.01,695,1.0
+2026-01-22,Tomato,Metro Wholesale Hub,33.15,2444,1.0
+2026-01-22,Tomato,North City Agro Hub,32.01,435,1.0
+2026-01-22,Tomato,Southern Central Market,30.92,1178,1.0
+2026-01-22,Onion,Green Valley Mandi,39.93,2382,1.0
+2026-01-22,Onion,Metro Wholesale Hub,35.8,524,1.0
+2026-01-22,Onion,North City Agro Hub,39.89,1074,1.0
+2026-01-22,Onion,Southern Central Market,38.45,1460,1.0
+2026-01-22,Potato,Green Valley Mandi,28.12,2229,1.0
+2026-01-22,Potato,Metro Wholesale Hub,30.53,1949,1.0
+2026-01-22,Potato,North City Agro Hub,27.32,3433,1.0
+2026-01-22,Potato,Southern Central Market,32.57,2668,1.0
+2026-01-22,Carrot,Green Valley Mandi,46.27,622,1.0
+2026-01-22,Carrot,Metro Wholesale Hub,46.32,941,1.0
+2026-01-22,Carrot,North City Agro Hub,42.32,1650,0.83
+2026-01-22,Carrot,Southern Central Market,46.38,994,1.0
+2026-01-22,Brinjal,Green Valley Mandi,34.37,3126,1.0
+2026-01-22,Brinjal,Metro Wholesale Hub,31.58,2892,1.0
+2026-01-22,Brinjal,North City Agro Hub,34.51,2691,1.0
+2026-01-22,Brinjal,Southern Central Market,37.96,2604,1.0
+2026-01-22,Cabbage,Green Valley Mandi,28.58,785,1.0
+2026-01-22,Cabbage,Metro Wholesale Hub,27.74,3293,1.0
+2026-01-22,Cabbage,North City Agro Hub,27.93,2898,1.0
+2026-01-22,Cabbage,Southern Central Market,27.0,2974,0.96
+2026-01-23,Tomato,Green Valley Mandi,33.74,2148,1.0
+2026-01-23,Tomato,Metro Wholesale Hub,28.22,2064,1.0
+2026-01-23,Tomato,North City Agro Hub,34.86,2299,1.0
+2026-01-23,Tomato,Southern Central Market,31.42,1723,1.0
+2026-01-23,Onion,Green Valley Mandi,36.45,2840,0.98
+2026-01-23,Onion,Metro Wholesale Hub,37.62,2619,0.95
+2026-01-23,Onion,North City Agro Hub,33.98,1372,1.0
+2026-01-23,Onion,Southern Central Market,37.67,217,1.0
+2026-01-23,Potato,Green Valley Mandi,27.01,3361,1.0
+2026-01-23,Potato,Metro Wholesale Hub,25.35,691,0.92
+2026-01-23,Potato,North City Agro Hub,30.78,3487,1.0
+2026-01-23,Potato,Southern Central Market,26.93,2582,0.85
+2026-01-23,Carrot,Green Valley Mandi,45.53,1492,1.0
+2026-01-23,Carrot,Metro Wholesale Hub,49.18,210,1.0
+2026-01-23,Carrot,North City Agro Hub,41.16,2820,1.0
+2026-01-23,Carrot,Southern Central Market,45.43,1787,0.98
+2026-01-23,Brinjal,Green Valley Mandi,33.56,2113,1.0
+2026-01-23,Brinjal,Metro Wholesale Hub,39.63,2191,1.0
+2026-01-23,Brinjal,North City Agro Hub,37.53,1090,1.0
+2026-01-23,Brinjal,Southern Central Market,34.96,454,1.0
+2026-01-23,Cabbage,Green Valley Mandi,26.55,2790,1.0
+2026-01-23,Cabbage,Metro Wholesale Hub,29.34,1906,1.0
+2026-01-23,Cabbage,North City Agro Hub,24.12,1283,1.0
+2026-01-23,Cabbage,Southern Central Market,24.86,928,1.0
+2026-01-24,Tomato,Green Valley Mandi,36.78,3494,1.0
+2026-01-24,Tomato,Metro Wholesale Hub,33.47,1590,1.0
+2026-01-24,Tomato,North City Agro Hub,36.05,590,1.0
+2026-01-24,Tomato,Southern Central Market,35.87,1466,1.0
+2026-01-24,Onion,Green Valley Mandi,41.71,808,1.0
+2026-01-24,Onion,Metro Wholesale Hub,33.47,286,0.91
+2026-01-24,Onion,North City Agro Hub,37.35,1185,0.91
+2026-01-24,Onion,Southern Central Market,39.58,2978,1.0
+2026-01-24,Potato,Green Valley Mandi,30.28,1712,1.0
+2026-01-24,Potato,Metro Wholesale Hub,26.22,465,1.0
+2026-01-24,Potato,North City Agro Hub,28.93,1641,1.0
+2026-01-24,Potato,Southern Central Market,31.25,724,1.0
+2026-01-24,Carrot,Green Valley Mandi,42.5,2679,1.0
+2026-01-24,Carrot,Metro Wholesale Hub,45.88,427,1.0
+2026-01-24,Carrot,North City Agro Hub,44.75,1063,1.0
+2026-01-24,Carrot,Southern Central Market,45.88,1023,1.0
+2026-01-24,Brinjal,Green Valley Mandi,37.28,1684,1.0
+2026-01-24,Brinjal,Metro Wholesale Hub,33.68,406,1.0
+2026-01-24,Brinjal,North City Agro Hub,28.94,1346,1.0
+2026-01-24,Brinjal,Southern Central Market,35.61,2048,1.0
+2026-01-24,Cabbage,Green Valley Mandi,23.09,2611,0.97
+2026-01-24,Cabbage,Metro Wholesale Hub,24.22,2065,1.0
+2026-01-24,Cabbage,North City Agro Hub,28.16,2208,1.0
+2026-01-24,Cabbage,Southern Central Market,24.98,699,1.0
+2026-01-25,Tomato,Green Valley Mandi,31.16,3007,0.98
+2026-01-25,Tomato,Metro Wholesale Hub,35.54,578,1.0
+2026-01-25,Tomato,North City Agro Hub,34.07,423,1.0
+2026-01-25,Tomato,Southern Central Market,33.95,469,1.0
+2026-01-25,Onion,Green Valley Mandi,34.32,747,0.74
+2026-01-25,Onion,Metro Wholesale Hub,35.88,1558,1.0
+2026-01-25,Onion,North City Agro Hub,38.55,405,1.0
+2026-01-25,Onion,Southern Central Market,40.49,1715,1.0
+2026-01-25,Potato,Green Valley Mandi,27.38,743,0.99
+2026-01-25,Potato,Metro Wholesale Hub,31.9,1913,1.0
+2026-01-25,Potato,North City Agro Hub,29.81,3102,1.0
+2026-01-25,Potato,Southern Central Market,28.1,1689,1.0
+2026-01-25,Carrot,Green Valley Mandi,47.21,1977,1.0
+2026-01-25,Carrot,Metro Wholesale Hub,42.56,2367,1.0
+2026-01-25,Carrot,North City Agro Hub,43.93,2759,1.0
+2026-01-25,Carrot,Southern Central Market,40.42,2816,1.0
+2026-01-25,Brinjal,Green Valley Mandi,39.68,2833,1.0
+2026-01-25,Brinjal,Metro Wholesale Hub,36.91,1958,1.0
+2026-01-25,Brinjal,North City Agro Hub,36.21,2817,1.0
+2026-01-25,Brinjal,Southern Central Market,37.08,3190,1.0
+2026-01-25,Cabbage,Green Valley Mandi,26.16,807,1.0
+2026-01-25,Cabbage,Metro Wholesale Hub,27.74,701,1.0
+2026-01-25,Cabbage,North City Agro Hub,32.15,475,1.0
+2026-01-25,Cabbage,Southern Central Market,27.48,1867,1.0
+2026-01-26,Tomato,Green Valley Mandi,32.78,3447,1.0
+2026-01-26,Tomato,Metro Wholesale Hub,35.85,747,1.0
+2026-01-26,Tomato,North City Agro Hub,32.51,735,1.0
+2026-01-26,Tomato,Southern Central Market,33.06,1940,1.0
+2026-01-26,Onion,Green Valley Mandi,38.43,462,1.0
+2026-01-26,Onion,Metro Wholesale Hub,34.96,3031,1.0
+2026-01-26,Onion,North City Agro Hub,37.4,2543,1.0
+2026-01-26,Onion,Southern Central Market,36.22,2911,0.87
+2026-01-26,Potato,Green Valley Mandi,23.67,1830,0.93
+2026-01-26,Potato,Metro Wholesale Hub,27.73,773,1.0
+2026-01-26,Potato,North City Agro Hub,31.08,532,1.0
+2026-01-26,Potato,Southern Central Market,27.56,1348,1.0
+2026-01-26,Carrot,Green Valley Mandi,49.02,2348,1.0
+2026-01-26,Carrot,Metro Wholesale Hub,41.18,2976,1.0
+2026-01-26,Carrot,North City Agro Hub,45.99,2292,1.0
+2026-01-26,Carrot,Southern Central Market,45.91,1272,0.99
+2026-01-26,Brinjal,Green Valley Mandi,33.82,777,1.0
+2026-01-26,Brinjal,Metro Wholesale Hub,33.97,2962,1.0
+2026-01-26,Brinjal,North City Agro Hub,37.16,2490,0.98
+2026-01-26,Brinjal,Southern Central Market,30.14,901,1.0
+2026-01-26,Cabbage,Green Valley Mandi,28.26,3074,1.0
+2026-01-26,Cabbage,Metro Wholesale Hub,28.79,2394,1.0
+2026-01-26,Cabbage,North City Agro Hub,28.0,2413,1.0
+2026-01-26,Cabbage,Southern Central Market,24.56,1675,1.0
+2026-01-27,Tomato,Green Valley Mandi,35.7,2003,1.0
+2026-01-27,Tomato,Metro Wholesale Hub,33.57,565,1.0
+2026-01-27,Tomato,North City Agro Hub,31.6,2641,1.0
+2026-01-27,Tomato,Southern Central Market,32.38,3032,1.0
+2026-01-27,Onion,Green Valley Mandi,38.22,2688,1.0
+2026-01-27,Onion,Metro Wholesale Hub,39.16,1129,1.0
+2026-01-27,Onion,North City Agro Hub,37.85,518,1.0
+2026-01-27,Onion,Southern Central Market,32.22,2174,0.97
+2026-01-27,Potato,Green Valley Mandi,26.3,2652,0.94
+2026-01-27,Potato,Metro Wholesale Hub,30.0,2157,1.0
+2026-01-27,Potato,North City Agro Hub,28.67,2822,1.0
+2026-01-27,Potato,Southern Central Market,29.14,3484,1.0
+2026-01-27,Carrot,Green Valley Mandi,45.11,410,1.0
+2026-01-27,Carrot,Metro Wholesale Hub,45.8,579,1.0
+2026-01-27,Carrot,North City Agro Hub,47.37,3100,1.0
+2026-01-27,Carrot,Southern Central Market,46.57,1620,1.0
+2026-01-27,Brinjal,Green Valley Mandi,33.3,2753,0.87
+2026-01-27,Brinjal,Metro Wholesale Hub,37.15,1663,1.0
+2026-01-27,Brinjal,North City Agro Hub,38.96,2152,1.0
+2026-01-27,Brinjal,Southern Central Market,32.4,1890,1.0
+2026-01-27,Cabbage,Green Valley Mandi,26.32,1809,1.0
+2026-01-27,Cabbage,Metro Wholesale Hub,27.99,2182,1.0
+2026-01-27,Cabbage,North City Agro Hub,27.04,2292,1.0
+2026-01-27,Cabbage,Southern Central Market,26.67,1394,1.0
+2026-01-28,Tomato,Green Valley Mandi,31.34,662,1.0
+2026-01-28,Tomato,Metro Wholesale Hub,32.32,847,0.87
+2026-01-28,Tomato,North City Agro Hub,29.11,883,1.0
+2026-01-28,Tomato,Southern Central Market,32.36,225,1.0
+2026-01-28,Onion,Green Valley Mandi,36.1,2848,0.99
+2026-01-28,Onion,Metro Wholesale Hub,38.07,1168,1.0
+2026-01-28,Onion,North City Agro Hub,36.47,487,1.0
+2026-01-28,Onion,Southern Central Market,34.65,1339,1.0
+2026-01-28,Potato,Green Valley Mandi,31.56,1828,1.0
+2026-01-28,Potato,Metro Wholesale Hub,27.87,1502,1.0
+2026-01-28,Potato,North City Agro Hub,24.36,3195,0.85
+2026-01-28,Potato,Southern Central Market,30.8,1220,1.0
+2026-01-28,Carrot,Green Valley Mandi,43.66,1050,1.0
+2026-01-28,Carrot,Metro Wholesale Hub,45.23,2465,1.0
+2026-01-28,Carrot,North City Agro Hub,44.2,1705,0.96
+2026-01-28,Carrot,Southern Central Market,42.65,1582,1.0
+2026-01-28,Brinjal,Green Valley Mandi,34.54,464,1.0
+2026-01-28,Brinjal,Metro Wholesale Hub,36.15,2406,1.0
+2026-01-28,Brinjal,North City Agro Hub,32.14,2159,1.0
+2026-01-28,Brinjal,Southern Central Market,35.39,3083,1.0
+2026-01-28,Cabbage,Green Valley Mandi,25.34,3178,1.0
+2026-01-28,Cabbage,Metro Wholesale Hub,27.02,669,1.0
+2026-01-28,Cabbage,North City Agro Hub,26.79,1173,1.0
+2026-01-28,Cabbage,Southern Central Market,33.56,344,1.0
+2026-01-29,Tomato,Green Valley Mandi,33.18,1332,0.99
+2026-01-29,Tomato,Metro Wholesale Hub,34.92,2990,1.0
+2026-01-29,Tomato,North City Agro Hub,31.17,2420,1.0
+2026-01-29,Tomato,Southern Central Market,30.42,2803,0.93
+2026-01-29,Onion,Green Valley Mandi,40.26,2913,1.0
+2026-01-29,Onion,Metro Wholesale Hub,32.23,2121,0.93
+2026-01-29,Onion,North City Agro Hub,40.04,2528,0.96
+2026-01-29,Onion,Southern Central Market,34.32,750,1.0
+2026-01-29,Potato,Green Valley Mandi,26.02,3137,1.0
+2026-01-29,Potato,Metro Wholesale Hub,26.37,283,1.0
+2026-01-29,Potato,North City Agro Hub,32.06,1323,1.0
+2026-01-29,Potato,Southern Central Market,28.41,1227,1.0
+2026-01-29,Carrot,Green Valley Mandi,47.19,1403,1.0
+2026-01-29,Carrot,Metro Wholesale Hub,49.51,663,1.0
+2026-01-29,Carrot,North City Agro Hub,43.6,1868,1.0
+2026-01-29,Carrot,Southern Central Market,44.53,328,1.0
+2026-01-29,Brinjal,Green Valley Mandi,34.56,728,1.0
+2026-01-29,Brinjal,Metro Wholesale Hub,30.27,3170,0.97
+2026-01-29,Brinjal,North City Agro Hub,36.53,2189,1.0
+2026-01-29,Brinjal,Southern Central Market,30.93,1323,0.87
+2026-01-29,Cabbage,Green Valley Mandi,23.8,2027,1.0
+2026-01-29,Cabbage,Metro Wholesale Hub,30.71,2951,1.0
+2026-01-29,Cabbage,North City Agro Hub,22.28,1055,0.95
+2026-01-29,Cabbage,Southern Central Market,23.63,3389,0.95
+2026-01-30,Tomato,Green Valley Mandi,27.73,2115,1.0
+2026-01-30,Tomato,Metro Wholesale Hub,32.25,2266,0.97
+2026-01-30,Tomato,North City Agro Hub,26.35,3479,0.94
+2026-01-30,Tomato,Southern Central Market,33.4,2078,1.0
+2026-01-30,Onion,Green Valley Mandi,33.6,1503,1.0
+2026-01-30,Onion,Metro Wholesale Hub,36.6,1991,1.0
+2026-01-30,Onion,North City Agro Hub,37.31,1960,1.0
+2026-01-30,Onion,Southern Central Market,35.77,2820,1.0
+2026-01-30,Potato,Green Valley Mandi,30.23,3315,1.0
+2026-01-30,Potato,Metro Wholesale Hub,28.36,3437,0.97
+2026-01-30,Potato,North City Agro Hub,31.49,2142,1.0
+2026-01-30,Potato,Southern Central Market,25.05,870,0.94
+2026-01-30,Carrot,Green Valley Mandi,43.19,1887,1.0
+2026-01-30,Carrot,Metro Wholesale Hub,51.46,3056,1.0
+2026-01-30,Carrot,North City Agro Hub,44.54,2930,1.0
+2026-01-30,Carrot,Southern Central Market,45.71,3354,1.0
+2026-01-30,Brinjal,Green Valley Mandi,34.18,3018,1.0
+2026-01-30,Brinjal,Metro Wholesale Hub,37.59,3147,1.0
+2026-01-30,Brinjal,North City Agro Hub,36.16,2267,0.81
+2026-01-30,Brinjal,Southern Central Market,39.57,2584,1.0
+2026-01-30,Cabbage,Green Valley Mandi,24.74,1188,1.0
+2026-01-30,Cabbage,Metro Wholesale Hub,29.54,1119,1.0
+2026-01-30,Cabbage,North City Agro Hub,29.06,1172,1.0
+2026-01-30,Cabbage,Southern Central Market,27.96,671,1.0
+2026-01-31,Tomato,Green Valley Mandi,34.55,2373,1.0
+2026-01-31,Tomato,Metro Wholesale Hub,34.01,2224,1.0
+2026-01-31,Tomato,North City Agro Hub,32.48,456,0.99
+2026-01-31,Tomato,Southern Central Market,28.45,417,0.84
+2026-01-31,Onion,Green Valley Mandi,34.57,2867,1.0
+2026-01-31,Onion,Metro Wholesale Hub,36.62,1188,1.0
+2026-01-31,Onion,North City Agro Hub,36.55,2821,0.99
+2026-01-31,Onion,Southern Central Market,36.1,440,1.0
+2026-01-31,Potato,Green Valley Mandi,24.53,966,0.93
+2026-01-31,Potato,Metro Wholesale Hub,30.73,3266,1.0
+2026-01-31,Potato,North City Agro Hub,30.62,1260,1.0
+2026-01-31,Potato,Southern Central Market,24.69,2313,1.0
+2026-01-31,Carrot,Green Valley Mandi,44.7,1380,1.0
+2026-01-31,Carrot,Metro Wholesale Hub,42.41,3132,1.0
+2026-01-31,Carrot,North City Agro Hub,37.0,2133,0.98
+2026-01-31,Carrot,Southern Central Market,42.92,2452,1.0
+2026-01-31,Brinjal,Green Valley Mandi,36.56,2914,1.0
+2026-01-31,Brinjal,Metro Wholesale Hub,35.14,1916,1.0
+2026-01-31,Brinjal,North City Agro Hub,35.53,1095,1.0
+2026-01-31,Brinjal,Southern Central Market,29.96,641,1.0
+2026-01-31,Cabbage,Green Valley Mandi,25.24,2670,1.0
+2026-01-31,Cabbage,Metro Wholesale Hub,24.98,1111,1.0
+2026-01-31,Cabbage,North City Agro Hub,25.73,2969,1.0
+2026-01-31,Cabbage,Southern Central Market,24.4,536,1.0
+2026-02-01,Tomato,Green Valley Mandi,29.03,2980,0.94
+2026-02-01,Tomato,Metro Wholesale Hub,34.97,3143,1.0
+2026-02-01,Tomato,North City Agro Hub,34.53,1445,1.0
+2026-02-01,Tomato,Southern Central Market,32.23,1479,1.0
+2026-02-01,Onion,Green Valley Mandi,39.95,214,1.0
+2026-02-01,Onion,Metro Wholesale Hub,37.7,2399,1.0
+2026-02-01,Onion,North City Agro Hub,36.62,1183,1.0
+2026-02-01,Onion,Southern Central Market,36.91,2325,1.0
+2026-02-01,Potato,Green Valley Mandi,28.05,3357,1.0
+2026-02-01,Potato,Metro Wholesale Hub,21.32,1710,0.95
+2026-02-01,Potato,North City Agro Hub,27.02,1420,0.94
+2026-02-01,Potato,Southern Central Market,31.49,3006,1.0
+2026-02-01,Carrot,Green Valley Mandi,45.95,1758,0.96
+2026-02-01,Carrot,Metro Wholesale Hub,43.72,2436,1.0
+2026-02-01,Carrot,North City Agro Hub,40.51,650,1.0
+2026-02-01,Carrot,Southern Central Market,47.58,1241,1.0
+2026-02-01,Brinjal,Green Valley Mandi,31.42,2553,1.0
+2026-02-01,Brinjal,Metro Wholesale Hub,34.88,1148,1.0
+2026-02-01,Brinjal,North City Agro Hub,33.04,567,1.0
+2026-02-01,Brinjal,Southern Central Market,30.04,2957,1.0
+2026-02-01,Cabbage,Green Valley Mandi,25.83,1826,0.99
+2026-02-01,Cabbage,Metro Wholesale Hub,28.35,2163,0.9
+2026-02-01,Cabbage,North City Agro Hub,26.35,3379,1.0
+2026-02-01,Cabbage,Southern Central Market,31.44,1229,1.0
+2026-02-02,Tomato,Green Valley Mandi,34.02,1920,1.0
+2026-02-02,Tomato,Metro Wholesale Hub,31.64,1076,1.0
+2026-02-02,Tomato,North City Agro Hub,32.48,1348,1.0
+2026-02-02,Tomato,Southern Central Market,34.7,3414,0.98
+2026-02-02,Onion,Green Valley Mandi,36.66,2775,1.0
+2026-02-02,Onion,Metro Wholesale Hub,30.55,1199,0.88
+2026-02-02,Onion,North City Agro Hub,35.97,2666,0.9
+2026-02-02,Onion,Southern Central Market,34.49,3360,1.0
+2026-02-02,Potato,Green Valley Mandi,28.28,3377,1.0
+2026-02-02,Potato,Metro Wholesale Hub,27.72,943,1.0
+2026-02-02,Potato,North City Agro Hub,27.29,2253,1.0
+2026-02-02,Potato,Southern Central Market,29.21,684,1.0
+2026-02-02,Carrot,Green Valley Mandi,45.48,1480,1.0
+2026-02-02,Carrot,Metro Wholesale Hub,41.3,1339,1.0
+2026-02-02,Carrot,North City Agro Hub,43.64,1750,1.0
+2026-02-02,Carrot,Southern Central Market,45.05,405,1.0
+2026-02-02,Brinjal,Green Valley Mandi,32.14,643,1.0
+2026-02-02,Brinjal,Metro Wholesale Hub,34.32,998,1.0
+2026-02-02,Brinjal,North City Agro Hub,39.29,451,1.0
+2026-02-02,Brinjal,Southern Central Market,36.33,1716,1.0
+2026-02-02,Cabbage,Green Valley Mandi,20.7,344,1.0
+2026-02-02,Cabbage,Metro Wholesale Hub,25.73,890,0.96
+2026-02-02,Cabbage,North City Agro Hub,25.16,3370,1.0
+2026-02-02,Cabbage,Southern Central Market,26.35,1056,1.0
+2026-02-03,Tomato,Green Valley Mandi,37.1,441,1.0
+2026-02-03,Tomato,Metro Wholesale Hub,32.45,827,1.0
+2026-02-03,Tomato,North City Agro Hub,33.11,2699,1.0
+2026-02-03,Tomato,Southern Central Market,31.83,2570,0.94
+2026-02-03,Onion,Green Valley Mandi,37.84,2399,0.96
+2026-02-03,Onion,Metro Wholesale Hub,36.62,2746,0.95
+2026-02-03,Onion,North City Agro Hub,35.26,229,1.0
+2026-02-03,Onion,Southern Central Market,37.59,954,1.0
+2026-02-03,Potato,Green Valley Mandi,24.92,1261,1.0
+2026-02-03,Potato,Metro Wholesale Hub,29.22,514,1.0
+2026-02-03,Potato,North City Agro Hub,26.95,1786,1.0
+2026-02-03,Potato,Southern Central Market,26.05,1153,1.0
+2026-02-03,Carrot,Green Valley Mandi,45.9,3477,1.0
+2026-02-03,Carrot,Metro Wholesale Hub,40.68,2689,0.85
+2026-02-03,Carrot,North City Agro Hub,39.38,2798,1.0
+2026-02-03,Carrot,Southern Central Market,45.06,1383,0.91
+2026-02-03,Brinjal,Green Valley Mandi,31.01,832,1.0
+2026-02-03,Brinjal,Metro Wholesale Hub,30.23,328,1.0
+2026-02-03,Brinjal,North City Agro Hub,33.02,3336,1.0
+2026-02-03,Brinjal,Southern Central Market,30.19,2114,1.0
+2026-02-03,Cabbage,Green Valley Mandi,30.09,1132,1.0
+2026-02-03,Cabbage,Metro Wholesale Hub,27.99,3323,1.0
+2026-02-03,Cabbage,North City Agro Hub,25.57,2775,1.0
+2026-02-03,Cabbage,Southern Central Market,25.14,875,0.72
+2026-02-04,Tomato,Green Valley Mandi,28.71,1294,1.0
+2026-02-04,Tomato,Metro Wholesale Hub,30.92,434,1.0
+2026-02-04,Tomato,North City Agro Hub,25.33,2875,0.97
+2026-02-04,Tomato,Southern Central Market,30.64,2488,1.0
+2026-02-04,Onion,Green Valley Mandi,37.54,700,1.0
+2026-02-04,Onion,Metro Wholesale Hub,36.11,1132,1.0
+2026-02-04,Onion,North City Agro Hub,34.58,621,1.0
+2026-02-04,Onion,Southern Central Market,37.56,380,0.83
+2026-02-04,Potato,Green Valley Mandi,25.12,960,0.91
+2026-02-04,Potato,Metro Wholesale Hub,30.88,2999,1.0
+2026-02-04,Potato,North City Agro Hub,23.52,1273,0.92
+2026-02-04,Potato,Southern Central Market,30.0,799,1.0
+2026-02-04,Carrot,Green Valley Mandi,45.8,2862,1.0
+2026-02-04,Carrot,Metro Wholesale Hub,47.49,2381,0.92
+2026-02-04,Carrot,North City Agro Hub,44.05,2540,0.97
+2026-02-04,Carrot,Southern Central Market,45.04,2126,1.0
+2026-02-04,Brinjal,Green Valley Mandi,35.46,1178,0.94
+2026-02-04,Brinjal,Metro Wholesale Hub,36.26,538,1.0
+2026-02-04,Brinjal,North City Agro Hub,38.83,1418,1.0
+2026-02-04,Brinjal,Southern Central Market,36.54,1723,1.0
+2026-02-04,Cabbage,Green Valley Mandi,26.41,2605,1.0
+2026-02-04,Cabbage,Metro Wholesale Hub,24.78,2863,1.0
+2026-02-04,Cabbage,North City Agro Hub,24.44,1307,0.95
+2026-02-04,Cabbage,Southern Central Market,28.48,2054,1.0
+2026-02-05,Tomato,Green Valley Mandi,31.6,1455,1.0
+2026-02-05,Tomato,Metro Wholesale Hub,32.75,2623,1.0
+2026-02-05,Tomato,North City Agro Hub,30.88,2968,1.0
+2026-02-05,Tomato,Southern Central Market,31.46,975,1.0
+2026-02-05,Onion,Green Valley Mandi,37.84,2003,1.0
+2026-02-05,Onion,Metro Wholesale Hub,40.16,3046,1.0
+2026-02-05,Onion,North City Agro Hub,36.85,2023,1.0
+2026-02-05,Onion,Southern Central Market,33.12,3055,0.99
+2026-02-05,Potato,Green Valley Mandi,26.42,1157,0.96
+2026-02-05,Potato,Metro Wholesale Hub,28.56,2829,1.0
+2026-02-05,Potato,North City Agro Hub,29.32,2086,0.97
+2026-02-05,Potato,Southern Central Market,27.79,1149,1.0
+2026-02-05,Carrot,Green Valley Mandi,41.04,2250,0.88
+2026-02-05,Carrot,Metro Wholesale Hub,46.66,1534,1.0
+2026-02-05,Carrot,North City Agro Hub,42.28,2461,0.86
+2026-02-05,Carrot,Southern Central Market,42.53,1433,1.0
+2026-02-05,Brinjal,Green Valley Mandi,34.02,2415,1.0
+2026-02-05,Brinjal,Metro Wholesale Hub,30.65,1580,1.0
+2026-02-05,Brinjal,North City Agro Hub,32.58,1116,1.0
+2026-02-05,Brinjal,Southern Central Market,32.35,3435,0.87
+2026-02-05,Cabbage,Green Valley Mandi,25.7,791,1.0
+2026-02-05,Cabbage,Metro Wholesale Hub,29.4,2525,1.0
+2026-02-05,Cabbage,North City Agro Hub,21.0,1512,0.88
+2026-02-05,Cabbage,Southern Central Market,23.54,1794,0.97
+2026-02-06,Tomato,Green Valley Mandi,29.07,2367,0.92
+2026-02-06,Tomato,Metro Wholesale Hub,31.6,454,1.0
+2026-02-06,Tomato,North City Agro Hub,30.01,2176,1.0
+2026-02-06,Tomato,Southern Central Market,35.12,1082,1.0
+2026-02-06,Onion,Green Valley Mandi,37.41,2531,0.97
+2026-02-06,Onion,Metro Wholesale Hub,31.44,1094,1.0
+2026-02-06,Onion,North City Agro Hub,37.92,3324,1.0
+2026-02-06,Onion,Southern Central Market,34.84,2139,1.0
+2026-02-06,Potato,Green Valley Mandi,30.0,1546,1.0
+2026-02-06,Potato,Metro Wholesale Hub,27.49,1035,1.0
+2026-02-06,Potato,North City Agro Hub,28.81,1516,1.0
+2026-02-06,Potato,Southern Central Market,26.41,2419,1.0
+2026-02-06,Carrot,Green Valley Mandi,43.32,505,1.0
+2026-02-06,Carrot,Metro Wholesale Hub,44.17,1632,1.0
+2026-02-06,Carrot,North City Agro Hub,42.29,2587,0.87
+2026-02-06,Carrot,Southern Central Market,43.42,2223,1.0
+2026-02-06,Brinjal,Green Valley Mandi,30.15,2556,1.0
+2026-02-06,Brinjal,Metro Wholesale Hub,34.28,245,1.0
+2026-02-06,Brinjal,North City Agro Hub,31.42,1093,0.95
+2026-02-06,Brinjal,Southern Central Market,37.64,2202,1.0
+2026-02-06,Cabbage,Green Valley Mandi,23.93,3339,1.0
+2026-02-06,Cabbage,Metro Wholesale Hub,26.4,2915,1.0
+2026-02-06,Cabbage,North City Agro Hub,25.57,860,1.0
+2026-02-06,Cabbage,Southern Central Market,28.92,2635,1.0
+2026-02-07,Tomato,Green Valley Mandi,29.22,1424,1.0
+2026-02-07,Tomato,Metro Wholesale Hub,31.51,1976,1.0
+2026-02-07,Tomato,North City Agro Hub,29.16,3154,0.88
+2026-02-07,Tomato,Southern Central Market,33.89,1699,1.0
+2026-02-07,Onion,Green Valley Mandi,31.78,2528,1.0
+2026-02-07,Onion,Metro Wholesale Hub,31.09,2342,0.78
+2026-02-07,Onion,North City Agro Hub,33.75,1664,1.0
+2026-02-07,Onion,Southern Central Market,33.4,1820,1.0
+2026-02-07,Potato,Green Valley Mandi,25.89,2362,1.0
+2026-02-07,Potato,Metro Wholesale Hub,25.38,729,0.98
+2026-02-07,Potato,North City Agro Hub,29.1,2886,1.0
+2026-02-07,Potato,Southern Central Market,25.39,1154,1.0
+2026-02-07,Carrot,Green Valley Mandi,40.41,1899,0.92
+2026-02-07,Carrot,Metro Wholesale Hub,37.76,1367,1.0
+2026-02-07,Carrot,North City Agro Hub,44.33,1215,1.0
+2026-02-07,Carrot,Southern Central Market,40.26,1868,0.87
+2026-02-07,Brinjal,Green Valley Mandi,32.55,2026,0.96
+2026-02-07,Brinjal,Metro Wholesale Hub,29.62,3034,1.0
+2026-02-07,Brinjal,North City Agro Hub,35.43,3033,1.0
+2026-02-07,Brinjal,Southern Central Market,32.15,2214,1.0
+2026-02-07,Cabbage,Green Valley Mandi,26.31,791,1.0
+2026-02-07,Cabbage,Metro Wholesale Hub,22.53,587,1.0
+2026-02-07,Cabbage,North City Agro Hub,27.56,1899,1.0
+2026-02-07,Cabbage,Southern Central Market,24.42,1369,1.0
+2026-02-08,Tomato,Green Valley Mandi,30.31,1913,1.0
+2026-02-08,Tomato,Metro Wholesale Hub,27.31,390,1.0
+2026-02-08,Tomato,North City Agro Hub,27.41,924,0.93
+2026-02-08,Tomato,Southern Central Market,31.14,2037,1.0
+2026-02-08,Onion,Green Valley Mandi,30.89,1984,0.79
+2026-02-08,Onion,Metro Wholesale Hub,37.57,766,1.0
+2026-02-08,Onion,North City Agro Hub,28.27,3072,0.94
+2026-02-08,Onion,Southern Central Market,36.23,580,1.0
+2026-02-08,Potato,Green Valley Mandi,24.54,1312,1.0
+2026-02-08,Potato,Metro Wholesale Hub,27.94,880,1.0
+2026-02-08,Potato,North City Agro Hub,29.0,874,1.0
+2026-02-08,Potato,Southern Central Market,20.15,259,0.95
+2026-02-08,Carrot,Green Valley Mandi,49.41,2273,1.0
+2026-02-08,Carrot,Metro Wholesale Hub,40.12,232,1.0
+2026-02-08,Carrot,North City Agro Hub,43.56,2959,1.0
+2026-02-08,Carrot,Southern Central Market,43.76,1800,1.0
+2026-02-08,Brinjal,Green Valley Mandi,35.6,1689,1.0
+2026-02-08,Brinjal,Metro Wholesale Hub,33.69,3112,1.0
+2026-02-08,Brinjal,North City Agro Hub,30.86,1479,1.0
+2026-02-08,Brinjal,Southern Central Market,32.17,1987,1.0
+2026-02-08,Cabbage,Green Valley Mandi,23.34,1439,1.0
+2026-02-08,Cabbage,Metro Wholesale Hub,24.12,3490,1.0
+2026-02-08,Cabbage,North City Agro Hub,20.17,926,1.0
+2026-02-08,Cabbage,Southern Central Market,21.72,426,0.85
+2026-02-09,Tomato,Green Valley Mandi,29.07,2585,0.8
+2026-02-09,Tomato,Metro Wholesale Hub,33.8,227,1.0
+2026-02-09,Tomato,North City Agro Hub,32.21,1797,0.96
+2026-02-09,Tomato,Southern Central Market,31.25,419,1.0
+2026-02-09,Onion,Green Valley Mandi,35.72,2780,1.0
+2026-02-09,Onion,Metro Wholesale Hub,36.46,1909,1.0
+2026-02-09,Onion,North City Agro Hub,35.6,2247,0.97
+2026-02-09,Onion,Southern Central Market,32.78,843,1.0
+2026-02-09,Potato,Green Valley Mandi,27.32,3197,1.0
+2026-02-09,Potato,Metro Wholesale Hub,27.93,2358,1.0
+2026-02-09,Potato,North City Agro Hub,27.05,2286,1.0
+2026-02-09,Potato,Southern Central Market,26.35,2564,0.93
+2026-02-09,Carrot,Green Valley Mandi,40.46,1235,0.94
+2026-02-09,Carrot,Metro Wholesale Hub,40.68,1602,0.94
+2026-02-09,Carrot,North City Agro Hub,42.62,820,1.0
+2026-02-09,Carrot,Southern Central Market,43.13,1463,0.99
+2026-02-09,Brinjal,Green Valley Mandi,33.85,2827,1.0
+2026-02-09,Brinjal,Metro Wholesale Hub,34.89,1071,0.97
+2026-02-09,Brinjal,North City Agro Hub,33.01,1270,1.0
+2026-02-09,Brinjal,Southern Central Market,30.53,2492,0.95
+2026-02-09,Cabbage,Green Valley Mandi,25.74,1073,0.95
+2026-02-09,Cabbage,Metro Wholesale Hub,27.19,2767,1.0
+2026-02-09,Cabbage,North City Agro Hub,22.84,491,1.0
+2026-02-09,Cabbage,Southern Central Market,22.2,1626,1.0
+2026-02-10,Tomato,Green Valley Mandi,31.16,328,0.9
+2026-02-10,Tomato,Metro Wholesale Hub,27.2,3163,1.0
+2026-02-10,Tomato,North City Agro Hub,29.46,3173,1.0
+2026-02-10,Tomato,Southern Central Market,29.11,2103,1.0
+2026-02-10,Onion,Green Valley Mandi,36.18,3031,1.0
+2026-02-10,Onion,Metro Wholesale Hub,34.04,629,0.98
+2026-02-10,Onion,North City Agro Hub,34.19,2786,1.0
+2026-02-10,Onion,Southern Central Market,29.76,2359,1.0
+2026-02-10,Potato,Green Valley Mandi,27.84,2715,1.0
+2026-02-10,Potato,Metro Wholesale Hub,28.96,2261,1.0
+2026-02-10,Potato,North City Agro Hub,26.91,2117,1.0
+2026-02-10,Potato,Southern Central Market,30.71,1484,1.0
+2026-02-10,Carrot,Green Valley Mandi,43.54,3263,0.9
+2026-02-10,Carrot,Metro Wholesale Hub,41.77,1941,1.0
+2026-02-10,Carrot,North City Agro Hub,43.85,2157,1.0
+2026-02-10,Carrot,Southern Central Market,42.12,2426,0.96
+2026-02-10,Brinjal,Green Valley Mandi,29.64,3307,1.0
+2026-02-10,Brinjal,Metro Wholesale Hub,32.29,2479,0.91
+2026-02-10,Brinjal,North City Agro Hub,34.82,1108,1.0
+2026-02-10,Brinjal,Southern Central Market,33.3,2177,0.95
+2026-02-10,Cabbage,Green Valley Mandi,25.69,1702,1.0
+2026-02-10,Cabbage,Metro Wholesale Hub,26.67,760,1.0
+2026-02-10,Cabbage,North City Agro Hub,28.17,2965,1.0
+2026-02-10,Cabbage,Southern Central Market,21.84,1526,1.0
+2026-02-11,Tomato,Green Valley Mandi,30.59,1114,0.93
+2026-02-11,Tomato,Metro Wholesale Hub,30.36,2156,1.0
+2026-02-11,Tomato,North City Agro Hub,28.82,304,1.0
+2026-02-11,Tomato,Southern Central Market,27.97,2202,0.98
+2026-02-11,Onion,Green Valley Mandi,31.16,3047,1.0
+2026-02-11,Onion,Metro Wholesale Hub,33.57,2633,1.0
+2026-02-11,Onion,North City Agro Hub,36.22,3490,1.0
+2026-02-11,Onion,Southern Central Market,34.71,1734,1.0
+2026-02-11,Potato,Green Valley Mandi,24.69,3418,0.99
+2026-02-11,Potato,Metro Wholesale Hub,26.84,3295,1.0
+2026-02-11,Potato,North City Agro Hub,25.47,434,0.96
+2026-02-11,Potato,Southern Central Market,24.34,1748,0.94
+2026-02-11,Carrot,Green Valley Mandi,40.76,752,0.98
+2026-02-11,Carrot,Metro Wholesale Hub,37.73,2834,0.93
+2026-02-11,Carrot,North City Agro Hub,38.98,967,0.88
+2026-02-11,Carrot,Southern Central Market,41.03,1372,0.95
+2026-02-11,Brinjal,Green Valley Mandi,30.84,894,1.0
+2026-02-11,Brinjal,Metro Wholesale Hub,31.04,1330,1.0
+2026-02-11,Brinjal,North City Agro Hub,31.91,1197,0.95
+2026-02-11,Brinjal,Southern Central Market,35.37,652,1.0
+2026-02-11,Cabbage,Green Valley Mandi,24.44,675,1.0
+2026-02-11,Cabbage,Metro Wholesale Hub,20.42,1809,1.0
+2026-02-11,Cabbage,North City Agro Hub,23.78,1211,0.96
+2026-02-11,Cabbage,Southern Central Market,21.02,2592,0.75
+2026-02-12,Tomato,Green Valley Mandi,34.26,2764,1.0
+2026-02-12,Tomato,Metro Wholesale Hub,28.64,1975,1.0
+2026-02-12,Tomato,North City Agro Hub,28.98,844,1.0
+2026-02-12,Tomato,Southern Central Market,33.93,1825,1.0
+2026-02-12,Onion,Green Valley Mandi,36.79,1392,1.0
+2026-02-12,Onion,Metro Wholesale Hub,32.99,1283,1.0
+2026-02-12,Onion,North City Agro Hub,37.58,615,1.0
+2026-02-12,Onion,Southern Central Market,34.33,2111,0.91
+2026-02-12,Potato,Green Valley Mandi,31.22,958,1.0
+2026-02-12,Potato,Metro Wholesale Hub,20.43,2383,1.0
+2026-02-12,Potato,North City Agro Hub,26.22,811,0.94
+2026-02-12,Potato,Southern Central Market,23.4,803,0.92
+2026-02-12,Carrot,Green Valley Mandi,40.3,3259,1.0
+2026-02-12,Carrot,Metro Wholesale Hub,41.84,671,1.0
+2026-02-12,Carrot,North City Agro Hub,44.72,1412,1.0
+2026-02-12,Carrot,Southern Central Market,41.97,2988,0.94
+2026-02-12,Brinjal,Green Valley Mandi,30.35,2420,1.0
+2026-02-12,Brinjal,Metro Wholesale Hub,29.97,3084,0.93
+2026-02-12,Brinjal,North City Agro Hub,29.58,202,0.9
+2026-02-12,Brinjal,Southern Central Market,32.42,2270,1.0
+2026-02-12,Cabbage,Green Valley Mandi,22.08,1712,1.0
+2026-02-12,Cabbage,Metro Wholesale Hub,21.89,1804,0.97
+2026-02-12,Cabbage,North City Agro Hub,21.33,985,0.92
+2026-02-12,Cabbage,Southern Central Market,23.5,1738,1.0
+2026-02-13,Tomato,Green Valley Mandi,27.84,1807,1.0
+2026-02-13,Tomato,Metro Wholesale Hub,34.21,3498,0.97
+2026-02-13,Tomato,North City Agro Hub,28.04,2930,1.0
+2026-02-13,Tomato,Southern Central Market,27.86,1884,0.89
+2026-02-13,Onion,Green Valley Mandi,35.28,1882,1.0
+2026-02-13,Onion,Metro Wholesale Hub,31.73,315,1.0
+2026-02-13,Onion,North City Agro Hub,28.15,2969,1.0
+2026-02-13,Onion,Southern Central Market,29.47,363,0.93
+2026-02-13,Potato,Green Valley Mandi,23.93,2207,1.0
+2026-02-13,Potato,Metro Wholesale Hub,23.32,1453,0.93
+2026-02-13,Potato,North City Agro Hub,24.23,2677,1.0
+2026-02-13,Potato,Southern Central Market,26.17,981,1.0
+2026-02-13,Carrot,Green Valley Mandi,43.07,3266,1.0
+2026-02-13,Carrot,Metro Wholesale Hub,39.76,263,0.98
+2026-02-13,Carrot,North City Agro Hub,41.6,2758,1.0
+2026-02-13,Carrot,Southern Central Market,39.6,299,0.87
+2026-02-13,Brinjal,Green Valley Mandi,31.59,3279,1.0
+2026-02-13,Brinjal,Metro Wholesale Hub,33.09,2439,0.91
+2026-02-13,Brinjal,North City Agro Hub,33.53,3325,1.0
+2026-02-13,Brinjal,Southern Central Market,32.19,1115,1.0
+2026-02-13,Cabbage,Green Valley Mandi,25.55,3467,1.0
+2026-02-13,Cabbage,Metro Wholesale Hub,20.64,460,0.84
+2026-02-13,Cabbage,North City Agro Hub,19.26,1333,0.9
+2026-02-13,Cabbage,Southern Central Market,22.19,3264,0.89
+2026-02-14,Tomato,Green Valley Mandi,29.84,696,0.92
+2026-02-14,Tomato,Metro Wholesale Hub,28.9,1855,1.0
+2026-02-14,Tomato,North City Agro Hub,28.57,2384,0.85
+2026-02-14,Tomato,Southern Central Market,31.1,2107,1.0
+2026-02-14,Onion,Green Valley Mandi,30.66,1527,1.0
+2026-02-14,Onion,Metro Wholesale Hub,32.36,2480,1.0
+2026-02-14,Onion,North City Agro Hub,30.97,809,0.92
+2026-02-14,Onion,Southern Central Market,30.94,2942,0.79
+2026-02-14,Potato,Green Valley Mandi,25.92,1953,0.98
+2026-02-14,Potato,Metro Wholesale Hub,24.88,1189,0.83
+2026-02-14,Potato,North City Agro Hub,21.61,742,1.0
+2026-02-14,Potato,Southern Central Market,25.34,3177,0.93
+2026-02-14,Carrot,Green Valley Mandi,44.19,2373,0.97
+2026-02-14,Carrot,Metro Wholesale Hub,45.81,3164,1.0
+2026-02-14,Carrot,North City Agro Hub,36.9,235,0.87
+2026-02-14,Carrot,Southern Central Market,42.2,544,1.0
+2026-02-14,Brinjal,Green Valley Mandi,28.21,591,1.0
+2026-02-14,Brinjal,Metro Wholesale Hub,31.41,2638,0.96
+2026-02-14,Brinjal,North City Agro Hub,31.21,1956,1.0
+2026-02-14,Brinjal,Southern Central Market,26.67,3296,1.0
+2026-02-14,Cabbage,Green Valley Mandi,18.26,366,0.83
+2026-02-14,Cabbage,Metro Wholesale Hub,23.36,1711,1.0
+2026-02-14,Cabbage,North City Agro Hub,24.43,1034,0.92
+2026-02-14,Cabbage,Southern Central Market,18.37,2917,1.0
+2026-02-15,Tomato,Green Valley Mandi,28.47,1357,1.0
+2026-02-15,Tomato,Metro Wholesale Hub,31.59,1282,1.0
+2026-02-15,Tomato,North City Agro Hub,24.91,2974,0.66
+2026-02-15,Tomato,Southern Central Market,27.32,2867,0.86
+2026-02-15,Onion,Green Valley Mandi,31.68,1715,1.0
+2026-02-15,Onion,Metro Wholesale Hub,33.73,591,1.0
+2026-02-15,Onion,North City Agro Hub,33.18,1954,1.0
+2026-02-15,Onion,Southern Central Market,32.64,1545,0.96
+2026-02-15,Potato,Green Valley Mandi,25.84,3404,0.94
+2026-02-15,Potato,Metro Wholesale Hub,29.01,425,1.0
+2026-02-15,Potato,North City Agro Hub,22.3,2222,0.94
+2026-02-15,Potato,Southern Central Market,25.16,453,1.0
+2026-02-15,Carrot,Green Valley Mandi,42.49,1530,0.83
+2026-02-15,Carrot,Metro Wholesale Hub,41.71,2219,1.0
+2026-02-15,Carrot,North City Agro Hub,37.28,549,0.9
+2026-02-15,Carrot,Southern Central Market,38.03,2430,0.8
+2026-02-15,Brinjal,Green Valley Mandi,29.32,1504,1.0
+2026-02-15,Brinjal,Metro Wholesale Hub,29.76,2930,0.96
+2026-02-15,Brinjal,North City Agro Hub,30.47,755,0.95
+2026-02-15,Brinjal,Southern Central Market,31.09,963,1.0
+2026-02-15,Cabbage,Green Valley Mandi,27.09,3361,1.0
+2026-02-15,Cabbage,Metro Wholesale Hub,23.59,3283,1.0
+2026-02-15,Cabbage,North City Agro Hub,23.27,2278,1.0
+2026-02-15,Cabbage,Southern Central Market,26.37,1953,1.0
+2026-02-16,Tomato,Green Valley Mandi,26.54,2613,1.0
+2026-02-16,Tomato,Metro Wholesale Hub,27.63,2948,1.0
+2026-02-16,Tomato,North City Agro Hub,31.38,1623,1.0
+2026-02-16,Tomato,Southern Central Market,30.2,1028,1.0
+2026-02-16,Onion,Green Valley Mandi,32.23,1896,1.0
+2026-02-16,Onion,Metro Wholesale Hub,34.06,1273,0.86
+2026-02-16,Onion,North City Agro Hub,32.14,2603,1.0
+2026-02-16,Onion,Southern Central Market,35.64,2857,0.94
+2026-02-16,Potato,Green Valley Mandi,24.05,2784,1.0
+2026-02-16,Potato,Metro Wholesale Hub,24.56,2376,0.98
+2026-02-16,Potato,North City Agro Hub,22.55,3297,1.0
+2026-02-16,Potato,Southern Central Market,25.48,934,0.92
+2026-02-16,Carrot,Green Valley Mandi,41.5,1576,0.83
+2026-02-16,Carrot,Metro Wholesale Hub,39.55,1579,0.96
+2026-02-16,Carrot,North City Agro Hub,41.35,477,1.0
+2026-02-16,Carrot,Southern Central Market,38.27,254,0.96
+2026-02-16,Brinjal,Green Valley Mandi,33.0,737,1.0
+2026-02-16,Brinjal,Metro Wholesale Hub,29.44,3065,0.94
+2026-02-16,Brinjal,North City Agro Hub,30.03,367,1.0
+2026-02-16,Brinjal,Southern Central Market,30.58,1496,0.96
+2026-02-16,Cabbage,Green Valley Mandi,22.56,237,0.97
+2026-02-16,Cabbage,Metro Wholesale Hub,20.68,332,1.0
+2026-02-16,Cabbage,North City Agro Hub,18.05,3413,1.0
+2026-02-16,Cabbage,Southern Central Market,18.04,2541,0.94
+2026-02-17,Tomato,Green Valley Mandi,29.22,1436,1.0
+2026-02-17,Tomato,Metro Wholesale Hub,26.47,1606,0.98
+2026-02-17,Tomato,North City Agro Hub,29.12,940,1.0
+2026-02-17,Tomato,Southern Central Market,29.63,3270,0.97
+2026-02-17,Onion,Green Valley Mandi,31.76,1313,0.91
+2026-02-17,Onion,Metro Wholesale Hub,33.73,369,0.95
+2026-02-17,Onion,North City Agro Hub,24.77,1303,0.85
+2026-02-17,Onion,Southern Central Market,33.72,732,0.79
+2026-02-17,Potato,Green Valley Mandi,27.36,2708,1.0
+2026-02-17,Potato,Metro Wholesale Hub,23.61,1084,0.97
+2026-02-17,Potato,North City Agro Hub,21.16,2443,0.77
+2026-02-17,Potato,Southern Central Market,27.96,838,1.0
+2026-02-17,Carrot,Green Valley Mandi,36.75,3124,1.0
+2026-02-17,Carrot,Metro Wholesale Hub,39.26,958,1.0
+2026-02-17,Carrot,North City Agro Hub,36.37,2418,0.9
+2026-02-17,Carrot,Southern Central Market,41.33,2920,1.0
+2026-02-17,Brinjal,Green Valley Mandi,27.28,2635,0.92
+2026-02-17,Brinjal,Metro Wholesale Hub,33.54,1093,0.94
+2026-02-17,Brinjal,North City Agro Hub,32.27,3058,1.0
+2026-02-17,Brinjal,Southern Central Market,29.34,2243,0.81
+2026-02-17,Cabbage,Green Valley Mandi,18.2,1289,0.73
+2026-02-17,Cabbage,Metro Wholesale Hub,24.9,865,1.0
+2026-02-17,Cabbage,North City Agro Hub,22.5,2916,1.0
+2026-02-17,Cabbage,Southern Central Market,25.72,253,1.0
+2026-02-18,Tomato,Green Valley Mandi,25.33,2725,0.88
+2026-02-18,Tomato,Metro Wholesale Hub,29.17,539,0.98
+2026-02-18,Tomato,North City Agro Hub,29.96,1270,1.0
+2026-02-18,Tomato,Southern Central Market,29.96,2190,1.0
+2026-02-18,Onion,Green Valley Mandi,33.55,1615,1.0
+2026-02-18,Onion,Metro Wholesale Hub,34.0,946,0.95
+2026-02-18,Onion,North City Agro Hub,29.08,2263,1.0
+2026-02-18,Onion,Southern Central Market,29.69,397,1.0
+2026-02-18,Potato,Green Valley Mandi,24.42,3003,0.91
+2026-02-18,Potato,Metro Wholesale Hub,22.99,3265,0.77
+2026-02-18,Potato,North City Agro Hub,22.66,245,0.77
+2026-02-18,Potato,Southern Central Market,23.24,291,0.95
+2026-02-18,Carrot,Green Valley Mandi,37.03,2008,1.0
+2026-02-18,Carrot,Metro Wholesale Hub,38.34,2390,0.89
+2026-02-18,Carrot,North City Agro Hub,40.17,2060,1.0
+2026-02-18,Carrot,Southern Central Market,37.78,496,0.97
+2026-02-18,Brinjal,Green Valley Mandi,25.54,3226,1.0
+2026-02-18,Brinjal,Metro Wholesale Hub,27.04,2558,0.92
+2026-02-18,Brinjal,North City Agro Hub,30.28,2502,0.82
+2026-02-18,Brinjal,Southern Central Market,29.99,2431,1.0
+2026-02-18,Cabbage,Green Valley Mandi,22.63,1176,1.0
+2026-02-18,Cabbage,Metro Wholesale Hub,23.34,2291,0.92
+2026-02-18,Cabbage,North City Agro Hub,21.11,2604,0.98
+2026-02-18,Cabbage,Southern Central Market,24.62,2036,0.93
+2026-02-19,Tomato,Green Valley Mandi,25.18,511,0.91
+2026-02-19,Tomato,Metro Wholesale Hub,25.48,1526,0.98
+2026-02-19,Tomato,North City Agro Hub,29.58,590,1.0
+2026-02-19,Tomato,Southern Central Market,24.13,242,0.86
+2026-02-19,Onion,Green Valley Mandi,34.3,3360,1.0
+2026-02-19,Onion,Metro Wholesale Hub,32.9,480,1.0
+2026-02-19,Onion,North City Agro Hub,26.0,2203,0.99
+2026-02-19,Onion,Southern Central Market,27.9,513,0.88
+2026-02-19,Potato,Green Valley Mandi,21.81,783,0.93
+2026-02-19,Potato,Metro Wholesale Hub,23.3,1955,1.0
+2026-02-19,Potato,North City Agro Hub,26.57,1278,1.0
+2026-02-19,Potato,Southern Central Market,21.33,2419,0.78
+2026-02-19,Carrot,Green Valley Mandi,36.49,639,1.0
+2026-02-19,Carrot,Metro Wholesale Hub,37.08,2109,1.0
+2026-02-19,Carrot,North City Agro Hub,42.13,2686,1.0
+2026-02-19,Carrot,Southern Central Market,39.38,2609,1.0
+2026-02-19,Brinjal,Green Valley Mandi,26.42,284,0.99
+2026-02-19,Brinjal,Metro Wholesale Hub,28.23,2236,0.8
+2026-02-19,Brinjal,North City Agro Hub,28.47,614,1.0
+2026-02-19,Brinjal,Southern Central Market,35.76,1986,1.0
+2026-02-19,Cabbage,Green Valley Mandi,21.87,1996,0.91
+2026-02-19,Cabbage,Metro Wholesale Hub,23.02,2906,0.9
+2026-02-19,Cabbage,North City Agro Hub,21.37,2474,0.93
+2026-02-19,Cabbage,Southern Central Market,19.28,2225,0.83
+2026-02-20,Tomato,Green Valley Mandi,31.02,1403,1.0
+2026-02-20,Tomato,Metro Wholesale Hub,25.75,826,1.0
+2026-02-20,Tomato,North City Agro Hub,28.3,1383,1.0
+2026-02-20,Tomato,Southern Central Market,26.11,2729,0.95
+2026-02-20,Onion,Green Valley Mandi,28.48,2429,1.0
+2026-02-20,Onion,Metro Wholesale Hub,34.61,1698,0.98
+2026-02-20,Onion,North City Agro Hub,32.74,1027,1.0
+2026-02-20,Onion,Southern Central Market,31.59,3398,0.9
+2026-02-20,Potato,Green Valley Mandi,21.56,1319,0.93
+2026-02-20,Potato,Metro Wholesale Hub,19.92,2371,0.92
+2026-02-20,Potato,North City Agro Hub,20.16,579,0.75
+2026-02-20,Potato,Southern Central Market,22.51,1478,1.0
+2026-02-20,Carrot,Green Valley Mandi,37.27,2339,1.0
+2026-02-20,Carrot,Metro Wholesale Hub,39.48,3350,1.0
+2026-02-20,Carrot,North City Agro Hub,38.85,2185,0.87
+2026-02-20,Carrot,Southern Central Market,34.56,1315,1.0
+2026-02-20,Brinjal,Green Valley Mandi,28.35,736,0.88
+2026-02-20,Brinjal,Metro Wholesale Hub,26.95,393,1.0
+2026-02-20,Brinjal,North City Agro Hub,34.46,3077,1.0
+2026-02-20,Brinjal,Southern Central Market,24.43,2849,1.0
+2026-02-20,Cabbage,Green Valley Mandi,19.01,2067,0.94
+2026-02-20,Cabbage,Metro Wholesale Hub,20.54,1177,1.0
+2026-02-20,Cabbage,North City Agro Hub,20.86,1628,0.97
+2026-02-20,Cabbage,Southern Central Market,19.16,3300,0.95
+2026-02-21,Tomato,Green Valley Mandi,27.99,2933,1.0
+2026-02-21,Tomato,Metro Wholesale Hub,26.61,2279,0.89
+2026-02-21,Tomato,North City Agro Hub,27.95,1114,1.0
+2026-02-21,Tomato,Southern Central Market,28.12,332,0.92
+2026-02-21,Onion,Green Valley Mandi,31.81,2116,0.74
+2026-02-21,Onion,Metro Wholesale Hub,31.19,1788,1.0
+2026-02-21,Onion,North City Agro Hub,29.03,1651,0.91
+2026-02-21,Onion,Southern Central Market,27.56,380,1.0
+2026-02-21,Potato,Green Valley Mandi,24.82,1464,1.0
+2026-02-21,Potato,Metro Wholesale Hub,21.99,359,0.81
+2026-02-21,Potato,North City Agro Hub,23.79,2140,1.0
+2026-02-21,Potato,Southern Central Market,25.58,2030,0.98
+2026-02-21,Carrot,Green Valley Mandi,39.83,2788,1.0
+2026-02-21,Carrot,Metro Wholesale Hub,34.92,3361,1.0
+2026-02-21,Carrot,North City Agro Hub,44.4,927,1.0
+2026-02-21,Carrot,Southern Central Market,41.48,809,1.0
+2026-02-21,Brinjal,Green Valley Mandi,29.09,2720,0.92
+2026-02-21,Brinjal,Metro Wholesale Hub,24.86,2399,0.93
+2026-02-21,Brinjal,North City Agro Hub,28.44,739,0.89
+2026-02-21,Brinjal,Southern Central Market,27.43,1476,0.9
+2026-02-21,Cabbage,Green Valley Mandi,20.4,1888,0.91
+2026-02-21,Cabbage,Metro Wholesale Hub,14.78,2969,0.8
+2026-02-21,Cabbage,North City Agro Hub,20.77,404,0.85
+2026-02-21,Cabbage,Southern Central Market,21.04,2067,0.9
+2026-02-22,Tomato,Green Valley Mandi,26.79,3367,1.0
+2026-02-22,Tomato,Metro Wholesale Hub,31.66,350,1.0
+2026-02-22,Tomato,North City Agro Hub,25.27,760,0.93
+2026-02-22,Tomato,Southern Central Market,22.31,1381,0.91
+2026-02-22,Onion,Green Valley Mandi,32.85,453,0.8
+2026-02-22,Onion,Metro Wholesale Hub,27.62,1815,1.0
+2026-02-22,Onion,North City Agro Hub,29.5,1306,0.95
+2026-02-22,Onion,Southern Central Market,30.68,2604,1.0
+2026-02-22,Potato,Green Valley Mandi,20.09,981,0.76
+2026-02-22,Potato,Metro Wholesale Hub,23.95,2004,1.0
+2026-02-22,Potato,North City Agro Hub,24.44,440,1.0
+2026-02-22,Potato,Southern Central Market,20.16,2782,0.79
+2026-02-22,Carrot,Green Valley Mandi,38.52,941,0.99
+2026-02-22,Carrot,Metro Wholesale Hub,34.58,3428,0.76
+2026-02-22,Carrot,North City Agro Hub,39.65,1302,0.94
+2026-02-22,Carrot,Southern Central Market,37.02,2108,1.0
+2026-02-22,Brinjal,Green Valley Mandi,29.49,3059,1.0
+2026-02-22,Brinjal,Metro Wholesale Hub,28.8,661,0.94
+2026-02-22,Brinjal,North City Agro Hub,31.6,1529,0.8
+2026-02-22,Brinjal,Southern Central Market,28.8,646,0.98
+2026-02-22,Cabbage,Green Valley Mandi,17.99,638,1.0
+2026-02-22,Cabbage,Metro Wholesale Hub,23.82,1796,0.92
+2026-02-22,Cabbage,North City Agro Hub,15.82,2159,0.75
+2026-02-22,Cabbage,Southern Central Market,17.45,1756,0.92
+2026-02-23,Tomato,Green Valley Mandi,31.33,893,1.0
+2026-02-23,Tomato,Metro Wholesale Hub,29.1,2060,0.96
+2026-02-23,Tomato,North City Agro Hub,28.29,2072,0.9
+2026-02-23,Tomato,Southern Central Market,27.73,2213,1.0
+2026-02-23,Onion,Green Valley Mandi,27.31,1062,0.92
+2026-02-23,Onion,Metro Wholesale Hub,34.61,1895,0.89
+2026-02-23,Onion,North City Agro Hub,25.49,2624,0.9
+2026-02-23,Onion,Southern Central Market,30.25,3306,0.94
+2026-02-23,Potato,Green Valley Mandi,21.81,501,0.82
+2026-02-23,Potato,Metro Wholesale Hub,24.22,1544,1.0
+2026-02-23,Potato,North City Agro Hub,24.49,847,1.0
+2026-02-23,Potato,Southern Central Market,24.43,2169,1.0
+2026-02-23,Carrot,Green Valley Mandi,37.35,2674,1.0
+2026-02-23,Carrot,Metro Wholesale Hub,38.45,796,1.0
+2026-02-23,Carrot,North City Agro Hub,36.01,1014,0.89
+2026-02-23,Carrot,Southern Central Market,39.4,2140,0.81
+2026-02-23,Brinjal,Green Valley Mandi,32.89,469,0.93
+2026-02-23,Brinjal,Metro Wholesale Hub,24.37,1134,0.92
+2026-02-23,Brinjal,North City Agro Hub,31.19,245,0.98
+2026-02-23,Brinjal,Southern Central Market,31.43,2835,1.0
+2026-02-23,Cabbage,Green Valley Mandi,25.85,2387,0.94
+2026-02-23,Cabbage,Metro Wholesale Hub,21.29,3489,1.0
+2026-02-23,Cabbage,North City Agro Hub,17.66,3103,1.0
+2026-02-23,Cabbage,Southern Central Market,19.4,928,0.99
+2026-02-24,Tomato,Green Valley Mandi,30.91,988,1.0
+2026-02-24,Tomato,Metro Wholesale Hub,27.77,1231,1.0
+2026-02-24,Tomato,North City Agro Hub,22.41,3422,0.86
+2026-02-24,Tomato,Southern Central Market,27.19,1201,1.0
+2026-02-24,Onion,Green Valley Mandi,31.52,2482,1.0
+2026-02-24,Onion,Metro Wholesale Hub,29.55,631,1.0
+2026-02-24,Onion,North City Agro Hub,32.77,2097,1.0
+2026-02-24,Onion,Southern Central Market,29.84,1230,0.82
+2026-02-24,Potato,Green Valley Mandi,26.53,2659,0.96
+2026-02-24,Potato,Metro Wholesale Hub,20.53,1088,0.79
+2026-02-24,Potato,North City Agro Hub,23.28,3200,0.92
+2026-02-24,Potato,Southern Central Market,25.14,3160,0.95
+2026-02-24,Carrot,Green Valley Mandi,36.94,3355,1.0
+2026-02-24,Carrot,Metro Wholesale Hub,34.02,406,0.81
+2026-02-24,Carrot,North City Agro Hub,35.31,1020,0.94
+2026-02-24,Carrot,Southern Central Market,40.26,3089,0.94
+2026-02-24,Brinjal,Green Valley Mandi,29.74,3028,0.95
+2026-02-24,Brinjal,Metro Wholesale Hub,26.37,2478,0.98
+2026-02-24,Brinjal,North City Agro Hub,28.16,1294,1.0
+2026-02-24,Brinjal,Southern Central Market,33.34,1884,1.0
+2026-02-24,Cabbage,Green Valley Mandi,18.89,2847,0.86
+2026-02-24,Cabbage,Metro Wholesale Hub,19.47,2385,0.98
+2026-02-24,Cabbage,North City Agro Hub,21.62,3320,1.0
+2026-02-24,Cabbage,Southern Central Market,21.83,634,0.95
+2026-02-25,Tomato,Green Valley Mandi,28.07,2436,1.0
+2026-02-25,Tomato,Metro Wholesale Hub,26.88,757,0.94
+2026-02-25,Tomato,North City Agro Hub,25.68,1769,0.94
+2026-02-25,Tomato,Southern Central Market,24.62,755,1.0
+2026-02-25,Onion,Green Valley Mandi,29.94,824,1.0
+2026-02-25,Onion,Metro Wholesale Hub,29.72,2194,1.0
+2026-02-25,Onion,North City Agro Hub,32.68,2937,1.0
+2026-02-25,Onion,Southern Central Market,28.01,2968,0.97
+2026-02-25,Potato,Green Valley Mandi,24.54,1397,1.0
+2026-02-25,Potato,Metro Wholesale Hub,22.4,571,1.0
+2026-02-25,Potato,North City Agro Hub,23.83,355,0.97
+2026-02-25,Potato,Southern Central Market,21.68,2283,0.97
+2026-02-25,Carrot,Green Valley Mandi,35.2,3308,0.86
+2026-02-25,Carrot,Metro Wholesale Hub,39.98,1497,0.93
+2026-02-25,Carrot,North City Agro Hub,38.55,1418,0.99
+2026-02-25,Carrot,Southern Central Market,34.07,1917,0.8
+2026-02-25,Brinjal,Green Valley Mandi,30.03,1868,0.98
+2026-02-25,Brinjal,Metro Wholesale Hub,24.65,3443,0.91
+2026-02-25,Brinjal,North City Agro Hub,27.04,2388,0.94
+2026-02-25,Brinjal,Southern Central Market,23.61,1593,1.0
+2026-02-25,Cabbage,Green Valley Mandi,17.94,2906,0.97
+2026-02-25,Cabbage,Metro Wholesale Hub,17.01,1711,1.0
+2026-02-25,Cabbage,North City Agro Hub,21.64,1892,0.91
+2026-02-25,Cabbage,Southern Central Market,21.74,3485,0.83
+2026-02-26,Tomato,Green Valley Mandi,27.19,1338,0.97
+2026-02-26,Tomato,Metro Wholesale Hub,21.69,200,0.85
+2026-02-26,Tomato,North City Agro Hub,23.42,597,0.97
+2026-02-26,Tomato,Southern Central Market,25.58,3265,0.93
+2026-02-26,Onion,Green Valley Mandi,26.72,1890,0.9
+2026-02-26,Onion,Metro Wholesale Hub,26.13,2250,0.76
+2026-02-26,Onion,North City Agro Hub,27.75,317,0.97
+2026-02-26,Onion,Southern Central Market,28.94,2847,0.91
+2026-02-26,Potato,Green Valley Mandi,19.48,2429,0.71
+2026-02-26,Potato,Metro Wholesale Hub,24.06,3057,1.0
+2026-02-26,Potato,North City Agro Hub,21.9,1794,0.95
+2026-02-26,Potato,Southern Central Market,21.83,3474,0.79
+2026-02-26,Carrot,Green Valley Mandi,34.77,223,1.0
+2026-02-26,Carrot,Metro Wholesale Hub,33.66,2902,0.87
+2026-02-26,Carrot,North City Agro Hub,39.72,201,0.95
+2026-02-26,Carrot,Southern Central Market,34.55,970,0.85
+2026-02-26,Brinjal,Green Valley Mandi,22.78,1577,0.93
+2026-02-26,Brinjal,Metro Wholesale Hub,29.51,3187,0.96
+2026-02-26,Brinjal,North City Agro Hub,22.02,552,0.86
+2026-02-26,Brinjal,Southern Central Market,24.57,1257,0.8
+2026-02-26,Cabbage,Green Valley Mandi,20.37,604,0.91
+2026-02-26,Cabbage,Metro Wholesale Hub,16.98,432,0.92
+2026-02-26,Cabbage,North City Agro Hub,19.66,456,1.0
+2026-02-26,Cabbage,Southern Central Market,18.7,3018,0.95
+2026-02-27,Tomato,Green Valley Mandi,24.96,2739,0.91
+2026-02-27,Tomato,Metro Wholesale Hub,23.34,1153,0.83
+2026-02-27,Tomato,North City Agro Hub,21.47,1997,0.72
+2026-02-27,Tomato,Southern Central Market,26.16,752,0.88
+2026-02-27,Onion,Green Valley Mandi,29.03,2828,0.76
+2026-02-27,Onion,Metro Wholesale Hub,30.92,714,1.0
+2026-02-27,Onion,North City Agro Hub,26.8,1445,0.93
+2026-02-27,Onion,Southern Central Market,27.68,1104,0.92
+2026-02-27,Potato,Green Valley Mandi,19.98,791,0.9
+2026-02-27,Potato,Metro Wholesale Hub,22.33,665,0.95
+2026-02-27,Potato,North City Agro Hub,19.94,3438,0.94
+2026-02-27,Potato,Southern Central Market,24.23,1330,0.95
+2026-02-27,Carrot,Green Valley Mandi,34.0,681,0.97
+2026-02-27,Carrot,Metro Wholesale Hub,37.64,2867,1.0
+2026-02-27,Carrot,North City Agro Hub,36.43,1235,0.9
+2026-02-27,Carrot,Southern Central Market,33.44,690,1.0
+2026-02-27,Brinjal,Green Valley Mandi,30.03,1461,1.0
+2026-02-27,Brinjal,Metro Wholesale Hub,26.25,983,0.9
+2026-02-27,Brinjal,North City Agro Hub,29.39,2183,0.85
+2026-02-27,Brinjal,Southern Central Market,24.48,2919,1.0
+2026-02-27,Cabbage,Green Valley Mandi,18.57,2843,0.78
+2026-02-27,Cabbage,Metro Wholesale Hub,18.12,2456,0.99
+2026-02-27,Cabbage,North City Agro Hub,18.03,2212,0.89
+2026-02-27,Cabbage,Southern Central Market,17.43,465,0.76
+2026-02-28,Tomato,Green Valley Mandi,23.55,496,0.84
+2026-02-28,Tomato,Metro Wholesale Hub,22.03,1215,0.89
+2026-02-28,Tomato,North City Agro Hub,25.48,3118,1.0
+2026-02-28,Tomato,Southern Central Market,28.55,845,1.0
+2026-02-28,Onion,Green Valley Mandi,25.94,2707,0.76
+2026-02-28,Onion,Metro Wholesale Hub,29.64,2635,0.95
+2026-02-28,Onion,North City Agro Hub,31.06,363,1.0
+2026-02-28,Onion,Southern Central Market,28.08,949,0.77
+2026-02-28,Potato,Green Valley Mandi,21.44,1598,0.96
+2026-02-28,Potato,Metro Wholesale Hub,21.43,1668,0.94
+2026-02-28,Potato,North City Agro Hub,15.19,3201,0.8
+2026-02-28,Potato,Southern Central Market,24.47,2878,1.0
+2026-02-28,Carrot,Green Valley Mandi,34.68,2999,0.74
+2026-02-28,Carrot,Metro Wholesale Hub,39.67,3305,0.94
+2026-02-28,Carrot,North City Agro Hub,40.17,2856,1.0
+2026-02-28,Carrot,Southern Central Market,35.85,369,1.0
+2026-02-28,Brinjal,Green Valley Mandi,30.86,1686,0.92
+2026-02-28,Brinjal,Metro Wholesale Hub,24.83,2294,1.0
+2026-02-28,Brinjal,North City Agro Hub,28.15,2000,0.9
+2026-02-28,Brinjal,Southern Central Market,25.05,2670,0.82
+2026-02-28,Cabbage,Green Valley Mandi,14.94,3391,0.83
+2026-02-28,Cabbage,Metro Wholesale Hub,16.47,3163,0.62
+2026-02-28,Cabbage,North City Agro Hub,23.32,1032,1.0
+2026-02-28,Cabbage,Southern Central Market,16.09,879,0.85
+2026-03-01,Tomato,Green Valley Mandi,26.84,2017,1.0
+2026-03-01,Tomato,Metro Wholesale Hub,25.63,2180,0.89
+2026-03-01,Tomato,North City Agro Hub,26.66,3418,1.0
+2026-03-01,Tomato,Southern Central Market,19.79,2339,0.94
+2026-03-01,Onion,Green Valley Mandi,27.57,2891,0.85
+2026-03-01,Onion,Metro Wholesale Hub,24.33,1762,1.0
+2026-03-01,Onion,North City Agro Hub,27.41,3069,1.0
+2026-03-01,Onion,Southern Central Market,28.68,2996,0.93
+2026-03-01,Potato,Green Valley Mandi,19.74,746,0.78
+2026-03-01,Potato,Metro Wholesale Hub,21.23,2296,1.0
+2026-03-01,Potato,North City Agro Hub,18.99,336,0.83
+2026-03-01,Potato,Southern Central Market,22.02,3031,0.77
+2026-03-01,Carrot,Green Valley Mandi,34.61,3345,1.0
+2026-03-01,Carrot,Metro Wholesale Hub,37.28,1941,0.98
+2026-03-01,Carrot,North City Agro Hub,34.92,1199,0.97
+2026-03-01,Carrot,Southern Central Market,42.65,2181,1.0
+2026-03-01,Brinjal,Green Valley Mandi,25.45,2236,0.81
+2026-03-01,Brinjal,Metro Wholesale Hub,26.63,2152,0.96
+2026-03-01,Brinjal,North City Agro Hub,27.86,2257,0.86
+2026-03-01,Brinjal,Southern Central Market,25.82,1944,1.0
+2026-03-01,Cabbage,Green Valley Mandi,19.05,851,0.72
+2026-03-01,Cabbage,Metro Wholesale Hub,17.14,480,0.94
+2026-03-01,Cabbage,North City Agro Hub,23.25,1644,0.95
+2026-03-01,Cabbage,Southern Central Market,19.55,1345,0.77
+2026-03-02,Tomato,Green Valley Mandi,19.05,2632,0.84
+2026-03-02,Tomato,Metro Wholesale Hub,24.14,1309,0.88
+2026-03-02,Tomato,North City Agro Hub,28.32,1800,1.0
+2026-03-02,Tomato,Southern Central Market,30.19,980,1.0
+2026-03-02,Onion,Green Valley Mandi,21.46,447,0.77
+2026-03-02,Onion,Metro Wholesale Hub,26.43,1866,0.85
+2026-03-02,Onion,North City Agro Hub,25.75,320,0.92
+2026-03-02,Onion,Southern Central Market,31.16,1065,0.97
+2026-03-02,Potato,Green Valley Mandi,18.92,1681,0.89
+2026-03-02,Potato,Metro Wholesale Hub,24.43,1297,1.0
+2026-03-02,Potato,North City Agro Hub,18.52,1410,0.85
+2026-03-02,Potato,Southern Central Market,20.76,3388,0.9
+2026-03-02,Carrot,Green Valley Mandi,40.21,1141,1.0
+2026-03-02,Carrot,Metro Wholesale Hub,34.39,1790,1.0
+2026-03-02,Carrot,North City Agro Hub,34.19,1249,1.0
+2026-03-02,Carrot,Southern Central Market,38.4,2214,0.98
+2026-03-02,Brinjal,Green Valley Mandi,22.18,1332,0.9
+2026-03-02,Brinjal,Metro Wholesale Hub,26.7,1898,1.0
+2026-03-02,Brinjal,North City Agro Hub,25.96,2190,0.97
+2026-03-02,Brinjal,Southern Central Market,26.8,3277,0.89
+2026-03-02,Cabbage,Green Valley Mandi,15.67,2119,0.88
+2026-03-02,Cabbage,Metro Wholesale Hub,16.96,3103,1.0
+2026-03-02,Cabbage,North City Agro Hub,20.09,2257,0.98
+2026-03-02,Cabbage,Southern Central Market,17.23,865,0.81
+2026-03-03,Tomato,Green Valley Mandi,24.48,2432,0.97
+2026-03-03,Tomato,Metro Wholesale Hub,21.72,2696,0.83
+2026-03-03,Tomato,North City Agro Hub,20.16,2234,0.85
+2026-03-03,Tomato,Southern Central Market,23.77,1746,0.9
+2026-03-03,Onion,Green Valley Mandi,27.04,871,0.89
+2026-03-03,Onion,Metro Wholesale Hub,26.99,2065,1.0
+2026-03-03,Onion,North City Agro Hub,31.28,3121,0.97
+2026-03-03,Onion,Southern Central Market,28.21,3213,0.85
+2026-03-03,Potato,Green Valley Mandi,22.86,641,0.94
+2026-03-03,Potato,Metro Wholesale Hub,20.42,1399,0.97
+2026-03-03,Potato,North City Agro Hub,19.72,1296,0.93
+2026-03-03,Potato,Southern Central Market,22.55,3267,1.0
+2026-03-03,Carrot,Green Valley Mandi,37.5,2637,0.91
+2026-03-03,Carrot,Metro Wholesale Hub,35.6,1133,0.88
+2026-03-03,Carrot,North City Agro Hub,39.38,3422,1.0
+2026-03-03,Carrot,Southern Central Market,39.04,1633,0.94
+2026-03-03,Brinjal,Green Valley Mandi,25.51,3327,0.95
+2026-03-03,Brinjal,Metro Wholesale Hub,24.32,2695,0.8
+2026-03-03,Brinjal,North City Agro Hub,29.9,1667,0.85
+2026-03-03,Brinjal,Southern Central Market,23.91,392,0.97
+2026-03-03,Cabbage,Green Valley Mandi,17.4,754,0.71
+2026-03-03,Cabbage,Metro Wholesale Hub,15.11,389,0.68
+2026-03-03,Cabbage,North City Agro Hub,20.4,700,0.98
+2026-03-03,Cabbage,Southern Central Market,22.22,1583,1.0
+2026-03-04,Tomato,Green Valley Mandi,21.98,1865,1.0
+2026-03-04,Tomato,Metro Wholesale Hub,23.11,1415,0.92
+2026-03-04,Tomato,North City Agro Hub,23.68,1856,0.96
+2026-03-04,Tomato,Southern Central Market,24.46,2120,0.99
+2026-03-04,Onion,Green Valley Mandi,28.77,1707,0.98
+2026-03-04,Onion,Metro Wholesale Hub,21.92,3390,0.79
+2026-03-04,Onion,North City Agro Hub,26.53,3047,0.94
+2026-03-04,Onion,Southern Central Market,25.9,2014,0.9
+2026-03-04,Potato,Green Valley Mandi,22.29,873,0.94
+2026-03-04,Potato,Metro Wholesale Hub,20.37,380,1.0
+2026-03-04,Potato,North City Agro Hub,19.85,1159,0.96
+2026-03-04,Potato,Southern Central Market,22.68,1206,0.96
+2026-03-04,Carrot,Green Valley Mandi,35.07,1182,0.91
+2026-03-04,Carrot,Metro Wholesale Hub,35.43,950,1.0
+2026-03-04,Carrot,North City Agro Hub,34.6,3301,0.84
+2026-03-04,Carrot,Southern Central Market,32.49,3140,0.9
+2026-03-04,Brinjal,Green Valley Mandi,30.35,3446,0.97
+2026-03-04,Brinjal,Metro Wholesale Hub,23.38,808,0.99
+2026-03-04,Brinjal,North City Agro Hub,24.62,1743,0.95
+2026-03-04,Brinjal,Southern Central Market,22.54,289,1.0
+2026-03-04,Cabbage,Green Valley Mandi,18.8,1628,0.95
+2026-03-04,Cabbage,Metro Wholesale Hub,13.54,1484,1.0
+2026-03-04,Cabbage,North City Agro Hub,20.56,3258,0.81
+2026-03-04,Cabbage,Southern Central Market,17.84,1694,0.96
+2026-03-05,Tomato,Green Valley Mandi,24.25,1132,0.82
+2026-03-05,Tomato,Metro Wholesale Hub,21.95,3496,0.73
+2026-03-05,Tomato,North City Agro Hub,23.92,472,0.86
+2026-03-05,Tomato,Southern Central Market,23.13,1884,0.8
+2026-03-05,Onion,Green Valley Mandi,25.5,486,0.79
+2026-03-05,Onion,Metro Wholesale Hub,27.24,2083,0.97
+2026-03-05,Onion,North City Agro Hub,27.76,246,0.99
+2026-03-05,Onion,Southern Central Market,26.79,2486,0.75
+2026-03-05,Potato,Green Valley Mandi,20.45,1959,0.75
+2026-03-05,Potato,Metro Wholesale Hub,16.7,3425,0.81
+2026-03-05,Potato,North City Agro Hub,19.63,2190,1.0
+2026-03-05,Potato,Southern Central Market,20.25,2493,0.77
+2026-03-05,Carrot,Green Valley Mandi,36.33,2217,0.95
+2026-03-05,Carrot,Metro Wholesale Hub,38.86,762,0.92
+2026-03-05,Carrot,North City Agro Hub,31.73,1624,0.78
+2026-03-05,Carrot,Southern Central Market,35.43,2820,1.0
+2026-03-05,Brinjal,Green Valley Mandi,21.04,2872,0.94
+2026-03-05,Brinjal,Metro Wholesale Hub,23.74,1864,0.82
+2026-03-05,Brinjal,North City Agro Hub,26.05,1670,1.0
+2026-03-05,Brinjal,Southern Central Market,25.82,3049,0.98
+2026-03-05,Cabbage,Green Valley Mandi,18.17,3064,0.8
+2026-03-05,Cabbage,Metro Wholesale Hub,21.72,1427,1.0
+2026-03-05,Cabbage,North City Agro Hub,17.41,1501,0.81
+2026-03-05,Cabbage,Southern Central Market,16.69,3390,0.93
+2026-03-06,Tomato,Green Valley Mandi,25.39,3389,0.92
+2026-03-06,Tomato,Metro Wholesale Hub,18.77,1936,0.78
+2026-03-06,Tomato,North City Agro Hub,20.69,2630,0.96
+2026-03-06,Tomato,Southern Central Market,19.55,1241,0.73
+2026-03-06,Onion,Green Valley Mandi,22.43,834,0.84
+2026-03-06,Onion,Metro Wholesale Hub,24.19,2102,0.67
+2026-03-06,Onion,North City Agro Hub,30.39,2204,1.0
+2026-03-06,Onion,Southern Central Market,28.14,411,0.88
+2026-03-06,Potato,Green Valley Mandi,23.26,896,1.0
+2026-03-06,Potato,Metro Wholesale Hub,19.14,918,1.0
+2026-03-06,Potato,North City Agro Hub,22.51,1997,0.82
+2026-03-06,Potato,Southern Central Market,18.53,987,0.82
+2026-03-06,Carrot,Green Valley Mandi,34.43,2523,0.79
+2026-03-06,Carrot,Metro Wholesale Hub,34.03,1490,0.8
+2026-03-06,Carrot,North City Agro Hub,33.91,424,1.0
+2026-03-06,Carrot,Southern Central Market,32.65,1869,0.82
+2026-03-06,Brinjal,Green Valley Mandi,26.73,2988,0.98
+2026-03-06,Brinjal,Metro Wholesale Hub,28.98,1232,0.88
+2026-03-06,Brinjal,North City Agro Hub,25.87,232,0.9
+2026-03-06,Brinjal,Southern Central Market,21.19,2488,0.76
+2026-03-06,Cabbage,Green Valley Mandi,15.58,2878,0.96
+2026-03-06,Cabbage,Metro Wholesale Hub,16.32,2599,0.69
+2026-03-06,Cabbage,North City Agro Hub,19.19,2211,0.82
+2026-03-06,Cabbage,Southern Central Market,18.54,1106,1.0
+2026-03-07,Tomato,Green Valley Mandi,18.2,2111,0.79
+2026-03-07,Tomato,Metro Wholesale Hub,23.78,2284,1.0
+2026-03-07,Tomato,North City Agro Hub,21.72,968,0.89
+2026-03-07,Tomato,Southern Central Market,18.44,799,0.82
+2026-03-07,Onion,Green Valley Mandi,22.26,1051,0.85
+2026-03-07,Onion,Metro Wholesale Hub,24.61,3261,0.87
+2026-03-07,Onion,North City Agro Hub,28.37,550,1.0
+2026-03-07,Onion,Southern Central Market,28.98,2733,1.0
+2026-03-07,Potato,Green Valley Mandi,20.12,2953,0.84
+2026-03-07,Potato,Metro Wholesale Hub,24.0,1712,1.0
+2026-03-07,Potato,North City Agro Hub,18.04,2308,0.88
+2026-03-07,Potato,Southern Central Market,19.04,1165,0.82
+2026-03-07,Carrot,Green Valley Mandi,32.62,2482,0.92
+2026-03-07,Carrot,Metro Wholesale Hub,34.1,544,0.97
+2026-03-07,Carrot,North City Agro Hub,29.43,552,1.0
+2026-03-07,Carrot,Southern Central Market,37.58,2933,1.0
+2026-03-07,Brinjal,Green Valley Mandi,23.69,570,0.91
+2026-03-07,Brinjal,Metro Wholesale Hub,24.34,1470,0.84
+2026-03-07,Brinjal,North City Agro Hub,25.72,2955,0.99
+2026-03-07,Brinjal,Southern Central Market,23.8,2628,0.93
+2026-03-07,Cabbage,Green Valley Mandi,19.45,1325,0.81
+2026-03-07,Cabbage,Metro Wholesale Hub,18.16,281,0.9
+2026-03-07,Cabbage,North City Agro Hub,20.06,2960,1.0
+2026-03-07,Cabbage,Southern Central Market,20.68,623,1.0
+2026-03-08,Tomato,Green Valley Mandi,22.93,331,0.99
+2026-03-08,Tomato,Metro Wholesale Hub,25.95,2514,0.92
+2026-03-08,Tomato,North City Agro Hub,21.57,1608,0.88
+2026-03-08,Tomato,Southern Central Market,25.18,2315,0.94
+2026-03-08,Onion,Green Valley Mandi,27.9,417,0.74
+2026-03-08,Onion,Metro Wholesale Hub,27.07,1776,0.95
+2026-03-08,Onion,North City Agro Hub,30.67,2385,0.87
+2026-03-08,Onion,Southern Central Market,24.76,1241,0.98
+2026-03-08,Potato,Green Valley Mandi,20.12,331,0.83
+2026-03-08,Potato,Metro Wholesale Hub,21.75,3139,0.98
+2026-03-08,Potato,North City Agro Hub,14.79,453,0.59
+2026-03-08,Potato,Southern Central Market,21.73,1007,1.0
+2026-03-08,Carrot,Green Valley Mandi,38.18,3094,0.95
+2026-03-08,Carrot,Metro Wholesale Hub,36.02,835,0.79
+2026-03-08,Carrot,North City Agro Hub,36.62,360,1.0
+2026-03-08,Carrot,Southern Central Market,34.71,1329,1.0
+2026-03-08,Brinjal,Green Valley Mandi,23.05,2696,0.89
+2026-03-08,Brinjal,Metro Wholesale Hub,22.06,821,0.9
+2026-03-08,Brinjal,North City Agro Hub,28.12,257,1.0
+2026-03-08,Brinjal,Southern Central Market,25.48,2904,0.87
+2026-03-08,Cabbage,Green Valley Mandi,14.35,2167,0.69
+2026-03-08,Cabbage,Metro Wholesale Hub,19.11,2116,1.0
+2026-03-08,Cabbage,North City Agro Hub,19.35,879,1.0
+2026-03-08,Cabbage,Southern Central Market,15.07,628,0.81
+2026-03-09,Tomato,Green Valley Mandi,25.28,3377,0.99
+2026-03-09,Tomato,Metro Wholesale Hub,20.28,548,0.91
+2026-03-09,Tomato,North City Agro Hub,23.96,2240,1.0
+2026-03-09,Tomato,Southern Central Market,24.92,2953,1.0
+2026-03-09,Onion,Green Valley Mandi,26.0,2313,0.98
+2026-03-09,Onion,Metro Wholesale Hub,27.65,310,0.92
+2026-03-09,Onion,North City Agro Hub,24.16,2550,0.91
+2026-03-09,Onion,Southern Central Market,25.82,1831,0.84
+2026-03-09,Potato,Green Valley Mandi,20.2,1852,0.86
+2026-03-09,Potato,Metro Wholesale Hub,16.06,717,0.9
+2026-03-09,Potato,North City Agro Hub,21.29,2690,1.0
+2026-03-09,Potato,Southern Central Market,17.88,1538,0.69
+2026-03-09,Carrot,Green Valley Mandi,32.75,2063,0.77
+2026-03-09,Carrot,Metro Wholesale Hub,35.94,1076,0.93
+2026-03-09,Carrot,North City Agro Hub,36.88,756,0.99
+2026-03-09,Carrot,Southern Central Market,35.03,3320,0.99
+2026-03-09,Brinjal,Green Valley Mandi,22.18,821,0.98
+2026-03-09,Brinjal,Metro Wholesale Hub,23.72,674,0.87
+2026-03-09,Brinjal,North City Agro Hub,24.71,2825,0.82
+2026-03-09,Brinjal,Southern Central Market,22.29,522,0.93
+2026-03-09,Cabbage,Green Valley Mandi,15.93,2364,0.97
+2026-03-09,Cabbage,Metro Wholesale Hub,22.08,2452,1.0
+2026-03-09,Cabbage,North City Agro Hub,13.68,328,0.89
+2026-03-09,Cabbage,Southern Central Market,19.58,2079,0.93
+2026-03-10,Tomato,Green Valley Mandi,24.33,2425,0.85
+2026-03-10,Tomato,Metro Wholesale Hub,20.35,2835,0.94
+2026-03-10,Tomato,North City Agro Hub,23.62,3203,0.89
+2026-03-10,Tomato,Southern Central Market,26.89,1619,0.84
+2026-03-10,Onion,Green Valley Mandi,22.53,2715,0.79
+2026-03-10,Onion,Metro Wholesale Hub,27.41,2633,0.92
+2026-03-10,Onion,North City Agro Hub,26.83,1084,0.91
+2026-03-10,Onion,Southern Central Market,27.66,2579,1.0
+2026-03-10,Potato,Green Valley Mandi,21.26,292,0.85
+2026-03-10,Potato,Metro Wholesale Hub,22.7,682,0.83
+2026-03-10,Potato,North City Agro Hub,17.74,2352,0.94
+2026-03-10,Potato,Southern Central Market,23.15,554,0.82
+2026-03-10,Carrot,Green Valley Mandi,37.06,3497,0.91
+2026-03-10,Carrot,Metro Wholesale Hub,33.36,2387,0.83
+2026-03-10,Carrot,North City Agro Hub,38.71,647,0.99
+2026-03-10,Carrot,Southern Central Market,33.81,530,0.84
+2026-03-10,Brinjal,Green Valley Mandi,27.1,1448,0.89
+2026-03-10,Brinjal,Metro Wholesale Hub,24.44,3438,0.84
+2026-03-10,Brinjal,North City Agro Hub,22.14,749,1.0
+2026-03-10,Brinjal,Southern Central Market,24.23,386,0.89
+2026-03-10,Cabbage,Green Valley Mandi,17.6,3264,0.8
+2026-03-10,Cabbage,Metro Wholesale Hub,20.15,1671,0.96
+2026-03-10,Cabbage,North City Agro Hub,19.63,774,1.0
+2026-03-10,Cabbage,Southern Central Market,20.49,433,0.83
+2026-03-11,Tomato,Green Valley Mandi,24.4,3487,0.72
+2026-03-11,Tomato,Metro Wholesale Hub,26.39,1625,0.96
+2026-03-11,Tomato,North City Agro Hub,24.09,3125,1.0
+2026-03-11,Tomato,Southern Central Market,27.36,2279,0.84
+2026-03-11,Onion,Green Valley Mandi,24.3,508,0.85
+2026-03-11,Onion,Metro Wholesale Hub,25.2,2628,0.83
+2026-03-11,Onion,North City Agro Hub,27.2,736,0.72
+2026-03-11,Onion,Southern Central Market,26.37,2715,1.0
+2026-03-11,Potato,Green Valley Mandi,19.17,1702,0.87
+2026-03-11,Potato,Metro Wholesale Hub,18.43,1594,0.88
+2026-03-11,Potato,North City Agro Hub,17.9,2616,1.0
+2026-03-11,Potato,Southern Central Market,20.71,2141,0.87
+2026-03-11,Carrot,Green Valley Mandi,33.36,2272,0.84
+2026-03-11,Carrot,Metro Wholesale Hub,34.26,1052,1.0
+2026-03-11,Carrot,North City Agro Hub,36.0,1678,1.0
+2026-03-11,Carrot,Southern Central Market,31.41,2268,0.89
+2026-03-11,Brinjal,Green Valley Mandi,19.99,2067,0.55
+2026-03-11,Brinjal,Metro Wholesale Hub,29.4,2134,0.95
+2026-03-11,Brinjal,North City Agro Hub,21.55,1730,0.86
+2026-03-11,Brinjal,Southern Central Market,25.74,1306,0.91
+2026-03-11,Cabbage,Green Valley Mandi,17.15,2284,0.95
+2026-03-11,Cabbage,Metro Wholesale Hub,14.34,1440,0.84
+2026-03-11,Cabbage,North City Agro Hub,17.65,1674,0.82
+2026-03-11,Cabbage,Southern Central Market,15.3,743,0.92
+2026-03-12,Tomato,Green Valley Mandi,24.8,2544,0.93
+2026-03-12,Tomato,Metro Wholesale Hub,24.4,477,0.67
+2026-03-12,Tomato,North City Agro Hub,24.64,561,0.78
+2026-03-12,Tomato,Southern Central Market,19.86,2567,0.93
+2026-03-12,Onion,Green Valley Mandi,28.74,2227,1.0
+2026-03-12,Onion,Metro Wholesale Hub,24.07,3460,0.8
+2026-03-12,Onion,North City Agro Hub,30.68,2459,0.91
+2026-03-12,Onion,Southern Central Market,25.32,1128,0.82
+2026-03-12,Potato,Green Valley Mandi,15.4,264,0.77
+2026-03-12,Potato,Metro Wholesale Hub,15.83,223,0.71
+2026-03-12,Potato,North City Agro Hub,21.38,683,1.0
+2026-03-12,Potato,Southern Central Market,20.09,2233,0.87
+2026-03-12,Carrot,Green Valley Mandi,35.32,1219,0.89
+2026-03-12,Carrot,Metro Wholesale Hub,38.22,2876,0.92
+2026-03-12,Carrot,North City Agro Hub,36.45,1541,0.94
+2026-03-12,Carrot,Southern Central Market,34.77,3161,1.0
+2026-03-12,Brinjal,Green Valley Mandi,23.48,2856,0.95
+2026-03-12,Brinjal,Metro Wholesale Hub,23.85,3342,0.97
+2026-03-12,Brinjal,North City Agro Hub,30.98,2328,1.0
+2026-03-12,Brinjal,Southern Central Market,25.1,3276,0.89
+2026-03-12,Cabbage,Green Valley Mandi,19.52,243,1.0
+2026-03-12,Cabbage,Metro Wholesale Hub,11.92,1846,0.98
+2026-03-12,Cabbage,North City Agro Hub,17.53,1860,0.85
+2026-03-12,Cabbage,Southern Central Market,16.78,692,1.0
+2026-03-13,Tomato,Green Valley Mandi,20.39,3078,0.91
+2026-03-13,Tomato,Metro Wholesale Hub,20.29,3375,0.9
+2026-03-13,Tomato,North City Agro Hub,21.02,2268,0.88
+2026-03-13,Tomato,Southern Central Market,24.92,2898,0.88
+2026-03-13,Onion,Green Valley Mandi,27.01,1701,0.96
+2026-03-13,Onion,Metro Wholesale Hub,25.62,2004,0.94
+2026-03-13,Onion,North City Agro Hub,24.83,1579,0.9
+2026-03-13,Onion,Southern Central Market,28.46,625,0.91
+2026-03-13,Potato,Green Valley Mandi,17.66,2256,0.9
+2026-03-13,Potato,Metro Wholesale Hub,21.96,971,0.9
+2026-03-13,Potato,North City Agro Hub,15.83,2555,0.9
+2026-03-13,Potato,Southern Central Market,19.65,619,1.0
+2026-03-13,Carrot,Green Valley Mandi,32.04,2511,0.88
+2026-03-13,Carrot,Metro Wholesale Hub,33.99,1870,0.95
+2026-03-13,Carrot,North City Agro Hub,36.62,1967,0.96
+2026-03-13,Carrot,Southern Central Market,37.7,1826,0.94
+2026-03-13,Brinjal,Green Valley Mandi,22.26,2994,0.55
+2026-03-13,Brinjal,Metro Wholesale Hub,24.15,1299,1.0
+2026-03-13,Brinjal,North City Agro Hub,31.89,986,1.0
+2026-03-13,Brinjal,Southern Central Market,24.83,1302,1.0
+2026-03-13,Cabbage,Green Valley Mandi,16.34,3332,0.83
+2026-03-13,Cabbage,Metro Wholesale Hub,14.79,1720,0.78
+2026-03-13,Cabbage,North City Agro Hub,18.22,2020,0.72
+2026-03-13,Cabbage,Southern Central Market,15.12,3386,0.64
+2026-03-14,Tomato,Green Valley Mandi,19.53,1003,0.78
+2026-03-14,Tomato,Metro Wholesale Hub,26.98,879,0.96
+2026-03-14,Tomato,North City Agro Hub,26.59,1317,0.93
+2026-03-14,Tomato,Southern Central Market,19.55,2648,0.88
+2026-03-14,Onion,Green Valley Mandi,27.79,1363,0.91
+2026-03-14,Onion,Metro Wholesale Hub,24.67,3189,1.0
+2026-03-14,Onion,North City Agro Hub,26.62,1826,0.9
+2026-03-14,Onion,Southern Central Market,28.72,1997,0.93
+2026-03-14,Potato,Green Valley Mandi,21.33,2374,0.84
+2026-03-14,Potato,Metro Wholesale Hub,18.07,575,0.89
+2026-03-14,Potato,North City Agro Hub,20.49,1882,0.99
+2026-03-14,Potato,Southern Central Market,16.99,1139,0.81
+2026-03-14,Carrot,Green Valley Mandi,38.4,1980,0.91
+2026-03-14,Carrot,Metro Wholesale Hub,34.52,3279,0.84
+2026-03-14,Carrot,North City Agro Hub,37.94,1739,1.0
+2026-03-14,Carrot,Southern Central Market,32.99,3090,0.88
+2026-03-14,Brinjal,Green Valley Mandi,23.61,1890,0.94
+2026-03-14,Brinjal,Metro Wholesale Hub,30.86,3322,0.99
+2026-03-14,Brinjal,North City Agro Hub,27.97,366,1.0
+2026-03-14,Brinjal,Southern Central Market,23.33,2959,0.93
+2026-03-14,Cabbage,Green Valley Mandi,15.83,1021,0.78
+2026-03-14,Cabbage,Metro Wholesale Hub,13.61,1813,0.74
+2026-03-14,Cabbage,North City Agro Hub,17.5,384,0.89
+2026-03-14,Cabbage,Southern Central Market,15.68,2960,0.87
+2026-03-15,Tomato,Green Valley Mandi,30.75,2053,1.0
+2026-03-15,Tomato,Metro Wholesale Hub,21.93,1252,0.84
+2026-03-15,Tomato,North City Agro Hub,19.71,583,0.9
+2026-03-15,Tomato,Southern Central Market,24.52,1180,1.0
+2026-03-15,Onion,Green Valley Mandi,29.54,2783,1.0
+2026-03-15,Onion,Metro Wholesale Hub,27.49,714,0.97
+2026-03-15,Onion,North City Agro Hub,28.64,890,0.9
+2026-03-15,Onion,Southern Central Market,27.56,1528,0.89
+2026-03-15,Potato,Green Valley Mandi,19.63,498,0.97
+2026-03-15,Potato,Metro Wholesale Hub,16.53,369,0.68
+2026-03-15,Potato,North City Agro Hub,16.4,1523,0.84
+2026-03-15,Potato,Southern Central Market,22.08,2850,0.89
+2026-03-15,Carrot,Green Valley Mandi,34.08,1432,0.82
+2026-03-15,Carrot,Metro Wholesale Hub,36.01,2533,0.91
+2026-03-15,Carrot,North City Agro Hub,33.82,549,0.81
+2026-03-15,Carrot,Southern Central Market,32.82,3453,0.94
+2026-03-15,Brinjal,Green Valley Mandi,23.76,2109,1.0
+2026-03-15,Brinjal,Metro Wholesale Hub,25.34,775,1.0
+2026-03-15,Brinjal,North City Agro Hub,27.72,2325,0.92
+2026-03-15,Brinjal,Southern Central Market,27.29,3150,0.99
+2026-03-15,Cabbage,Green Valley Mandi,21.22,2697,1.0
+2026-03-15,Cabbage,Metro Wholesale Hub,14.21,2831,0.86
+2026-03-15,Cabbage,North City Agro Hub,15.94,1730,0.89
+2026-03-15,Cabbage,Southern Central Market,15.8,259,0.76
+2026-03-16,Tomato,Green Valley Mandi,25.86,2244,0.74
+2026-03-16,Tomato,Metro Wholesale Hub,25.55,911,1.0
+2026-03-16,Tomato,North City Agro Hub,23.13,3438,1.0
+2026-03-16,Tomato,Southern Central Market,22.4,2306,0.84
+2026-03-16,Onion,Green Valley Mandi,28.59,416,0.93
+2026-03-16,Onion,Metro Wholesale Hub,32.64,2354,1.0
+2026-03-16,Onion,North City Agro Hub,25.27,2984,0.76
+2026-03-16,Onion,Southern Central Market,28.34,2056,0.9
+2026-03-16,Potato,Green Valley Mandi,21.1,884,1.0
+2026-03-16,Potato,Metro Wholesale Hub,21.77,1625,0.97
+2026-03-16,Potato,North City Agro Hub,18.99,671,0.95
+2026-03-16,Potato,Southern Central Market,20.43,1255,0.91
+2026-03-16,Carrot,Green Valley Mandi,33.48,2591,0.89
+2026-03-16,Carrot,Metro Wholesale Hub,37.71,1660,0.9
+2026-03-16,Carrot,North City Agro Hub,38.94,1461,0.98
+2026-03-16,Carrot,Southern Central Market,29.94,1412,0.78
+2026-03-16,Brinjal,Green Valley Mandi,28.57,1393,0.99
+2026-03-16,Brinjal,Metro Wholesale Hub,30.23,1089,1.0
+2026-03-16,Brinjal,North City Agro Hub,25.84,2587,0.92
+2026-03-16,Brinjal,Southern Central Market,29.77,296,1.0
+2026-03-16,Cabbage,Green Valley Mandi,17.6,2000,1.0
+2026-03-16,Cabbage,Metro Wholesale Hub,15.45,838,0.83
+2026-03-16,Cabbage,North City Agro Hub,16.83,1740,0.94
+2026-03-16,Cabbage,Southern Central Market,17.9,1878,1.0
+2026-03-17,Tomato,Green Valley Mandi,25.23,755,0.87
+2026-03-17,Tomato,Metro Wholesale Hub,22.77,1144,0.77
+2026-03-17,Tomato,North City Agro Hub,25.04,2348,0.82
+2026-03-17,Tomato,Southern Central Market,22.43,441,1.0
+2026-03-17,Onion,Green Valley Mandi,31.2,224,1.0
+2026-03-17,Onion,Metro Wholesale Hub,25.82,2078,0.91
+2026-03-17,Onion,North City Agro Hub,21.94,3318,1.0
+2026-03-17,Onion,Southern Central Market,26.02,1736,0.93
+2026-03-17,Potato,Green Valley Mandi,18.74,1703,0.73
+2026-03-17,Potato,Metro Wholesale Hub,14.64,742,0.91
+2026-03-17,Potato,North City Agro Hub,22.43,2391,0.97
+2026-03-17,Potato,Southern Central Market,20.48,3210,0.91
+2026-03-17,Carrot,Green Valley Mandi,37.03,3393,1.0
+2026-03-17,Carrot,Metro Wholesale Hub,35.79,1949,1.0
+2026-03-17,Carrot,North City Agro Hub,40.67,2038,0.94
+2026-03-17,Carrot,Southern Central Market,33.02,2064,1.0
+2026-03-17,Brinjal,Green Valley Mandi,24.78,2675,0.83
+2026-03-17,Brinjal,Metro Wholesale Hub,25.17,1287,0.74
+2026-03-17,Brinjal,North City Agro Hub,28.01,2457,0.95
+2026-03-17,Brinjal,Southern Central Market,24.65,3082,0.94
+2026-03-17,Cabbage,Green Valley Mandi,14.16,1889,0.71
+2026-03-17,Cabbage,Metro Wholesale Hub,19.56,1506,0.91
+2026-03-17,Cabbage,North City Agro Hub,16.37,1472,0.74
+2026-03-17,Cabbage,Southern Central Market,17.56,1866,0.92
+2026-03-18,Tomato,Green Valley Mandi,23.26,392,0.94
+2026-03-18,Tomato,Metro Wholesale Hub,22.22,717,0.73
+2026-03-18,Tomato,North City Agro Hub,24.83,2580,0.79
+2026-03-18,Tomato,Southern Central Market,27.17,2055,0.99
+2026-03-18,Onion,Green Valley Mandi,24.83,616,0.9
+2026-03-18,Onion,Metro Wholesale Hub,22.98,269,0.88
+2026-03-18,Onion,North City Agro Hub,29.7,3397,1.0
+2026-03-18,Onion,Southern Central Market,25.47,2020,0.9
+2026-03-18,Potato,Green Valley Mandi,14.76,3191,0.74
+2026-03-18,Potato,Metro Wholesale Hub,20.44,1538,0.8
+2026-03-18,Potato,North City Agro Hub,19.02,1075,0.86
+2026-03-18,Potato,Southern Central Market,20.09,1084,0.93
+2026-03-18,Carrot,Green Valley Mandi,33.39,3282,0.92
+2026-03-18,Carrot,Metro Wholesale Hub,37.08,2918,1.0
+2026-03-18,Carrot,North City Agro Hub,35.93,2556,0.96
+2026-03-18,Carrot,Southern Central Market,35.39,586,1.0
+2026-03-18,Brinjal,Green Valley Mandi,22.63,2155,0.89
+2026-03-18,Brinjal,Metro Wholesale Hub,31.16,233,0.99
+2026-03-18,Brinjal,North City Agro Hub,25.21,3336,0.78
+2026-03-18,Brinjal,Southern Central Market,22.23,2558,0.68
+2026-03-18,Cabbage,Green Valley Mandi,13.35,1555,0.89
+2026-03-18,Cabbage,Metro Wholesale Hub,16.5,285,0.78
+2026-03-18,Cabbage,North City Agro Hub,19.03,863,0.86
+2026-03-18,Cabbage,Southern Central Market,17.18,232,0.81
+2026-03-19,Tomato,Green Valley Mandi,23.81,3019,0.93
+2026-03-19,Tomato,Metro Wholesale Hub,22.59,2783,0.92
+2026-03-19,Tomato,North City Agro Hub,24.42,1877,0.98
+2026-03-19,Tomato,Southern Central Market,24.89,2599,0.9
+2026-03-19,Onion,Green Valley Mandi,25.71,2815,0.84
+2026-03-19,Onion,Metro Wholesale Hub,26.37,2977,1.0
+2026-03-19,Onion,North City Agro Hub,29.71,3256,0.98
+2026-03-19,Onion,Southern Central Market,29.43,3131,0.84
+2026-03-19,Potato,Green Valley Mandi,25.13,822,0.94
+2026-03-19,Potato,Metro Wholesale Hub,19.34,484,0.73
+2026-03-19,Potato,North City Agro Hub,19.78,676,1.0
+2026-03-19,Potato,Southern Central Market,14.61,1922,0.74
+2026-03-19,Carrot,Green Valley Mandi,35.21,2711,0.94
+2026-03-19,Carrot,Metro Wholesale Hub,33.23,374,1.0
+2026-03-19,Carrot,North City Agro Hub,33.52,806,0.81
+2026-03-19,Carrot,Southern Central Market,32.56,1375,0.93
+2026-03-19,Brinjal,Green Valley Mandi,26.81,1475,1.0
+2026-03-19,Brinjal,Metro Wholesale Hub,29.32,219,0.79
+2026-03-19,Brinjal,North City Agro Hub,25.98,3236,0.89
+2026-03-19,Brinjal,Southern Central Market,23.47,2077,0.75
+2026-03-19,Cabbage,Green Valley Mandi,16.51,2408,0.9
+2026-03-19,Cabbage,Metro Wholesale Hub,15.43,362,0.61
+2026-03-19,Cabbage,North City Agro Hub,18.83,1698,0.87
+2026-03-19,Cabbage,Southern Central Market,15.21,3019,0.69
+2026-03-20,Tomato,Green Valley Mandi,21.47,587,0.98
+2026-03-20,Tomato,Metro Wholesale Hub,24.24,2119,0.92
+2026-03-20,Tomato,North City Agro Hub,29.54,1407,1.0
+2026-03-20,Tomato,Southern Central Market,23.85,585,1.0
+2026-03-20,Onion,Green Valley Mandi,27.85,3290,0.83
+2026-03-20,Onion,Metro Wholesale Hub,29.48,2721,0.92
+2026-03-20,Onion,North City Agro Hub,28.31,858,0.89
+2026-03-20,Onion,Southern Central Market,27.66,2594,0.7
+2026-03-20,Potato,Green Valley Mandi,19.02,1800,0.8
+2026-03-20,Potato,Metro Wholesale Hub,22.88,766,0.99
+2026-03-20,Potato,North City Agro Hub,21.08,2034,1.0
+2026-03-20,Potato,Southern Central Market,17.75,656,1.0
+2026-03-20,Carrot,Green Valley Mandi,36.35,2309,1.0
+2026-03-20,Carrot,Metro Wholesale Hub,37.27,2138,0.94
+2026-03-20,Carrot,North City Agro Hub,35.33,2695,0.86
+2026-03-20,Carrot,Southern Central Market,35.52,3152,1.0
+2026-03-20,Brinjal,Green Valley Mandi,24.08,3165,0.75
+2026-03-20,Brinjal,Metro Wholesale Hub,26.36,3034,1.0
+2026-03-20,Brinjal,North City Agro Hub,23.17,989,0.83
+2026-03-20,Brinjal,Southern Central Market,21.77,1257,0.81
+2026-03-20,Cabbage,Green Valley Mandi,16.55,2088,0.8
+2026-03-20,Cabbage,Metro Wholesale Hub,12.65,2663,0.71
+2026-03-20,Cabbage,North City Agro Hub,18.26,1295,0.96
+2026-03-20,Cabbage,Southern Central Market,15.94,630,0.91
+2026-03-21,Tomato,Green Valley Mandi,26.48,1012,0.92
+2026-03-21,Tomato,Metro Wholesale Hub,24.65,1035,1.0
+2026-03-21,Tomato,North City Agro Hub,26.98,2362,1.0
+2026-03-21,Tomato,Southern Central Market,25.04,1220,0.91
+2026-03-21,Onion,Green Valley Mandi,24.07,1993,0.75
+2026-03-21,Onion,Metro Wholesale Hub,29.44,2850,0.85
+2026-03-21,Onion,North City Agro Hub,31.8,2384,1.0
+2026-03-21,Onion,Southern Central Market,30.55,1172,0.92
+2026-03-21,Potato,Green Valley Mandi,23.68,1450,1.0
+2026-03-21,Potato,Metro Wholesale Hub,18.79,2899,0.7
+2026-03-21,Potato,North City Agro Hub,19.95,2382,0.99
+2026-03-21,Potato,Southern Central Market,21.66,2918,0.85
+2026-03-21,Carrot,Green Valley Mandi,35.11,494,1.0
+2026-03-21,Carrot,Metro Wholesale Hub,32.0,1160,0.87
+2026-03-21,Carrot,North City Agro Hub,35.07,2167,1.0
+2026-03-21,Carrot,Southern Central Market,35.1,496,0.87
+2026-03-21,Brinjal,Green Valley Mandi,21.97,3280,0.84
+2026-03-21,Brinjal,Metro Wholesale Hub,23.29,2058,0.84
+2026-03-21,Brinjal,North City Agro Hub,28.46,1774,1.0
+2026-03-21,Brinjal,Southern Central Market,21.72,2041,0.79
+2026-03-21,Cabbage,Green Valley Mandi,16.4,204,0.85
+2026-03-21,Cabbage,Metro Wholesale Hub,20.81,2088,0.95
+2026-03-21,Cabbage,North City Agro Hub,15.82,741,0.81
+2026-03-21,Cabbage,Southern Central Market,20.03,3188,0.89
+2026-03-22,Tomato,Green Valley Mandi,23.07,572,0.99
+2026-03-22,Tomato,Metro Wholesale Hub,24.77,743,1.0
+2026-03-22,Tomato,North City Agro Hub,19.68,2631,0.8
+2026-03-22,Tomato,Southern Central Market,24.59,380,0.94
+2026-03-22,Onion,Green Valley Mandi,27.25,1860,0.71
+2026-03-22,Onion,Metro Wholesale Hub,30.77,3086,0.89
+2026-03-22,Onion,North City Agro Hub,28.35,2925,1.0
+2026-03-22,Onion,Southern Central Market,25.86,1245,0.74
+2026-03-22,Potato,Green Valley Mandi,15.42,3373,0.79
+2026-03-22,Potato,Metro Wholesale Hub,18.36,1938,0.85
+2026-03-22,Potato,North City Agro Hub,19.46,1629,0.76
+2026-03-22,Potato,Southern Central Market,21.54,1606,1.0
+2026-03-22,Carrot,Green Valley Mandi,32.83,2754,0.8
+2026-03-22,Carrot,Metro Wholesale Hub,35.65,631,1.0
+2026-03-22,Carrot,North City Agro Hub,37.01,1791,1.0
+2026-03-22,Carrot,Southern Central Market,37.05,3387,0.97
+2026-03-22,Brinjal,Green Valley Mandi,27.46,850,0.9
+2026-03-22,Brinjal,Metro Wholesale Hub,27.58,1536,0.85
+2026-03-22,Brinjal,North City Agro Hub,28.04,3183,0.97
+2026-03-22,Brinjal,Southern Central Market,24.93,2243,0.81
+2026-03-22,Cabbage,Green Valley Mandi,14.61,2176,0.61
+2026-03-22,Cabbage,Metro Wholesale Hub,20.66,1108,0.82
+2026-03-22,Cabbage,North City Agro Hub,18.53,437,0.99
+2026-03-22,Cabbage,Southern Central Market,18.09,1201,0.83
+2026-03-23,Tomato,Green Valley Mandi,21.17,2107,0.84
+2026-03-23,Tomato,Metro Wholesale Hub,24.15,473,0.99
+2026-03-23,Tomato,North City Agro Hub,20.31,3024,0.98
+2026-03-23,Tomato,Southern Central Market,20.8,830,0.84
+2026-03-23,Onion,Green Valley Mandi,26.23,2731,1.0
+2026-03-23,Onion,Metro Wholesale Hub,26.55,1736,0.81
+2026-03-23,Onion,North City Agro Hub,26.71,693,0.8
+2026-03-23,Onion,Southern Central Market,20.46,3172,0.9
+2026-03-23,Potato,Green Valley Mandi,19.69,1822,0.98
+2026-03-23,Potato,Metro Wholesale Hub,16.49,858,0.8
+2026-03-23,Potato,North City Agro Hub,20.4,1066,0.89
+2026-03-23,Potato,Southern Central Market,21.18,1794,0.98
+2026-03-23,Carrot,Green Valley Mandi,36.99,861,0.96
+2026-03-23,Carrot,Metro Wholesale Hub,34.39,770,0.83
+2026-03-23,Carrot,North City Agro Hub,38.03,2230,0.95
+2026-03-23,Carrot,Southern Central Market,37.84,359,0.96
+2026-03-23,Brinjal,Green Valley Mandi,26.94,2231,0.81
+2026-03-23,Brinjal,Metro Wholesale Hub,25.88,2342,0.88
+2026-03-23,Brinjal,North City Agro Hub,28.58,1257,1.0
+2026-03-23,Brinjal,Southern Central Market,25.75,624,0.84
+2026-03-23,Cabbage,Green Valley Mandi,18.04,1246,0.98
+2026-03-23,Cabbage,Metro Wholesale Hub,18.11,1223,1.0
+2026-03-23,Cabbage,North City Agro Hub,18.87,2420,0.95
+2026-03-23,Cabbage,Southern Central Market,18.35,2718,0.86
+2026-03-24,Tomato,Green Valley Mandi,23.42,3112,0.87
+2026-03-24,Tomato,Metro Wholesale Hub,17.81,223,0.69
+2026-03-24,Tomato,North City Agro Hub,23.15,1984,1.0
+2026-03-24,Tomato,Southern Central Market,27.32,3354,1.0
+2026-03-24,Onion,Green Valley Mandi,22.4,3347,0.92
+2026-03-24,Onion,Metro Wholesale Hub,24.92,617,0.99
+2026-03-24,Onion,North City Agro Hub,27.33,2379,1.0
+2026-03-24,Onion,Southern Central Market,24.83,2185,0.87
+2026-03-24,Potato,Green Valley Mandi,20.03,2003,0.85
+2026-03-24,Potato,Metro Wholesale Hub,24.31,2932,0.97
+2026-03-24,Potato,North City Agro Hub,20.77,3284,0.79
+2026-03-24,Potato,Southern Central Market,21.1,1200,0.97
+2026-03-24,Carrot,Green Valley Mandi,33.73,719,0.67
+2026-03-24,Carrot,Metro Wholesale Hub,34.39,475,0.85
+2026-03-24,Carrot,North City Agro Hub,36.7,2401,1.0
+2026-03-24,Carrot,Southern Central Market,35.73,2250,1.0
+2026-03-24,Brinjal,Green Valley Mandi,27.62,1357,1.0
+2026-03-24,Brinjal,Metro Wholesale Hub,27.89,200,0.74
+2026-03-24,Brinjal,North City Agro Hub,24.49,1026,0.84
+2026-03-24,Brinjal,Southern Central Market,24.8,832,1.0
+2026-03-24,Cabbage,Green Valley Mandi,21.15,996,0.98
+2026-03-24,Cabbage,Metro Wholesale Hub,17.81,2667,0.84
+2026-03-24,Cabbage,North City Agro Hub,21.64,3366,1.0
+2026-03-24,Cabbage,Southern Central Market,19.51,1828,1.0
+2026-03-25,Tomato,Green Valley Mandi,21.95,2400,0.86
+2026-03-25,Tomato,Metro Wholesale Hub,26.21,2136,0.81
+2026-03-25,Tomato,North City Agro Hub,27.65,1074,0.97
+2026-03-25,Tomato,Southern Central Market,28.84,2389,0.78
+2026-03-25,Onion,Green Valley Mandi,27.36,2331,1.0
+2026-03-25,Onion,Metro Wholesale Hub,32.22,267,0.93
+2026-03-25,Onion,North City Agro Hub,28.43,3098,0.8
+2026-03-25,Onion,Southern Central Market,30.52,1796,0.98
+2026-03-25,Potato,Green Valley Mandi,17.98,2848,0.87
+2026-03-25,Potato,Metro Wholesale Hub,21.59,3205,0.92
+2026-03-25,Potato,North City Agro Hub,20.67,2434,1.0
+2026-03-25,Potato,Southern Central Market,19.47,2183,0.94
+2026-03-25,Carrot,Green Valley Mandi,36.59,710,0.9
+2026-03-25,Carrot,Metro Wholesale Hub,35.4,1627,0.83
+2026-03-25,Carrot,North City Agro Hub,34.92,1862,0.96
+2026-03-25,Carrot,Southern Central Market,37.33,2303,0.84
+2026-03-25,Brinjal,Green Valley Mandi,30.7,1307,1.0
+2026-03-25,Brinjal,Metro Wholesale Hub,25.64,1797,1.0
+2026-03-25,Brinjal,North City Agro Hub,29.56,1222,1.0
+2026-03-25,Brinjal,Southern Central Market,27.15,619,1.0
+2026-03-25,Cabbage,Green Valley Mandi,21.4,2957,0.81
+2026-03-25,Cabbage,Metro Wholesale Hub,14.98,421,0.91
+2026-03-25,Cabbage,North City Agro Hub,18.06,2577,1.0
+2026-03-25,Cabbage,Southern Central Market,18.17,831,0.99
+2026-03-26,Tomato,Green Valley Mandi,27.09,2854,0.99
+2026-03-26,Tomato,Metro Wholesale Hub,25.3,2087,0.91
+2026-03-26,Tomato,North City Agro Hub,27.44,1553,1.0
+2026-03-26,Tomato,Southern Central Market,22.9,1117,0.91
+2026-03-26,Onion,Green Valley Mandi,29.82,1132,0.95
+2026-03-26,Onion,Metro Wholesale Hub,33.83,735,0.98
+2026-03-26,Onion,North City Agro Hub,33.13,3060,1.0
+2026-03-26,Onion,Southern Central Market,32.56,616,1.0
+2026-03-26,Potato,Green Valley Mandi,18.99,3280,0.98
+2026-03-26,Potato,Metro Wholesale Hub,23.23,922,1.0
+2026-03-26,Potato,North City Agro Hub,26.06,2740,0.94
+2026-03-26,Potato,Southern Central Market,20.04,2915,0.97
+2026-03-26,Carrot,Green Valley Mandi,29.76,1237,1.0
+2026-03-26,Carrot,Metro Wholesale Hub,40.84,1556,1.0
+2026-03-26,Carrot,North City Agro Hub,40.46,2546,1.0
+2026-03-26,Carrot,Southern Central Market,32.64,997,0.88
+2026-03-26,Brinjal,Green Valley Mandi,29.37,1448,0.99
+2026-03-26,Brinjal,Metro Wholesale Hub,25.87,1770,0.96
+2026-03-26,Brinjal,North City Agro Hub,26.86,970,0.8
+2026-03-26,Brinjal,Southern Central Market,30.31,2745,0.96
+2026-03-26,Cabbage,Green Valley Mandi,14.52,1856,0.96
+2026-03-26,Cabbage,Metro Wholesale Hub,21.79,1805,1.0
+2026-03-26,Cabbage,North City Agro Hub,15.55,2882,0.86
+2026-03-26,Cabbage,Southern Central Market,16.13,2728,0.88
+2026-03-27,Tomato,Green Valley Mandi,22.73,1910,0.87
+2026-03-27,Tomato,Metro Wholesale Hub,23.67,1541,0.85
+2026-03-27,Tomato,North City Agro Hub,28.25,1705,0.95
+2026-03-27,Tomato,Southern Central Market,23.77,1880,0.85
+2026-03-27,Onion,Green Valley Mandi,29.94,2066,0.86
+2026-03-27,Onion,Metro Wholesale Hub,29.82,3210,0.98
+2026-03-27,Onion,North City Agro Hub,28.11,3153,0.86
+2026-03-27,Onion,Southern Central Market,28.7,1659,0.95
+2026-03-27,Potato,Green Valley Mandi,21.25,1317,0.88
+2026-03-27,Potato,Metro Wholesale Hub,26.99,3067,1.0
+2026-03-27,Potato,North City Agro Hub,19.18,2904,1.0
+2026-03-27,Potato,Southern Central Market,16.6,355,0.87
+2026-03-27,Carrot,Green Valley Mandi,39.25,737,1.0
+2026-03-27,Carrot,Metro Wholesale Hub,38.01,3217,1.0
+2026-03-27,Carrot,North City Agro Hub,38.24,1258,0.95
+2026-03-27,Carrot,Southern Central Market,35.54,344,0.95
+2026-03-27,Brinjal,Green Valley Mandi,26.02,1045,1.0
+2026-03-27,Brinjal,Metro Wholesale Hub,28.53,201,0.87
+2026-03-27,Brinjal,North City Agro Hub,25.99,1800,0.81
+2026-03-27,Brinjal,Southern Central Market,23.69,3380,0.78
+2026-03-27,Cabbage,Green Valley Mandi,18.75,1619,0.93
+2026-03-27,Cabbage,Metro Wholesale Hub,18.16,512,0.98
+2026-03-27,Cabbage,North City Agro Hub,20.56,2082,1.0
+2026-03-27,Cabbage,Southern Central Market,15.99,1863,0.92
+2026-03-28,Tomato,Green Valley Mandi,20.96,3329,0.91
+2026-03-28,Tomato,Metro Wholesale Hub,26.61,457,1.0
+2026-03-28,Tomato,North City Agro Hub,25.34,730,0.85
+2026-03-28,Tomato,Southern Central Market,19.71,2309,0.83
+2026-03-28,Onion,Green Valley Mandi,28.9,1106,0.85
+2026-03-28,Onion,Metro Wholesale Hub,31.8,303,0.93
+2026-03-28,Onion,North City Agro Hub,29.46,1200,1.0
+2026-03-28,Onion,Southern Central Market,27.92,3464,0.92
+2026-03-28,Potato,Green Valley Mandi,21.66,1661,0.92
+2026-03-28,Potato,Metro Wholesale Hub,17.49,2519,1.0
+2026-03-28,Potato,North City Agro Hub,23.13,824,0.9
+2026-03-28,Potato,Southern Central Market,17.86,3043,0.91
+2026-03-28,Carrot,Green Valley Mandi,37.46,1362,1.0
+2026-03-28,Carrot,Metro Wholesale Hub,39.51,1960,0.87
+2026-03-28,Carrot,North City Agro Hub,37.04,2489,1.0
+2026-03-28,Carrot,Southern Central Market,44.43,1083,0.82
+2026-03-28,Brinjal,Green Valley Mandi,23.32,2531,0.64
+2026-03-28,Brinjal,Metro Wholesale Hub,26.96,339,0.99
+2026-03-28,Brinjal,North City Agro Hub,35.13,755,1.0
+2026-03-28,Brinjal,Southern Central Market,28.33,1697,1.0
+2026-03-28,Cabbage,Green Valley Mandi,22.33,1784,1.0
+2026-03-28,Cabbage,Metro Wholesale Hub,19.08,2111,0.7
+2026-03-28,Cabbage,North City Agro Hub,22.15,528,1.0
+2026-03-28,Cabbage,Southern Central Market,17.02,459,0.91
+2026-03-29,Tomato,Green Valley Mandi,19.59,2143,0.92
+2026-03-29,Tomato,Metro Wholesale Hub,25.32,776,0.87
+2026-03-29,Tomato,North City Agro Hub,25.76,2468,0.99
+2026-03-29,Tomato,Southern Central Market,24.05,3420,0.9
+2026-03-29,Onion,Green Valley Mandi,28.18,2344,0.77
+2026-03-29,Onion,Metro Wholesale Hub,25.27,403,0.92
+2026-03-29,Onion,North City Agro Hub,26.92,416,1.0
+2026-03-29,Onion,Southern Central Market,31.36,1534,1.0
+2026-03-29,Potato,Green Valley Mandi,18.61,2409,0.83
+2026-03-29,Potato,Metro Wholesale Hub,18.04,1674,1.0
+2026-03-29,Potato,North City Agro Hub,23.48,1801,0.93
+2026-03-29,Potato,Southern Central Market,17.0,799,0.9
+2026-03-29,Carrot,Green Valley Mandi,38.28,847,0.93
+2026-03-29,Carrot,Metro Wholesale Hub,35.41,1572,1.0
+2026-03-29,Carrot,North City Agro Hub,32.12,532,0.85
+2026-03-29,Carrot,Southern Central Market,40.38,2397,0.88
+2026-03-29,Brinjal,Green Valley Mandi,26.84,838,0.77
+2026-03-29,Brinjal,Metro Wholesale Hub,27.28,950,0.98
+2026-03-29,Brinjal,North City Agro Hub,26.04,2309,0.9
+2026-03-29,Brinjal,Southern Central Market,24.28,2536,1.0
+2026-03-29,Cabbage,Green Valley Mandi,15.63,2347,0.89
+2026-03-29,Cabbage,Metro Wholesale Hub,19.92,1642,0.85
+2026-03-29,Cabbage,North City Agro Hub,21.36,3075,0.84
+2026-03-29,Cabbage,Southern Central Market,16.2,1048,0.82
+2026-03-30,Tomato,Green Valley Mandi,20.31,3215,0.83
+2026-03-30,Tomato,Metro Wholesale Hub,22.5,1465,0.76
+2026-03-30,Tomato,North City Agro Hub,27.1,2226,1.0
+2026-03-30,Tomato,Southern Central Market,28.53,326,0.96
+2026-03-30,Onion,Green Valley Mandi,30.07,1514,1.0
+2026-03-30,Onion,Metro Wholesale Hub,35.21,242,1.0
+2026-03-30,Onion,North City Agro Hub,29.6,1331,1.0
+2026-03-30,Onion,Southern Central Market,29.52,1837,0.85
+2026-03-30,Potato,Green Valley Mandi,26.16,1588,0.95
+2026-03-30,Potato,Metro Wholesale Hub,22.23,2864,1.0
+2026-03-30,Potato,North City Agro Hub,21.39,1311,0.86
+2026-03-30,Potato,Southern Central Market,24.7,458,1.0
+2026-03-30,Carrot,Green Valley Mandi,39.59,1991,0.88
+2026-03-30,Carrot,Metro Wholesale Hub,38.38,3323,0.87
+2026-03-30,Carrot,North City Agro Hub,33.6,2202,0.83
+2026-03-30,Carrot,Southern Central Market,38.61,2907,0.89
+2026-03-30,Brinjal,Green Valley Mandi,25.56,2797,0.85
+2026-03-30,Brinjal,Metro Wholesale Hub,27.58,1869,0.91
+2026-03-30,Brinjal,North City Agro Hub,32.16,1370,1.0
+2026-03-30,Brinjal,Southern Central Market,31.37,2007,1.0
+2026-03-30,Cabbage,Green Valley Mandi,16.67,479,0.96
+2026-03-30,Cabbage,Metro Wholesale Hub,19.25,1850,0.9
+2026-03-30,Cabbage,North City Agro Hub,21.21,2803,1.0
+2026-03-30,Cabbage,Southern Central Market,17.23,1499,0.72
+2026-03-31,Tomato,Green Valley Mandi,26.63,750,0.98
+2026-03-31,Tomato,Metro Wholesale Hub,28.04,2522,0.95
+2026-03-31,Tomato,North City Agro Hub,25.98,2384,1.0
+2026-03-31,Tomato,Southern Central Market,31.81,1683,1.0
+2026-03-31,Onion,Green Valley Mandi,30.37,1944,0.84
+2026-03-31,Onion,Metro Wholesale Hub,31.79,2390,1.0
+2026-03-31,Onion,North City Agro Hub,31.13,1851,0.93
+2026-03-31,Onion,Southern Central Market,30.01,1989,0.93
+2026-03-31,Potato,Green Valley Mandi,23.4,227,0.92
+2026-03-31,Potato,Metro Wholesale Hub,23.02,2557,0.86
+2026-03-31,Potato,North City Agro Hub,22.89,2416,1.0
+2026-03-31,Potato,Southern Central Market,22.52,2427,0.87
+2026-03-31,Carrot,Green Valley Mandi,42.26,1922,0.97
+2026-03-31,Carrot,Metro Wholesale Hub,39.53,3152,1.0
+2026-03-31,Carrot,North City Agro Hub,35.79,2114,1.0
+2026-03-31,Carrot,Southern Central Market,37.57,2411,1.0
+2026-03-31,Brinjal,Green Valley Mandi,29.46,1310,0.87
+2026-03-31,Brinjal,Metro Wholesale Hub,26.63,790,0.84
+2026-03-31,Brinjal,North City Agro Hub,27.75,1009,1.0
+2026-03-31,Brinjal,Southern Central Market,23.52,2656,0.84
+2026-03-31,Cabbage,Green Valley Mandi,20.14,3041,1.0
+2026-03-31,Cabbage,Metro Wholesale Hub,17.34,2479,0.92
+2026-03-31,Cabbage,North City Agro Hub,25.73,3135,1.0
+2026-03-31,Cabbage,Southern Central Market,22.55,2677,1.0
+2026-04-01,Tomato,Green Valley Mandi,32.83,1274,1.0
+2026-04-01,Tomato,Metro Wholesale Hub,26.33,2256,0.94
+2026-04-01,Tomato,North City Agro Hub,21.69,1646,0.83
+2026-04-01,Tomato,Southern Central Market,24.79,2474,0.89
+2026-04-01,Onion,Green Valley Mandi,27.04,1254,0.93
+2026-04-01,Onion,Metro Wholesale Hub,28.82,686,0.97
+2026-04-01,Onion,North City Agro Hub,32.65,2563,1.0
+2026-04-01,Onion,Southern Central Market,29.91,2319,1.0
+2026-04-01,Potato,Green Valley Mandi,22.88,2766,0.94
+2026-04-01,Potato,Metro Wholesale Hub,17.0,1115,0.85
+2026-04-01,Potato,North City Agro Hub,26.05,3074,1.0
+2026-04-01,Potato,Southern Central Market,25.56,2052,0.96
+2026-04-01,Carrot,Green Valley Mandi,38.79,1908,1.0
+2026-04-01,Carrot,Metro Wholesale Hub,42.45,3383,1.0
+2026-04-01,Carrot,North City Agro Hub,38.73,2229,1.0
+2026-04-01,Carrot,Southern Central Market,36.33,2734,0.95
+2026-04-01,Brinjal,Green Valley Mandi,26.51,1210,1.0
+2026-04-01,Brinjal,Metro Wholesale Hub,27.75,2156,1.0
+2026-04-01,Brinjal,North City Agro Hub,29.07,1567,1.0
+2026-04-01,Brinjal,Southern Central Market,25.92,1114,1.0
+2026-04-01,Cabbage,Green Valley Mandi,17.26,362,1.0
+2026-04-01,Cabbage,Metro Wholesale Hub,20.74,2714,0.92
+2026-04-01,Cabbage,North City Agro Hub,23.66,310,1.0
+2026-04-01,Cabbage,Southern Central Market,17.36,1676,0.83
+2026-04-02,Tomato,Green Valley Mandi,27.59,2028,0.99
+2026-04-02,Tomato,Metro Wholesale Hub,27.92,661,1.0
+2026-04-02,Tomato,North City Agro Hub,26.52,3281,0.89
+2026-04-02,Tomato,Southern Central Market,31.04,665,1.0
+2026-04-02,Onion,Green Valley Mandi,31.51,3218,0.92
+2026-04-02,Onion,Metro Wholesale Hub,32.49,459,0.9
+2026-04-02,Onion,North City Agro Hub,28.09,2628,0.97
+2026-04-02,Onion,Southern Central Market,30.06,2178,0.78
+2026-04-02,Potato,Green Valley Mandi,24.26,1198,0.93
+2026-04-02,Potato,Metro Wholesale Hub,20.54,2470,0.97
+2026-04-02,Potato,North City Agro Hub,22.41,1015,0.86
+2026-04-02,Potato,Southern Central Market,20.81,3109,1.0
+2026-04-02,Carrot,Green Valley Mandi,38.64,2225,1.0
+2026-04-02,Carrot,Metro Wholesale Hub,38.42,2553,0.9
+2026-04-02,Carrot,North City Agro Hub,41.86,1132,1.0
+2026-04-02,Carrot,Southern Central Market,36.87,2572,0.94
+2026-04-02,Brinjal,Green Valley Mandi,33.6,1021,1.0
+2026-04-02,Brinjal,Metro Wholesale Hub,26.0,284,0.81
+2026-04-02,Brinjal,North City Agro Hub,31.65,3161,0.97
+2026-04-02,Brinjal,Southern Central Market,21.85,301,0.98
+2026-04-02,Cabbage,Green Valley Mandi,20.88,1328,1.0
+2026-04-02,Cabbage,Metro Wholesale Hub,24.24,923,1.0
+2026-04-02,Cabbage,North City Agro Hub,25.66,2599,0.99
+2026-04-02,Cabbage,Southern Central Market,19.7,1069,0.89
+2026-04-03,Tomato,Green Valley Mandi,29.07,1047,1.0
+2026-04-03,Tomato,Metro Wholesale Hub,23.55,1902,0.88
+2026-04-03,Tomato,North City Agro Hub,27.61,1369,1.0
+2026-04-03,Tomato,Southern Central Market,23.97,2601,0.75
+2026-04-03,Onion,Green Valley Mandi,34.09,3315,1.0
+2026-04-03,Onion,Metro Wholesale Hub,33.03,513,0.82
+2026-04-03,Onion,North City Agro Hub,30.3,880,0.84
+2026-04-03,Onion,Southern Central Market,36.85,2483,0.98
+2026-04-03,Potato,Green Valley Mandi,25.66,2075,1.0
+2026-04-03,Potato,Metro Wholesale Hub,21.44,1733,0.94
+2026-04-03,Potato,North City Agro Hub,24.3,2946,1.0
+2026-04-03,Potato,Southern Central Market,20.65,245,0.93
+2026-04-03,Carrot,Green Valley Mandi,41.96,2807,0.92
+2026-04-03,Carrot,Metro Wholesale Hub,39.15,1589,0.8
+2026-04-03,Carrot,North City Agro Hub,35.68,650,0.9
+2026-04-03,Carrot,Southern Central Market,35.57,3411,1.0
+2026-04-03,Brinjal,Green Valley Mandi,27.87,1380,0.85
+2026-04-03,Brinjal,Metro Wholesale Hub,29.47,1993,1.0
+2026-04-03,Brinjal,North City Agro Hub,26.35,2335,1.0
+2026-04-03,Brinjal,Southern Central Market,34.65,3129,0.89
+2026-04-03,Cabbage,Green Valley Mandi,20.06,1244,0.83
+2026-04-03,Cabbage,Metro Wholesale Hub,18.54,1861,0.89
+2026-04-03,Cabbage,North City Agro Hub,20.59,1819,1.0
+2026-04-03,Cabbage,Southern Central Market,22.42,1818,1.0
+2026-04-04,Tomato,Green Valley Mandi,28.89,2104,0.98
+2026-04-04,Tomato,Metro Wholesale Hub,25.77,2850,0.87
+2026-04-04,Tomato,North City Agro Hub,28.31,1502,0.97
+2026-04-04,Tomato,Southern Central Market,30.19,1562,1.0
+2026-04-04,Onion,Green Valley Mandi,30.01,207,0.97
+2026-04-04,Onion,Metro Wholesale Hub,33.56,600,0.91
+2026-04-04,Onion,North City Agro Hub,31.04,2337,0.89
+2026-04-04,Onion,Southern Central Market,29.45,462,1.0
+2026-04-04,Potato,Green Valley Mandi,22.07,2911,1.0
+2026-04-04,Potato,Metro Wholesale Hub,24.85,1312,1.0
+2026-04-04,Potato,North City Agro Hub,22.16,1882,0.93
+2026-04-04,Potato,Southern Central Market,19.08,1768,1.0
+2026-04-04,Carrot,Green Valley Mandi,43.06,3174,0.9
+2026-04-04,Carrot,Metro Wholesale Hub,38.62,664,0.87
+2026-04-04,Carrot,North City Agro Hub,43.13,3275,1.0
+2026-04-04,Carrot,Southern Central Market,39.96,388,0.94
+2026-04-04,Brinjal,Green Valley Mandi,29.77,2408,1.0
+2026-04-04,Brinjal,Metro Wholesale Hub,28.89,327,1.0
+2026-04-04,Brinjal,North City Agro Hub,28.68,625,1.0
+2026-04-04,Brinjal,Southern Central Market,35.56,302,1.0
+2026-04-04,Cabbage,Green Valley Mandi,23.86,3442,1.0
+2026-04-04,Cabbage,Metro Wholesale Hub,18.99,3189,0.97
+2026-04-04,Cabbage,North City Agro Hub,18.56,3241,0.93
+2026-04-04,Cabbage,Southern Central Market,23.61,2540,1.0
+2026-04-05,Tomato,Green Valley Mandi,26.43,2471,0.91
+2026-04-05,Tomato,Metro Wholesale Hub,27.12,2780,0.84
+2026-04-05,Tomato,North City Agro Hub,27.31,2814,1.0
+2026-04-05,Tomato,Southern Central Market,29.05,953,1.0
+2026-04-05,Onion,Green Valley Mandi,29.59,585,0.85
+2026-04-05,Onion,Metro Wholesale Hub,29.74,1702,0.9
+2026-04-05,Onion,North City Agro Hub,34.31,515,1.0
+2026-04-05,Onion,Southern Central Market,32.23,1400,1.0
+2026-04-05,Potato,Green Valley Mandi,21.89,2488,1.0
+2026-04-05,Potato,Metro Wholesale Hub,29.1,930,1.0
+2026-04-05,Potato,North City Agro Hub,26.67,1761,1.0
+2026-04-05,Potato,Southern Central Market,21.87,3150,1.0
+2026-04-05,Carrot,Green Valley Mandi,43.0,2844,1.0
+2026-04-05,Carrot,Metro Wholesale Hub,36.35,1540,0.91
+2026-04-05,Carrot,North City Agro Hub,38.63,1930,1.0
+2026-04-05,Carrot,Southern Central Market,38.57,2319,1.0
+2026-04-05,Brinjal,Green Valley Mandi,28.81,2821,0.95
+2026-04-05,Brinjal,Metro Wholesale Hub,29.22,3021,0.94
+2026-04-05,Brinjal,North City Agro Hub,30.26,3433,1.0
+2026-04-05,Brinjal,Southern Central Market,28.84,532,1.0
+2026-04-05,Cabbage,Green Valley Mandi,21.56,3368,0.97
+2026-04-05,Cabbage,Metro Wholesale Hub,24.35,1512,1.0
+2026-04-05,Cabbage,North City Agro Hub,18.99,1786,0.86
+2026-04-05,Cabbage,Southern Central Market,27.14,1048,1.0
+2026-04-06,Tomato,Green Valley Mandi,23.06,1682,0.89
+2026-04-06,Tomato,Metro Wholesale Hub,23.92,1568,1.0
+2026-04-06,Tomato,North City Agro Hub,30.5,2949,1.0
+2026-04-06,Tomato,Southern Central Market,29.81,2131,0.89
+2026-04-06,Onion,Green Valley Mandi,31.63,1235,0.76
+2026-04-06,Onion,Metro Wholesale Hub,31.33,548,0.94
+2026-04-06,Onion,North City Agro Hub,35.05,3337,1.0
+2026-04-06,Onion,Southern Central Market,37.5,3421,0.95
+2026-04-06,Potato,Green Valley Mandi,26.52,474,1.0
+2026-04-06,Potato,Metro Wholesale Hub,23.61,2129,0.86
+2026-04-06,Potato,North City Agro Hub,22.96,2843,0.97
+2026-04-06,Potato,Southern Central Market,21.08,1832,0.98
+2026-04-06,Carrot,Green Valley Mandi,42.36,1848,1.0
+2026-04-06,Carrot,Metro Wholesale Hub,37.82,1125,1.0
+2026-04-06,Carrot,North City Agro Hub,37.99,766,1.0
+2026-04-06,Carrot,Southern Central Market,35.67,2275,0.97
+2026-04-06,Brinjal,Green Valley Mandi,31.08,1134,0.94
+2026-04-06,Brinjal,Metro Wholesale Hub,32.09,2208,0.96
+2026-04-06,Brinjal,North City Agro Hub,30.05,2448,1.0
+2026-04-06,Brinjal,Southern Central Market,29.87,3380,0.93
+2026-04-06,Cabbage,Green Valley Mandi,17.74,596,0.94
+2026-04-06,Cabbage,Metro Wholesale Hub,24.67,1433,1.0
+2026-04-06,Cabbage,North City Agro Hub,23.48,1259,1.0
+2026-04-06,Cabbage,Southern Central Market,22.82,2918,0.85
+2026-04-07,Tomato,Green Valley Mandi,27.21,2549,1.0
+2026-04-07,Tomato,Metro Wholesale Hub,25.04,2784,0.78
+2026-04-07,Tomato,North City Agro Hub,27.01,1441,0.72
+2026-04-07,Tomato,Southern Central Market,27.36,2462,0.97
+2026-04-07,Onion,Green Valley Mandi,29.22,2892,0.93
+2026-04-07,Onion,Metro Wholesale Hub,32.42,1184,1.0
+2026-04-07,Onion,North City Agro Hub,29.12,978,1.0
+2026-04-07,Onion,Southern Central Market,31.48,3289,0.93
+2026-04-07,Potato,Green Valley Mandi,18.95,3082,0.93
+2026-04-07,Potato,Metro Wholesale Hub,20.5,884,0.82
+2026-04-07,Potato,North City Agro Hub,20.82,2435,0.83
+2026-04-07,Potato,Southern Central Market,26.13,417,0.88
+2026-04-07,Carrot,Green Valley Mandi,39.63,3291,0.87
+2026-04-07,Carrot,Metro Wholesale Hub,44.36,1041,0.94
+2026-04-07,Carrot,North City Agro Hub,38.46,774,0.93
+2026-04-07,Carrot,Southern Central Market,35.4,1871,1.0
+2026-04-07,Brinjal,Green Valley Mandi,26.01,1173,1.0
+2026-04-07,Brinjal,Metro Wholesale Hub,32.12,835,1.0
+2026-04-07,Brinjal,North City Agro Hub,32.32,1386,0.84
+2026-04-07,Brinjal,Southern Central Market,31.18,1932,0.92
+2026-04-07,Cabbage,Green Valley Mandi,22.01,2829,0.86
+2026-04-07,Cabbage,Metro Wholesale Hub,20.45,2008,0.98
+2026-04-07,Cabbage,North City Agro Hub,24.98,2276,1.0
+2026-04-07,Cabbage,Southern Central Market,23.76,2435,0.96
+2026-04-08,Tomato,Green Valley Mandi,28.75,1298,0.98
+2026-04-08,Tomato,Metro Wholesale Hub,26.15,2149,1.0
+2026-04-08,Tomato,North City Agro Hub,31.58,1030,1.0
+2026-04-08,Tomato,Southern Central Market,29.04,2818,1.0
+2026-04-08,Onion,Green Valley Mandi,29.85,2217,1.0
+2026-04-08,Onion,Metro Wholesale Hub,30.32,556,1.0
+2026-04-08,Onion,North City Agro Hub,33.28,1918,0.95
+2026-04-08,Onion,Southern Central Market,33.08,1594,1.0
+2026-04-08,Potato,Green Valley Mandi,24.04,1307,0.99
+2026-04-08,Potato,Metro Wholesale Hub,27.15,2996,0.89
+2026-04-08,Potato,North City Agro Hub,24.06,445,1.0
+2026-04-08,Potato,Southern Central Market,26.17,2487,1.0
+2026-04-08,Carrot,Green Valley Mandi,42.36,2238,1.0
+2026-04-08,Carrot,Metro Wholesale Hub,40.36,2934,1.0
+2026-04-08,Carrot,North City Agro Hub,39.2,2538,1.0
+2026-04-08,Carrot,Southern Central Market,39.59,1314,0.95
+2026-04-08,Brinjal,Green Valley Mandi,31.61,1773,0.76
+2026-04-08,Brinjal,Metro Wholesale Hub,27.03,1185,1.0
+2026-04-08,Brinjal,North City Agro Hub,31.89,3030,1.0
+2026-04-08,Brinjal,Southern Central Market,28.16,2497,0.97
+2026-04-08,Cabbage,Green Valley Mandi,22.21,414,0.86
+2026-04-08,Cabbage,Metro Wholesale Hub,22.56,3180,1.0
+2026-04-08,Cabbage,North City Agro Hub,22.64,2656,1.0
+2026-04-08,Cabbage,Southern Central Market,25.96,1624,1.0
+2026-04-09,Tomato,Green Valley Mandi,28.75,3305,1.0
+2026-04-09,Tomato,Metro Wholesale Hub,21.76,2790,0.78
+2026-04-09,Tomato,North City Agro Hub,29.78,793,1.0
+2026-04-09,Tomato,Southern Central Market,30.5,2684,1.0
+2026-04-09,Onion,Green Valley Mandi,38.6,2939,1.0
+2026-04-09,Onion,Metro Wholesale Hub,29.78,1246,0.99
+2026-04-09,Onion,North City Agro Hub,33.87,370,0.85
+2026-04-09,Onion,Southern Central Market,34.17,637,0.99
+2026-04-09,Potato,Green Valley Mandi,24.56,1906,0.86
+2026-04-09,Potato,Metro Wholesale Hub,24.47,2806,1.0
+2026-04-09,Potato,North City Agro Hub,23.04,715,1.0
+2026-04-09,Potato,Southern Central Market,20.15,2653,0.8
+2026-04-09,Carrot,Green Valley Mandi,36.64,763,1.0
+2026-04-09,Carrot,Metro Wholesale Hub,42.24,1597,0.88
+2026-04-09,Carrot,North City Agro Hub,38.01,2387,0.98
+2026-04-09,Carrot,Southern Central Market,40.12,1821,1.0
+2026-04-09,Brinjal,Green Valley Mandi,29.21,2199,1.0
+2026-04-09,Brinjal,Metro Wholesale Hub,33.53,2523,1.0
+2026-04-09,Brinjal,North City Agro Hub,28.17,3032,1.0
+2026-04-09,Brinjal,Southern Central Market,31.23,3274,1.0
+2026-04-09,Cabbage,Green Valley Mandi,25.96,1699,1.0
+2026-04-09,Cabbage,Metro Wholesale Hub,23.39,1453,0.87
+2026-04-09,Cabbage,North City Agro Hub,24.15,1355,1.0
+2026-04-09,Cabbage,Southern Central Market,20.51,358,0.95
+2026-04-10,Tomato,Green Valley Mandi,30.49,2710,1.0
+2026-04-10,Tomato,Metro Wholesale Hub,30.14,1037,0.92
+2026-04-10,Tomato,North City Agro Hub,28.57,585,0.93
+2026-04-10,Tomato,Southern Central Market,28.87,2139,0.98
+2026-04-10,Onion,Green Valley Mandi,32.56,2314,1.0
+2026-04-10,Onion,Metro Wholesale Hub,29.61,882,0.9
+2026-04-10,Onion,North City Agro Hub,31.11,792,1.0
+2026-04-10,Onion,Southern Central Market,35.12,3033,1.0
+2026-04-10,Potato,Green Valley Mandi,26.2,2422,1.0
+2026-04-10,Potato,Metro Wholesale Hub,26.42,1657,0.98
+2026-04-10,Potato,North City Agro Hub,22.38,3357,1.0
+2026-04-10,Potato,Southern Central Market,26.14,3174,1.0
+2026-04-10,Carrot,Green Valley Mandi,43.64,3485,0.98
+2026-04-10,Carrot,Metro Wholesale Hub,40.54,1916,0.85
+2026-04-10,Carrot,North City Agro Hub,39.76,1663,0.9
+2026-04-10,Carrot,Southern Central Market,41.82,2526,1.0
+2026-04-10,Brinjal,Green Valley Mandi,32.16,2357,0.97
+2026-04-10,Brinjal,Metro Wholesale Hub,31.92,3276,1.0
+2026-04-10,Brinjal,North City Agro Hub,33.9,501,1.0
+2026-04-10,Brinjal,Southern Central Market,27.62,798,0.97
+2026-04-10,Cabbage,Green Valley Mandi,22.77,1746,1.0
+2026-04-10,Cabbage,Metro Wholesale Hub,20.43,1243,0.99
+2026-04-10,Cabbage,North City Agro Hub,19.17,1126,0.87
+2026-04-10,Cabbage,Southern Central Market,25.49,1150,1.0
+2026-04-11,Tomato,Green Valley Mandi,31.17,2551,0.95
+2026-04-11,Tomato,Metro Wholesale Hub,27.08,1032,1.0
+2026-04-11,Tomato,North City Agro Hub,32.85,1692,1.0
+2026-04-11,Tomato,Southern Central Market,26.97,1607,0.96
+2026-04-11,Onion,Green Valley Mandi,32.84,1665,1.0
+2026-04-11,Onion,Metro Wholesale Hub,35.58,2296,1.0
+2026-04-11,Onion,North City Agro Hub,37.46,1986,1.0
+2026-04-11,Onion,Southern Central Market,31.79,3128,0.96
+2026-04-11,Potato,Green Valley Mandi,28.49,2133,1.0
+2026-04-11,Potato,Metro Wholesale Hub,28.46,2375,1.0
+2026-04-11,Potato,North City Agro Hub,26.7,2850,0.81
+2026-04-11,Potato,Southern Central Market,22.42,515,0.81
+2026-04-11,Carrot,Green Valley Mandi,39.26,1538,1.0
+2026-04-11,Carrot,Metro Wholesale Hub,40.7,2159,1.0
+2026-04-11,Carrot,North City Agro Hub,43.41,762,1.0
+2026-04-11,Carrot,Southern Central Market,42.6,3110,1.0
+2026-04-11,Brinjal,Green Valley Mandi,39.21,3232,1.0
+2026-04-11,Brinjal,Metro Wholesale Hub,31.57,1105,1.0
+2026-04-11,Brinjal,North City Agro Hub,27.95,1146,0.82
+2026-04-11,Brinjal,Southern Central Market,33.52,430,1.0
+2026-04-11,Cabbage,Green Valley Mandi,21.48,1336,1.0
+2026-04-11,Cabbage,Metro Wholesale Hub,23.64,2735,1.0
+2026-04-11,Cabbage,North City Agro Hub,23.21,1729,1.0
+2026-04-11,Cabbage,Southern Central Market,26.55,2717,1.0
+2026-04-12,Tomato,Green Valley Mandi,35.34,2996,1.0
+2026-04-12,Tomato,Metro Wholesale Hub,30.17,3193,1.0
+2026-04-12,Tomato,North City Agro Hub,30.92,1947,1.0
+2026-04-12,Tomato,Southern Central Market,30.9,2362,0.84
+2026-04-12,Onion,Green Valley Mandi,38.3,3042,1.0
+2026-04-12,Onion,Metro Wholesale Hub,33.76,1546,0.91
+2026-04-12,Onion,North City Agro Hub,31.43,2312,1.0
+2026-04-12,Onion,Southern Central Market,33.64,3206,1.0
+2026-04-12,Potato,Green Valley Mandi,29.18,267,1.0
+2026-04-12,Potato,Metro Wholesale Hub,22.37,3045,1.0
+2026-04-12,Potato,North City Agro Hub,28.62,2424,0.98
+2026-04-12,Potato,Southern Central Market,22.12,2869,0.89
+2026-04-12,Carrot,Green Valley Mandi,41.67,2201,1.0
+2026-04-12,Carrot,Metro Wholesale Hub,45.1,1602,1.0
+2026-04-12,Carrot,North City Agro Hub,39.8,1969,0.91
+2026-04-12,Carrot,Southern Central Market,36.99,500,0.79
+2026-04-12,Brinjal,Green Valley Mandi,29.9,849,1.0
+2026-04-12,Brinjal,Metro Wholesale Hub,28.62,2126,0.93
+2026-04-12,Brinjal,North City Agro Hub,30.08,1972,0.79
+2026-04-12,Brinjal,Southern Central Market,31.0,3105,0.98
+2026-04-12,Cabbage,Green Valley Mandi,19.26,317,0.79
+2026-04-12,Cabbage,Metro Wholesale Hub,31.62,2044,1.0
+2026-04-12,Cabbage,North City Agro Hub,22.01,1032,1.0
+2026-04-12,Cabbage,Southern Central Market,24.16,906,0.94
+2026-04-13,Tomato,Green Valley Mandi,30.04,674,0.99
+2026-04-13,Tomato,Metro Wholesale Hub,31.2,674,1.0
+2026-04-13,Tomato,North City Agro Hub,31.44,1311,0.94
+2026-04-13,Tomato,Southern Central Market,26.17,486,1.0
+2026-04-13,Onion,Green Valley Mandi,32.88,1612,0.96
+2026-04-13,Onion,Metro Wholesale Hub,31.35,239,1.0
+2026-04-13,Onion,North City Agro Hub,40.57,3377,1.0
+2026-04-13,Onion,Southern Central Market,32.49,2092,1.0
+2026-04-13,Potato,Green Valley Mandi,23.67,1066,0.92
+2026-04-13,Potato,Metro Wholesale Hub,30.7,1860,1.0
+2026-04-13,Potato,North City Agro Hub,26.85,2859,1.0
+2026-04-13,Potato,Southern Central Market,28.91,1607,0.98
+2026-04-13,Carrot,Green Valley Mandi,47.3,3115,1.0
+2026-04-13,Carrot,Metro Wholesale Hub,37.51,2687,0.96
+2026-04-13,Carrot,North City Agro Hub,41.15,3056,0.88
+2026-04-13,Carrot,Southern Central Market,40.8,908,1.0
+2026-04-13,Brinjal,Green Valley Mandi,29.1,781,0.9
+2026-04-13,Brinjal,Metro Wholesale Hub,30.32,1698,1.0
+2026-04-13,Brinjal,North City Agro Hub,32.94,1490,1.0
+2026-04-13,Brinjal,Southern Central Market,36.7,1581,1.0
+2026-04-13,Cabbage,Green Valley Mandi,22.89,1904,1.0
+2026-04-13,Cabbage,Metro Wholesale Hub,21.49,542,0.99
+2026-04-13,Cabbage,North City Agro Hub,21.36,1029,1.0
+2026-04-13,Cabbage,Southern Central Market,23.44,1280,1.0
+2026-04-14,Tomato,Green Valley Mandi,30.65,264,0.9
+2026-04-14,Tomato,Metro Wholesale Hub,31.44,3165,1.0
+2026-04-14,Tomato,North City Agro Hub,31.81,2813,1.0
+2026-04-14,Tomato,Southern Central Market,30.09,761,0.94
+2026-04-14,Onion,Green Valley Mandi,32.61,2035,0.92
+2026-04-14,Onion,Metro Wholesale Hub,36.24,617,1.0
+2026-04-14,Onion,North City Agro Hub,33.04,672,1.0
+2026-04-14,Onion,Southern Central Market,33.68,2374,1.0
+2026-04-14,Potato,Green Valley Mandi,24.03,1836,1.0
+2026-04-14,Potato,Metro Wholesale Hub,25.73,2404,1.0
+2026-04-14,Potato,North City Agro Hub,27.84,1643,1.0
+2026-04-14,Potato,Southern Central Market,24.17,1872,0.98
+2026-04-14,Carrot,Green Valley Mandi,42.59,2719,0.92
+2026-04-14,Carrot,Metro Wholesale Hub,42.42,3473,0.86
+2026-04-14,Carrot,North City Agro Hub,44.95,1568,1.0
+2026-04-14,Carrot,Southern Central Market,42.13,1526,0.99
+2026-04-14,Brinjal,Green Valley Mandi,31.68,2360,1.0
+2026-04-14,Brinjal,Metro Wholesale Hub,34.45,1378,1.0
+2026-04-14,Brinjal,North City Agro Hub,28.16,476,1.0
+2026-04-14,Brinjal,Southern Central Market,35.28,1285,0.95
+2026-04-14,Cabbage,Green Valley Mandi,21.09,1332,0.91
+2026-04-14,Cabbage,Metro Wholesale Hub,28.75,1888,1.0
+2026-04-14,Cabbage,North City Agro Hub,31.42,3236,1.0
+2026-04-14,Cabbage,Southern Central Market,25.0,3016,1.0
+2026-04-15,Tomato,Green Valley Mandi,32.27,262,1.0
+2026-04-15,Tomato,Metro Wholesale Hub,31.6,2368,1.0
+2026-04-15,Tomato,North City Agro Hub,29.58,3236,1.0
+2026-04-15,Tomato,Southern Central Market,29.83,2476,1.0
+2026-04-15,Onion,Green Valley Mandi,32.36,907,1.0
+2026-04-15,Onion,Metro Wholesale Hub,35.32,2252,0.98
+2026-04-15,Onion,North City Agro Hub,38.4,3041,1.0
+2026-04-15,Onion,Southern Central Market,33.23,2066,1.0
+2026-04-15,Potato,Green Valley Mandi,23.74,3226,1.0
+2026-04-15,Potato,Metro Wholesale Hub,28.0,214,1.0
+2026-04-15,Potato,North City Agro Hub,26.33,1432,0.98
+2026-04-15,Potato,Southern Central Market,28.05,1661,0.95
+2026-04-15,Carrot,Green Valley Mandi,42.97,2874,1.0
+2026-04-15,Carrot,Metro Wholesale Hub,45.81,2503,1.0
+2026-04-15,Carrot,North City Agro Hub,41.45,1099,0.99
+2026-04-15,Carrot,Southern Central Market,42.33,662,1.0
+2026-04-15,Brinjal,Green Valley Mandi,34.99,447,0.91
+2026-04-15,Brinjal,Metro Wholesale Hub,32.63,3211,1.0
+2026-04-15,Brinjal,North City Agro Hub,34.8,2202,1.0
+2026-04-15,Brinjal,Southern Central Market,36.67,2274,1.0
+2026-04-15,Cabbage,Green Valley Mandi,25.75,2616,1.0
+2026-04-15,Cabbage,Metro Wholesale Hub,26.12,911,1.0
+2026-04-15,Cabbage,North City Agro Hub,24.94,1896,0.98
+2026-04-15,Cabbage,Southern Central Market,24.49,2083,1.0
+2026-04-16,Tomato,Green Valley Mandi,29.89,2230,1.0
+2026-04-16,Tomato,Metro Wholesale Hub,30.45,2161,1.0
+2026-04-16,Tomato,North City Agro Hub,28.39,607,1.0
+2026-04-16,Tomato,Southern Central Market,31.14,950,1.0
+2026-04-16,Onion,Green Valley Mandi,36.54,2211,0.97
+2026-04-16,Onion,Metro Wholesale Hub,33.54,3148,1.0
+2026-04-16,Onion,North City Agro Hub,31.36,1725,0.9
+2026-04-16,Onion,Southern Central Market,37.79,3266,1.0
+2026-04-16,Potato,Green Valley Mandi,29.2,2779,1.0
+2026-04-16,Potato,Metro Wholesale Hub,23.21,2919,1.0
+2026-04-16,Potato,North City Agro Hub,27.32,1319,1.0
+2026-04-16,Potato,Southern Central Market,30.08,3009,0.99
+2026-04-16,Carrot,Green Valley Mandi,45.91,1073,1.0
+2026-04-16,Carrot,Metro Wholesale Hub,36.32,238,1.0
+2026-04-16,Carrot,North City Agro Hub,48.17,2153,1.0
+2026-04-16,Carrot,Southern Central Market,44.5,420,1.0
+2026-04-16,Brinjal,Green Valley Mandi,33.88,1107,0.97
+2026-04-16,Brinjal,Metro Wholesale Hub,32.95,2029,0.97
+2026-04-16,Brinjal,North City Agro Hub,36.3,2324,1.0
+2026-04-16,Brinjal,Southern Central Market,36.23,2340,1.0
+2026-04-16,Cabbage,Green Valley Mandi,27.29,237,1.0
+2026-04-16,Cabbage,Metro Wholesale Hub,22.95,3310,1.0
+2026-04-16,Cabbage,North City Agro Hub,26.14,1032,1.0
+2026-04-16,Cabbage,Southern Central Market,23.79,1772,0.93
+2026-04-17,Tomato,Green Valley Mandi,31.87,745,0.88
+2026-04-17,Tomato,Metro Wholesale Hub,35.95,1638,1.0
+2026-04-17,Tomato,North City Agro Hub,27.88,1193,1.0
+2026-04-17,Tomato,Southern Central Market,31.37,2112,1.0
+2026-04-17,Onion,Green Valley Mandi,33.34,476,0.88
+2026-04-17,Onion,Metro Wholesale Hub,32.38,3076,1.0
+2026-04-17,Onion,North City Agro Hub,30.69,1908,0.96
+2026-04-17,Onion,Southern Central Market,38.27,577,0.9
+2026-04-17,Potato,Green Valley Mandi,30.81,1400,1.0
+2026-04-17,Potato,Metro Wholesale Hub,27.1,2574,1.0
+2026-04-17,Potato,North City Agro Hub,25.43,679,1.0
+2026-04-17,Potato,Southern Central Market,26.78,299,0.89
+2026-04-17,Carrot,Green Valley Mandi,46.88,3345,0.89
+2026-04-17,Carrot,Metro Wholesale Hub,46.87,2005,1.0
+2026-04-17,Carrot,North City Agro Hub,43.34,2099,1.0
+2026-04-17,Carrot,Southern Central Market,41.74,863,0.95
+2026-04-17,Brinjal,Green Valley Mandi,32.21,1864,1.0
+2026-04-17,Brinjal,Metro Wholesale Hub,29.4,1866,0.97
+2026-04-17,Brinjal,North City Agro Hub,34.3,1595,1.0
+2026-04-17,Brinjal,Southern Central Market,27.79,2644,0.99
+2026-04-17,Cabbage,Green Valley Mandi,27.25,2584,1.0
+2026-04-17,Cabbage,Metro Wholesale Hub,24.02,1750,0.94
+2026-04-17,Cabbage,North City Agro Hub,28.45,1286,1.0
+2026-04-17,Cabbage,Southern Central Market,24.81,3433,0.96
+2026-04-18,Tomato,Green Valley Mandi,33.13,1628,0.96
+2026-04-18,Tomato,Metro Wholesale Hub,31.7,2517,0.99
+2026-04-18,Tomato,North City Agro Hub,34.47,1153,1.0
+2026-04-18,Tomato,Southern Central Market,34.72,2813,0.93
+2026-04-18,Onion,Green Valley Mandi,38.72,646,1.0
+2026-04-18,Onion,Metro Wholesale Hub,33.86,2877,0.98
+2026-04-18,Onion,North City Agro Hub,37.58,3312,0.99
+2026-04-18,Onion,Southern Central Market,42.03,1721,1.0
+2026-04-18,Potato,Green Valley Mandi,27.05,2189,0.86
+2026-04-18,Potato,Metro Wholesale Hub,32.98,3153,1.0
+2026-04-18,Potato,North City Agro Hub,28.88,1572,1.0
+2026-04-18,Potato,Southern Central Market,31.69,3336,1.0
+2026-04-18,Carrot,Green Valley Mandi,45.79,1918,0.99
+2026-04-18,Carrot,Metro Wholesale Hub,45.95,2022,1.0
+2026-04-18,Carrot,North City Agro Hub,40.58,1788,1.0
+2026-04-18,Carrot,Southern Central Market,40.31,854,1.0
+2026-04-18,Brinjal,Green Valley Mandi,33.79,2621,1.0
+2026-04-18,Brinjal,Metro Wholesale Hub,29.33,1543,0.88
+2026-04-18,Brinjal,North City Agro Hub,36.52,1993,0.88
+2026-04-18,Brinjal,Southern Central Market,30.95,1837,1.0
+2026-04-18,Cabbage,Green Valley Mandi,25.61,3277,1.0
+2026-04-18,Cabbage,Metro Wholesale Hub,29.86,1525,1.0
+2026-04-18,Cabbage,North City Agro Hub,26.37,2738,1.0
+2026-04-18,Cabbage,Southern Central Market,26.77,2907,1.0
+2026-04-19,Tomato,Green Valley Mandi,31.33,1094,1.0
+2026-04-19,Tomato,Metro Wholesale Hub,29.48,3022,0.93
+2026-04-19,Tomato,North City Agro Hub,29.83,965,0.97
+2026-04-19,Tomato,Southern Central Market,32.7,219,1.0
+2026-04-19,Onion,Green Valley Mandi,31.17,576,0.84
+2026-04-19,Onion,Metro Wholesale Hub,38.94,2578,1.0
+2026-04-19,Onion,North City Agro Hub,37.77,3320,1.0
+2026-04-19,Onion,Southern Central Market,41.23,1771,1.0
+2026-04-19,Potato,Green Valley Mandi,32.93,2813,1.0
+2026-04-19,Potato,Metro Wholesale Hub,30.05,3308,1.0
+2026-04-19,Potato,North City Agro Hub,27.6,277,1.0
+2026-04-19,Potato,Southern Central Market,29.05,3205,0.9
+2026-04-19,Carrot,Green Valley Mandi,44.43,1955,0.97
+2026-04-19,Carrot,Metro Wholesale Hub,45.17,3260,1.0
+2026-04-19,Carrot,North City Agro Hub,46.23,1467,1.0
+2026-04-19,Carrot,Southern Central Market,43.53,604,1.0
+2026-04-19,Brinjal,Green Valley Mandi,33.76,2623,1.0
+2026-04-19,Brinjal,Metro Wholesale Hub,33.77,531,1.0
+2026-04-19,Brinjal,North City Agro Hub,38.89,1304,1.0
+2026-04-19,Brinjal,Southern Central Market,36.69,2522,1.0
+2026-04-19,Cabbage,Green Valley Mandi,28.13,1814,1.0
+2026-04-19,Cabbage,Metro Wholesale Hub,22.5,1215,0.99
+2026-04-19,Cabbage,North City Agro Hub,26.27,1020,1.0
+2026-04-19,Cabbage,Southern Central Market,28.54,1279,1.0
+2026-04-20,Tomato,Green Valley Mandi,30.51,2757,0.99
+2026-04-20,Tomato,Metro Wholesale Hub,31.83,1872,0.96
+2026-04-20,Tomato,North City Agro Hub,34.72,2875,1.0
+2026-04-20,Tomato,Southern Central Market,32.06,1124,1.0
+2026-04-20,Onion,Green Valley Mandi,35.04,1222,0.97
+2026-04-20,Onion,Metro Wholesale Hub,41.38,1457,1.0
+2026-04-20,Onion,North City Agro Hub,33.84,1157,1.0
+2026-04-20,Onion,Southern Central Market,35.11,463,1.0
+2026-04-20,Potato,Green Valley Mandi,29.75,2580,1.0
+2026-04-20,Potato,Metro Wholesale Hub,29.92,2906,1.0
+2026-04-20,Potato,North City Agro Hub,24.72,1889,0.97
+2026-04-20,Potato,Southern Central Market,32.62,2064,1.0
+2026-04-20,Carrot,Green Valley Mandi,44.77,3313,1.0
+2026-04-20,Carrot,Metro Wholesale Hub,43.48,1833,1.0
+2026-04-20,Carrot,North City Agro Hub,44.21,2668,1.0
+2026-04-20,Carrot,Southern Central Market,43.13,2614,0.98
+2026-04-20,Brinjal,Green Valley Mandi,33.03,1074,0.95
+2026-04-20,Brinjal,Metro Wholesale Hub,37.47,1413,1.0
+2026-04-20,Brinjal,North City Agro Hub,31.87,2856,1.0
+2026-04-20,Brinjal,Southern Central Market,37.79,2593,1.0
+2026-04-20,Cabbage,Green Valley Mandi,26.93,2233,1.0
+2026-04-20,Cabbage,Metro Wholesale Hub,22.97,3309,0.99
+2026-04-20,Cabbage,North City Agro Hub,24.26,1314,1.0
+2026-04-20,Cabbage,Southern Central Market,27.65,2727,1.0
+2026-04-21,Tomato,Green Valley Mandi,36.66,1475,1.0
+2026-04-21,Tomato,Metro Wholesale Hub,33.74,3420,0.98
+2026-04-21,Tomato,North City Agro Hub,31.35,2424,0.87
+2026-04-21,Tomato,Southern Central Market,35.35,2713,1.0
+2026-04-21,Onion,Green Valley Mandi,37.77,2348,1.0
+2026-04-21,Onion,Metro Wholesale Hub,38.45,865,1.0
+2026-04-21,Onion,North City Agro Hub,35.55,3019,1.0
+2026-04-21,Onion,Southern Central Market,36.87,2939,1.0
+2026-04-21,Potato,Green Valley Mandi,25.07,1140,0.99
+2026-04-21,Potato,Metro Wholesale Hub,36.53,2858,1.0
+2026-04-21,Potato,North City Agro Hub,29.29,2776,1.0
+2026-04-21,Potato,Southern Central Market,30.38,1551,1.0
+2026-04-21,Carrot,Green Valley Mandi,43.4,239,1.0
+2026-04-21,Carrot,Metro Wholesale Hub,46.02,1440,0.9
+2026-04-21,Carrot,North City Agro Hub,46.97,3211,1.0
+2026-04-21,Carrot,Southern Central Market,43.65,2012,0.88
+2026-04-21,Brinjal,Green Valley Mandi,36.29,1447,1.0
+2026-04-21,Brinjal,Metro Wholesale Hub,32.1,274,0.73
+2026-04-21,Brinjal,North City Agro Hub,31.5,2047,1.0
+2026-04-21,Brinjal,Southern Central Market,32.17,1543,0.98
+2026-04-21,Cabbage,Green Valley Mandi,26.84,856,0.95
+2026-04-21,Cabbage,Metro Wholesale Hub,23.27,2414,1.0
+2026-04-21,Cabbage,North City Agro Hub,25.21,1743,1.0
+2026-04-21,Cabbage,Southern Central Market,26.74,1072,1.0
+2026-04-22,Tomato,Green Valley Mandi,36.91,3250,1.0
+2026-04-22,Tomato,Metro Wholesale Hub,38.01,1525,1.0
+2026-04-22,Tomato,North City Agro Hub,34.43,1626,1.0
+2026-04-22,Tomato,Southern Central Market,33.5,823,1.0
+2026-04-22,Onion,Green Valley Mandi,33.84,1181,1.0
+2026-04-22,Onion,Metro Wholesale Hub,39.11,958,1.0
+2026-04-22,Onion,North City Agro Hub,34.95,1770,0.91
+2026-04-22,Onion,Southern Central Market,34.08,1251,1.0
+2026-04-22,Potato,Green Valley Mandi,33.77,683,1.0
+2026-04-22,Potato,Metro Wholesale Hub,29.34,1045,1.0
+2026-04-22,Potato,North City Agro Hub,30.86,2388,1.0
+2026-04-22,Potato,Southern Central Market,31.72,264,1.0
+2026-04-22,Carrot,Green Valley Mandi,44.26,2883,1.0
+2026-04-22,Carrot,Metro Wholesale Hub,44.56,1388,1.0
+2026-04-22,Carrot,North City Agro Hub,49.29,3117,1.0
+2026-04-22,Carrot,Southern Central Market,43.59,549,1.0
+2026-04-22,Brinjal,Green Valley Mandi,33.65,2226,1.0
+2026-04-22,Brinjal,Metro Wholesale Hub,34.55,343,0.85
+2026-04-22,Brinjal,North City Agro Hub,31.85,2335,0.98
+2026-04-22,Brinjal,Southern Central Market,33.44,1611,0.74
+2026-04-22,Cabbage,Green Valley Mandi,30.81,2037,1.0
+2026-04-22,Cabbage,Metro Wholesale Hub,26.03,1730,1.0
+2026-04-22,Cabbage,North City Agro Hub,27.01,1151,1.0
+2026-04-22,Cabbage,Southern Central Market,26.89,1956,0.99
+2026-04-23,Tomato,Green Valley Mandi,33.17,2258,1.0
+2026-04-23,Tomato,Metro Wholesale Hub,32.29,2577,0.94
+2026-04-23,Tomato,North City Agro Hub,26.68,1263,1.0
+2026-04-23,Tomato,Southern Central Market,34.16,2416,1.0
+2026-04-23,Onion,Green Valley Mandi,36.45,3139,0.99
+2026-04-23,Onion,Metro Wholesale Hub,36.16,2987,1.0
+2026-04-23,Onion,North City Agro Hub,32.92,2293,0.81
+2026-04-23,Onion,Southern Central Market,33.5,1341,1.0
+2026-04-23,Potato,Green Valley Mandi,27.55,1302,0.86
+2026-04-23,Potato,Metro Wholesale Hub,28.55,3349,1.0
+2026-04-23,Potato,North City Agro Hub,30.62,2329,1.0
+2026-04-23,Potato,Southern Central Market,33.45,2136,1.0
+2026-04-23,Carrot,Green Valley Mandi,45.48,1451,1.0
+2026-04-23,Carrot,Metro Wholesale Hub,47.51,3140,0.94
+2026-04-23,Carrot,North City Agro Hub,47.91,1527,1.0
+2026-04-23,Carrot,Southern Central Market,44.28,1312,1.0
+2026-04-23,Brinjal,Green Valley Mandi,37.06,367,1.0
+2026-04-23,Brinjal,Metro Wholesale Hub,32.82,2007,0.96
+2026-04-23,Brinjal,North City Agro Hub,33.73,1373,0.94
+2026-04-23,Brinjal,Southern Central Market,34.76,621,1.0
+2026-04-23,Cabbage,Green Valley Mandi,25.03,1067,1.0
+2026-04-23,Cabbage,Metro Wholesale Hub,26.52,1332,0.87
+2026-04-23,Cabbage,North City Agro Hub,25.22,263,0.93
+2026-04-23,Cabbage,Southern Central Market,25.1,344,1.0
+2026-04-24,Tomato,Green Valley Mandi,35.72,2885,1.0
+2026-04-24,Tomato,Metro Wholesale Hub,29.11,2632,1.0
+2026-04-24,Tomato,North City Agro Hub,30.15,3181,1.0
+2026-04-24,Tomato,Southern Central Market,33.8,3297,1.0
+2026-04-24,Onion,Green Valley Mandi,34.63,1659,1.0
+2026-04-24,Onion,Metro Wholesale Hub,36.31,2647,1.0
+2026-04-24,Onion,North City Agro Hub,32.81,2164,0.91
+2026-04-24,Onion,Southern Central Market,34.03,2494,1.0
+2026-04-24,Potato,Green Valley Mandi,29.51,1144,1.0
+2026-04-24,Potato,Metro Wholesale Hub,28.64,271,1.0
+2026-04-24,Potato,North City Agro Hub,29.33,1261,0.74
+2026-04-24,Potato,Southern Central Market,27.94,2418,0.99
+2026-04-24,Carrot,Green Valley Mandi,45.15,2146,1.0
+2026-04-24,Carrot,Metro Wholesale Hub,43.14,734,0.95
+2026-04-24,Carrot,North City Agro Hub,42.74,1914,0.96
+2026-04-24,Carrot,Southern Central Market,46.36,845,1.0
+2026-04-24,Brinjal,Green Valley Mandi,37.5,2048,1.0
+2026-04-24,Brinjal,Metro Wholesale Hub,32.59,329,0.95
+2026-04-24,Brinjal,North City Agro Hub,37.43,356,1.0
+2026-04-24,Brinjal,Southern Central Market,36.53,2782,1.0
+2026-04-24,Cabbage,Green Valley Mandi,31.38,1480,1.0
+2026-04-24,Cabbage,Metro Wholesale Hub,25.91,2113,0.98
+2026-04-24,Cabbage,North City Agro Hub,21.57,1877,1.0
+2026-04-24,Cabbage,Southern Central Market,27.29,1686,1.0
+2026-04-25,Tomato,Green Valley Mandi,30.35,1464,0.94
+2026-04-25,Tomato,Metro Wholesale Hub,27.71,2993,0.88
+2026-04-25,Tomato,North City Agro Hub,36.64,962,0.94
+2026-04-25,Tomato,Southern Central Market,33.39,2869,1.0
+2026-04-25,Onion,Green Valley Mandi,35.16,2561,1.0
+2026-04-25,Onion,Metro Wholesale Hub,35.41,769,1.0
+2026-04-25,Onion,North City Agro Hub,36.83,1363,1.0
+2026-04-25,Onion,Southern Central Market,33.51,3036,1.0
+2026-04-25,Potato,Green Valley Mandi,26.74,1786,0.98
+2026-04-25,Potato,Metro Wholesale Hub,25.09,1097,1.0
+2026-04-25,Potato,North City Agro Hub,30.17,2741,1.0
+2026-04-25,Potato,Southern Central Market,33.33,2628,1.0
+2026-04-25,Carrot,Green Valley Mandi,43.59,814,1.0
+2026-04-25,Carrot,Metro Wholesale Hub,44.33,2783,1.0
+2026-04-25,Carrot,North City Agro Hub,46.39,2465,1.0
+2026-04-25,Carrot,Southern Central Market,42.01,2470,1.0
+2026-04-25,Brinjal,Green Valley Mandi,33.2,318,1.0
+2026-04-25,Brinjal,Metro Wholesale Hub,34.35,551,1.0
+2026-04-25,Brinjal,North City Agro Hub,38.78,931,1.0
+2026-04-25,Brinjal,Southern Central Market,32.58,3472,0.96
+2026-04-25,Cabbage,Green Valley Mandi,27.67,3253,1.0
+2026-04-25,Cabbage,Metro Wholesale Hub,28.28,2710,1.0
+2026-04-25,Cabbage,North City Agro Hub,25.05,779,1.0
+2026-04-25,Cabbage,Southern Central Market,30.24,1734,1.0
+2026-04-26,Tomato,Green Valley Mandi,33.33,1517,1.0
+2026-04-26,Tomato,Metro Wholesale Hub,29.05,1496,1.0
+2026-04-26,Tomato,North City Agro Hub,33.84,1989,1.0
+2026-04-26,Tomato,Southern Central Market,32.34,896,1.0
+2026-04-26,Onion,Green Valley Mandi,35.9,1034,1.0
+2026-04-26,Onion,Metro Wholesale Hub,36.05,1073,1.0
+2026-04-26,Onion,North City Agro Hub,43.69,3254,1.0
+2026-04-26,Onion,Southern Central Market,34.27,3270,1.0
+2026-04-26,Potato,Green Valley Mandi,27.33,631,1.0
+2026-04-26,Potato,Metro Wholesale Hub,30.52,2805,1.0
+2026-04-26,Potato,North City Agro Hub,30.74,3455,1.0
+2026-04-26,Potato,Southern Central Market,26.41,2933,1.0
+2026-04-26,Carrot,Green Valley Mandi,46.94,3358,1.0
+2026-04-26,Carrot,Metro Wholesale Hub,46.9,1719,1.0
+2026-04-26,Carrot,North City Agro Hub,41.39,2300,0.89
+2026-04-26,Carrot,Southern Central Market,46.93,854,1.0
+2026-04-26,Brinjal,Green Valley Mandi,38.58,1769,1.0
+2026-04-26,Brinjal,Metro Wholesale Hub,38.76,2382,1.0
+2026-04-26,Brinjal,North City Agro Hub,37.14,736,1.0
+2026-04-26,Brinjal,Southern Central Market,36.96,2876,1.0
+2026-04-26,Cabbage,Green Valley Mandi,29.51,580,1.0
+2026-04-26,Cabbage,Metro Wholesale Hub,29.68,1413,1.0
+2026-04-26,Cabbage,North City Agro Hub,27.18,2331,1.0
+2026-04-26,Cabbage,Southern Central Market,29.6,1788,1.0
+2026-04-27,Tomato,Green Valley Mandi,33.25,1295,1.0
+2026-04-27,Tomato,Metro Wholesale Hub,33.45,1921,1.0
+2026-04-27,Tomato,North City Agro Hub,29.61,3205,1.0
+2026-04-27,Tomato,Southern Central Market,31.59,1905,0.98
+2026-04-27,Onion,Green Valley Mandi,34.88,2177,0.98
+2026-04-27,Onion,Metro Wholesale Hub,40.51,2030,1.0
+2026-04-27,Onion,North City Agro Hub,41.06,1405,0.95
+2026-04-27,Onion,Southern Central Market,38.77,2852,1.0
+2026-04-27,Potato,Green Valley Mandi,27.52,2566,0.98
+2026-04-27,Potato,Metro Wholesale Hub,31.4,530,1.0
+2026-04-27,Potato,North City Agro Hub,31.37,2942,1.0
+2026-04-27,Potato,Southern Central Market,26.42,2042,1.0
+2026-04-27,Carrot,Green Valley Mandi,44.48,2988,1.0
+2026-04-27,Carrot,Metro Wholesale Hub,42.46,3296,1.0
+2026-04-27,Carrot,North City Agro Hub,44.27,297,1.0
+2026-04-27,Carrot,Southern Central Market,40.76,3070,0.96
+2026-04-27,Brinjal,Green Valley Mandi,38.95,1955,1.0
+2026-04-27,Brinjal,Metro Wholesale Hub,34.67,3498,0.99
+2026-04-27,Brinjal,North City Agro Hub,33.34,1760,1.0
+2026-04-27,Brinjal,Southern Central Market,36.92,2672,1.0
+2026-04-27,Cabbage,Green Valley Mandi,24.46,1291,0.97
+2026-04-27,Cabbage,Metro Wholesale Hub,27.18,1652,0.94
+2026-04-27,Cabbage,North City Agro Hub,32.1,1477,1.0
+2026-04-27,Cabbage,Southern Central Market,25.25,1353,1.0
+2026-04-28,Tomato,Green Valley Mandi,35.14,2400,1.0
+2026-04-28,Tomato,Metro Wholesale Hub,34.19,2083,0.97
+2026-04-28,Tomato,North City Agro Hub,40.16,1822,1.0
+2026-04-28,Tomato,Southern Central Market,37.27,561,1.0
+2026-04-28,Onion,Green Valley Mandi,35.54,419,1.0
+2026-04-28,Onion,Metro Wholesale Hub,36.77,814,1.0
+2026-04-28,Onion,North City Agro Hub,40.21,3337,1.0
+2026-04-28,Onion,Southern Central Market,33.45,2190,1.0
+2026-04-28,Potato,Green Valley Mandi,30.45,3072,1.0
+2026-04-28,Potato,Metro Wholesale Hub,24.26,1168,1.0
+2026-04-28,Potato,North City Agro Hub,24.15,1754,0.95
+2026-04-28,Potato,Southern Central Market,28.52,3030,1.0
+2026-04-28,Carrot,Green Valley Mandi,41.64,1433,0.97
+2026-04-28,Carrot,Metro Wholesale Hub,42.49,2203,0.98
+2026-04-28,Carrot,North City Agro Hub,47.77,305,1.0
+2026-04-28,Carrot,Southern Central Market,48.13,2706,1.0
+2026-04-28,Brinjal,Green Valley Mandi,35.83,3261,1.0
+2026-04-28,Brinjal,Metro Wholesale Hub,35.09,246,0.88
+2026-04-28,Brinjal,North City Agro Hub,34.31,784,1.0
+2026-04-28,Brinjal,Southern Central Market,35.74,2418,1.0
+2026-04-28,Cabbage,Green Valley Mandi,23.85,3149,1.0
+2026-04-28,Cabbage,Metro Wholesale Hub,28.31,529,0.97
+2026-04-28,Cabbage,North City Agro Hub,27.78,2721,0.98
+2026-04-28,Cabbage,Southern Central Market,23.66,203,1.0
+2026-04-29,Tomato,Green Valley Mandi,32.56,3182,1.0
+2026-04-29,Tomato,Metro Wholesale Hub,34.73,1774,0.87
+2026-04-29,Tomato,North City Agro Hub,36.74,1938,1.0
+2026-04-29,Tomato,Southern Central Market,30.18,324,0.95
+2026-04-29,Onion,Green Valley Mandi,33.39,688,1.0
+2026-04-29,Onion,Metro Wholesale Hub,40.29,2682,1.0
+2026-04-29,Onion,North City Agro Hub,39.44,3289,1.0
+2026-04-29,Onion,Southern Central Market,38.27,1202,1.0
+2026-04-29,Potato,Green Valley Mandi,28.32,387,0.95
+2026-04-29,Potato,Metro Wholesale Hub,29.15,2037,1.0
+2026-04-29,Potato,North City Agro Hub,28.9,305,1.0
+2026-04-29,Potato,Southern Central Market,32.76,1575,1.0
+2026-04-29,Carrot,Green Valley Mandi,43.05,930,1.0
+2026-04-29,Carrot,Metro Wholesale Hub,43.99,2995,0.94
+2026-04-29,Carrot,North City Agro Hub,43.99,2144,1.0
+2026-04-29,Carrot,Southern Central Market,42.64,754,1.0
+2026-04-29,Brinjal,Green Valley Mandi,35.2,3438,1.0
+2026-04-29,Brinjal,Metro Wholesale Hub,38.16,934,1.0
+2026-04-29,Brinjal,North City Agro Hub,35.21,1254,0.92
+2026-04-29,Brinjal,Southern Central Market,33.69,317,0.99
+2026-04-29,Cabbage,Green Valley Mandi,26.82,511,1.0
+2026-04-29,Cabbage,Metro Wholesale Hub,25.0,2689,1.0
+2026-04-29,Cabbage,North City Agro Hub,27.81,440,1.0
+2026-04-29,Cabbage,Southern Central Market,26.93,2994,1.0
+2026-04-30,Tomato,Green Valley Mandi,37.08,3478,1.0
+2026-04-30,Tomato,Metro Wholesale Hub,34.51,1719,0.98
+2026-04-30,Tomato,North City Agro Hub,33.8,2071,1.0
+2026-04-30,Tomato,Southern Central Market,31.77,1748,1.0
+2026-04-30,Onion,Green Valley Mandi,36.55,2262,1.0
+2026-04-30,Onion,Metro Wholesale Hub,38.68,1913,1.0
+2026-04-30,Onion,North City Agro Hub,36.2,3132,1.0
+2026-04-30,Onion,Southern Central Market,34.98,375,0.95
+2026-04-30,Potato,Green Valley Mandi,28.04,956,1.0
+2026-04-30,Potato,Metro Wholesale Hub,29.76,2951,1.0
+2026-04-30,Potato,North City Agro Hub,34.29,1765,1.0
+2026-04-30,Potato,Southern Central Market,30.87,614,1.0
+2026-04-30,Carrot,Green Valley Mandi,40.45,1843,0.91
+2026-04-30,Carrot,Metro Wholesale Hub,48.12,661,0.82
+2026-04-30,Carrot,North City Agro Hub,40.92,808,1.0
+2026-04-30,Carrot,Southern Central Market,49.8,2601,1.0
+2026-04-30,Brinjal,Green Valley Mandi,34.17,1480,1.0
+2026-04-30,Brinjal,Metro Wholesale Hub,38.7,1832,1.0
+2026-04-30,Brinjal,North City Agro Hub,34.48,2280,1.0
+2026-04-30,Brinjal,Southern Central Market,34.33,3266,1.0
+2026-04-30,Cabbage,Green Valley Mandi,29.37,864,1.0
+2026-04-30,Cabbage,Metro Wholesale Hub,27.3,767,0.96
+2026-04-30,Cabbage,North City Agro Hub,24.28,726,0.93
+2026-04-30,Cabbage,Southern Central Market,28.52,751,1.0

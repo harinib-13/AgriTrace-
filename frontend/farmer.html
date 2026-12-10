@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farmer Portal — AgriTrace</title>
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/static/css/dashboard.css">
+</head>
+<body>
+
+  <!-- Top Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="/" class="brand-logo">
+        <div class="brand-icon">🌱</div>
+        <div class="brand-text">
+          <span class="brand-title">Agri<span>Trace</span></span>
+          <span class="brand-tagline">Farmer Operations</span>
+        </div>
+      </a>
+
+      <div class="nav-actions">
+        <button class="btn btn-primary btn-sm" onclick="openModal('registerCropModal')">+ Register New Crop</button>
+        <button class="btn btn-secondary btn-sm" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="dashboard-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="user-profile-badge">
+        <div class="user-avatar" id="dashboardUserAvatar">F</div>
+        <div class="user-meta">
+          <div class="user-name" id="dashboardUserName">Ramesh Kumar</div>
+          <div class="user-role-tag" id="dashboardUserRole">CERTIFIED FARMER</div>
+        </div>
+      </div>
+
+      <ul class="sidebar-nav">
+        <li class="sidebar-item active" data-section="dashboard">
+          <a onclick="loadSection('dashboard')"><span class="sidebar-icon">📊</span> Dashboard Overview</a>
+        </li>
+        <li class="sidebar-item" data-section="my-crops">
+          <a onclick="loadSection('my-crops')"><span class="sidebar-icon">🌾</span> My Crops</a>
+        </li>
+        <li class="sidebar-item" data-section="shop-requests">
+          <a onclick="loadSection('shop-requests')"><span class="sidebar-icon">🏪</span> Shop Requests</a>
+        </li>
+        <li class="sidebar-item">
+          <a onclick="openModal('registerCropModal')"><span class="sidebar-icon">➕</span> Register New Crop</a>
+        </li>
+        <li class="sidebar-item">
+          <a onclick="openModal('registerFarmModal')"><span class="sidebar-icon">🏡</span> Add Farm Plot</a>
+        </li>
+        <li class="sidebar-item">
+          <a href="/public-trace.html" target="_blank"><span class="sidebar-icon">🔍</span> Public Trace Portal</a>
+        </li>
+      </ul>
+
+      <div class="sidebar-footer">
+        <button class="btn btn-outline btn-sm" style="width:100%;" onclick="logout()">Sign Out</button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+      
+      <!-- Section: Dashboard Overview -->
+      <section id="section-dashboard" class="content-section">
+        <div class="dashboard-header">
+          <div>
+            <h1>Farmer Production Dashboard</h1>
+            <p>Track registered harvest batches, monitor retail shop requisitions, and observe driver pickups.</p>
+          </div>
+          <button class="btn btn-primary" onclick="openModal('registerCropModal')">+ Register Crop</button>
+        </div>
+
+        <!-- 5 KPI Cards -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon green">🌾</div>
+            <div class="stat-info">
+              <h3 id="farmerStatRegisteredCrops">-</h3>
+              <p>Registered Crops</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon amber">⏳</div>
+            <div class="stat-info">
+              <h3 id="farmerStatPendingRequests">-</h3>
+              <p>Pending Shop Requests</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon green">✓</div>
+            <div class="stat-info">
+              <h3 id="farmerStatAcceptedQty">-</h3>
+              <p>Accepted Quantity</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon blue">⚖️</div>
+            <div class="stat-info">
+              <h3 id="farmerStatRemainingQty">-</h3>
+              <p>Remaining on Farm</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon purple">📦</div>
+            <div class="stat-info">
+              <h3 id="farmerStatDeliveredCount">-</h3>
+              <p>Delivered to Shops</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Registered Crops Table -->
+        <div class="panel">
+          <div class="panel-header">
+            <div class="panel-title">My Harvest Batches & Status</div>
+            <button class="btn btn-outline btn-sm" onclick="loadFarmerCrops()">↻ Refresh</button>
+          </div>
+          <div class="table-responsive">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Crop ID</th>
+                  <th>Crop & Variety</th>
+                  <th>Original Qty</th>
+                  <th>Remaining</th>
+                  <th>Harvest Date</th>
+                  <th>Status</th>
+                  <th>Audit Trace</th>
+                </tr>
+              </thead>
+              <tbody id="farmerCropsTable">
+                <tr><td colspan="7">Loading registered crops...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: My Crops -->
+      <section id="section-my-crops" class="content-section" style="display:none;">
+        <div class="dashboard-header">
+          <div>
+            <h1>My Agricultural Produce</h1>
+            <p>Full history of harvested and active crops registered on the national ledger.</p>
+          </div>
+          <button class="btn btn-primary" onclick="openModal('registerCropModal')">+ Register New Crop</button>
+        </div>
+        <div class="panel">
+          <div class="panel-header">
+            <div class="panel-title">All Crop Batches</div>
+            <button class="btn btn-outline btn-sm" onclick="loadFarmerCrops()">↻ Refresh</button>
+          </div>
+          <div class="table-responsive">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Crop ID</th>
+                  <th>Crop & Variety</th>
+                  <th>Original Qty</th>
+                  <th>Remaining</th>
+                  <th>Harvest Date</th>
+                  <th>Status</th>
+                  <th>Audit Trace</th>
+                </tr>
+              </thead>
+              <tbody id="farmerCropsTable2">
+                <tr><td colspan="7">Loading...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Shop Requests -->
+      <section id="section-shop-requests" class="content-section" style="display:none;">
+        <div class="dashboard-header">
+          <div>
+            <h1>Retail Shop Allocations & Requisitions</h1>
+            <p>Real-time status of store orders, quantities accepted across shops, and pending requisitions.</p>
+          </div>
+          <button class="btn btn-outline btn-sm" onclick="loadFarmerCrops()">↻ Refresh Requests</button>
+        </div>
+        <div class="panel">
+          <div class="table-responsive">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Crop ID</th>
+                  <th>Produce</th>
+                  <th>Target Retail Shop</th>
+                  <th>Requested Qty</th>
+                  <th>Accepted Qty</th>
+                  <th>Status</th>
+                  <th>Trace Audit</th>
+                </tr>
+              </thead>
+              <tbody id="farmerShopRequestsTable">
+                <tr><td colspan="7">Loading shop allocations...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Modal: Register Crop -->
+  <div class="modal-overlay" id="registerCropModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 style="font-size:20px; font-weight:800; color:var(--primary-900);">Register Harvested Crop Batch</h3>
+        <button class="modal-close" onclick="closeModal('registerCropModal')">&times;</button>
+      </div>
+
+      <form id="registerCropForm">
+        <div style="background:var(--primary-50); padding:10px 14px; border-radius:8px; margin-bottom:16px; font-size:12px; color:var(--primary-800);">
+          ℹ️ <strong>Crop ID will be automatically generated</strong> by the server (e.g. CROP-2026-####). Nearby eligible shops will be notified automatically based on farm GPS coordinates.
+        </div>
+
+        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:16px;">
+          <div class="form-group">
+            <label class="form-label">Crop Name *</label>
+            <input type="text" id="cropName" class="form-control" placeholder="e.g. Tomato, Onion, Potato, Carrot" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Variety *</label>
+            <input type="text" id="cropVariety" class="form-control" placeholder="e.g. Roma, Red Nashik, Kufri" required>
+          </div>
+        </div>
+
+        <div style="display:grid; grid-template-columns: 2fr 1fr; gap:16px;">
+          <div class="form-group">
+            <label class="form-label">Harvested Quantity *</label>
+            <input type="number" id="cropQuantity" class="form-control" placeholder="e.g. 30" step="0.1" min="0.1" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Unit</label>
+            <select id="cropUnit" class="form-control">
+              <option value="KG">KG</option>
+              <option value="QUINTAL">QUINTAL</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Select Registered Farm Plot *</label>
+          <select id="cropFarmSelect" class="form-control" required>
+            <option value="">Loading farm plots...</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Harvest Date</label>
+          <input type="datetime-local" id="cropHarvestDate" class="form-control">
+        </div>
+
+        <!-- Crop Photo Upload -->
+        <div class="form-group">
+          <label class="form-label">Upload Crop Photo (JPG, PNG, WebP — max 5MB)</label>
+          <div class="dropzone" onclick="document.getElementById('cropPhotoInput').click()">
+            <div>📸 Click to choose or drop crop photo</div>
+            <div id="photoUploadMsg" style="font-size:12px; color:var(--text-muted); margin-top:4px;">Supports high-res field photos</div>
+            <img id="photoPreview" src="" style="display:none;" alt="Preview">
+          </div>
+          <input type="file" id="cropPhotoInput" accept="image/jpeg,image/png,image/webp" style="display:none;">
+        </div>
+
+        <div style="display:flex; justify-content:flex-end; gap:12px; margin-top:24px;">
+          <button type="button" class="btn btn-outline" onclick="closeModal('registerCropModal')">Cancel</button>
+          <button type="submit" id="submitCropBtn" class="btn btn-primary">Register Crop & Broadcast to Shops</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: Register Farm -->
+  <div class="modal-overlay" id="registerFarmModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 style="font-size:20px; font-weight:800; color:var(--primary-900);">Add New Farm Plot</h3>
+        <button class="modal-close" onclick="closeModal('registerFarmModal')">&times;</button>
+      </div>
+
+      <form id="registerFarmForm">
+        <div class="form-group">
+          <label class="form-label">Farm Name *</label>
+          <input type="text" id="newFarmName" class="form-control" placeholder="e.g. Sunrise Organic Orchards" required>
+        </div>
+
+        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:16px;">
+          <div class="form-group">
+            <label class="form-label">Village *</label>
+            <input type="text" id="newFarmVillage" class="form-control" placeholder="e.g. Daund" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">District *</label>
+            <input type="text" id="newFarmDistrict" class="form-control" placeholder="e.g. Pune" required>
+          </div>
+        </div>
+
+        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:16px;">
+          <div class="form-group">
+            <label class="form-label">State</label>
+            <input type="text" id="newFarmState" class="form-control" value="Maharashtra">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Area (Acres)</label>
+            <input type="number" id="newFarmAcres" class="form-control" value="5.0" step="0.1">
+          </div>
+        </div>
+
+        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:16px;">
+          <div class="form-group">
+            <label class="form-label">Latitude</label>
+            <input type="number" id="newFarmLat" class="form-control" value="18.4682" step="0.0001">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Longitude</label>
+            <input type="number" id="newFarmLon" class="form-control" value="74.5824" step="0.0001">
+          </div>
+        </div>
+
+        <div style="display:flex; justify-content:flex-end; gap:12px; margin-top:24px;">
+          <button type="button" class="btn btn-outline" onclick="closeModal('registerFarmModal')">Cancel</button>
+          <button type="submit" class="btn btn-primary">Register Farm</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/auth.js"></script>
+  <script src="/static/js/farmer.js"></script>
+</body>
+</html>

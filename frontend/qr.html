@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Print QR Packaging Label — AgriTrace</title>
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/static/css/trace.css">
+</head>
+<body>
+
+  <div class="no-print" style="background:#ffffff; border-bottom:1px solid #e5e7eb; padding:16px 24px; display:flex; justify-content:space-between; align-items:center;">
+    <div style="font-weight:700; color:var(--primary-900);">
+      🌱 AgriTrace Packaging Sticker Generator
+    </div>
+    <div style="display:flex; gap:12px;">
+      <a href="javascript:history.back()" class="btn btn-outline btn-sm">← Back</a>
+      <button class="btn btn-primary btn-sm" onclick="window.print()">🖨️ Print Label</button>
+    </div>
+  </div>
+
+  <!-- Printable Sticker Container -->
+  <div class="printable-sheet">
+    <div class="sheet-logo">🌱 AgriTrace</div>
+    <div class="sheet-tagline">Verified Farm → Shop Journey</div>
+
+    <img id="printCropPhoto" src="/static/images/default-crop.png" alt="Crop" style="width:120px; height:90px; object-fit:cover; margin:0 auto 12px; border-radius:6px; border:1px solid #ddd;">
+
+    <h2 id="printCropName" style="font-size:20px; font-weight:800; color:#111; margin-bottom:2px;">TOMATO</h2>
+    <div id="printCropVariety" style="font-size:12px; color:#555; margin-bottom:12px;">Roma Hybrid</div>
+
+    <img id="printQRImage" src="" class="sheet-qr" alt="QR Code">
+
+    <table class="sheet-info-table">
+      <tr>
+        <td><strong>Batch ID:</strong></td>
+        <td id="printCropId" style="text-align:right;">CROP-2026-0001</td>
+      </tr>
+      <tr>
+        <td><strong>Weight:</strong></td>
+        <td id="printQuantity" style="text-align:right;">15 KG</td>
+      </tr>
+      <tr>
+        <td><strong>Shop Outlet:</strong></td>
+        <td id="printShopName" style="text-align:right;">Shop A (FC Road)</td>
+      </tr>
+      <tr>
+        <td><strong>Harvest Date:</strong></td>
+        <td id="printHarvestDate" style="text-align:right;">24 Oct 2026</td>
+      </tr>
+    </table>
+
+    <div style="font-size:11px; font-weight:700; color:#1b4332; text-transform:uppercase; letter-spacing:0.5px; border-top:1px solid #111; padding-top:8px;">
+      Scan with any smartphone camera to verify farm origin
+    </div>
+  </div>
+
+  <script src="/static/js/api.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      const params = new URLSearchParams(window.location.search);
+      const cropId = params.get("crop_id") || "CROP-2026-0001";
+      const shopId = params.get("shop_id") || "SHOP-001";
+
+      try {
+        const trace = await API.get(`/api/public/trace/${cropId}/${shopId}`);
+        const p = trace.product;
+
+        document.getElementById("printCropName").textContent = p.crop_name.toUpperCase();
+        document.getElementById("printCropVariety").textContent = p.variety;
+        document.getElementById("printCropId").textContent = p.crop_id;
+        document.getElementById("printQuantity").textContent = `${p.quantity} ${p.unit}`;
+        document.getElementById("printShopName").textContent = trace.shop.shop_name;
+        document.getElementById("printHarvestDate").textContent = trace.harvest.harvest_date;
+        document.getElementById("printQRImage").src = p.qr_image_url;
+        document.getElementById("printCropPhoto").src = p.crop_photo_url || "/static/images/default-crop.png";
+      } catch (err) {
+        console.error(err);
+      }
+    });
+  </script>
+</body>
+</html>

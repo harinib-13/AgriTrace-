@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crop Batch Details & QR — AgriTrace</title>
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/static/css/trace.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="/" class="brand-logo">
+        <div class="brand-icon">🌱</div>
+        <div class="brand-text">
+          <span class="brand-title">Agri<span>Trace</span></span>
+          <span class="brand-tagline">Produce Certificate</span>
+        </div>
+      </a>
+
+      <div class="nav-actions">
+        <a href="javascript:history.back()" class="btn btn-outline btn-sm">← Back to Shop</a>
+        <a href="/public-trace.html" class="btn btn-secondary btn-sm">All Shops</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="container" style="padding: 40px 24px 80px;">
+    
+    <div class="crop-detail-container">
+      <!-- Left: Large Crop Photo & Origin Highlights -->
+      <div>
+        <img id="cropDetailPhoto" src="/static/images/default-crop.png" class="crop-large-photo" alt="Crop Photo">
+        
+        <div style="margin-top:24px; padding:20px; background:var(--bg-page); border-radius:var(--radius-lg); border:1px solid var(--border-subtle);">
+          <h4 style="font-size:16px; margin-bottom:12px;">Origin & Retail Verification</h4>
+          <div style="font-size:14px; display:flex; flex-direction:column; gap:8px;">
+            <div><strong>Farm:</strong> <span id="cropDetailFarm">-</span></div>
+            <div><strong>Farmer:</strong> <span id="cropDetailFarmer">-</span></div>
+            <div><strong>Retail Shop:</strong> <span id="cropDetailShop">-</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Crop Metadata & Real QR Code -->
+      <div>
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <span id="cropDetailStatus"></span>
+          <span style="font-size:13px; font-weight:700; color:var(--text-muted);" id="cropDetailId">CROP-2026-####</span>
+        </div>
+
+        <h1 id="cropDetailName" style="font-size:36px; margin-bottom:4px; color:var(--primary-900);">TOMATO</h1>
+        <div id="cropDetailVariety" style="font-size:16px; font-weight:600; color:var(--primary-600); margin-bottom:20px;">Roma Organic</div>
+
+        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:16px; margin-bottom:24px; padding:16px; background:var(--primary-50); border-radius:var(--radius-md);">
+          <div>
+            <div style="font-size:11px; text-transform:uppercase; color:var(--text-muted);">Allocated Quantity</div>
+            <strong id="cropDetailQuantity" style="font-size:20px; color:var(--primary-800);">-</strong>
+          </div>
+          <div>
+            <div style="font-size:11px; text-transform:uppercase; color:var(--text-muted);">Harvest Date</div>
+            <strong id="cropDetailHarvestDate" style="font-size:16px; color:var(--primary-800);">-</strong>
+          </div>
+        </div>
+
+        <!-- Real Unique QR Code Box -->
+        <div class="crop-qr-box">
+          <div style="font-size:13px; font-weight:700; color:var(--primary-800); margin-bottom:12px;">
+            AUTHENTIC TRACEABILITY QR CODE
+          </div>
+          <img id="cropDetailQRImage" src="" class="crop-qr-img" alt="Batch QR Code">
+          <p style="font-size:12px; color:var(--text-muted); margin-bottom:16px;">
+            Scan with any smartphone camera to open the immutable live supply-chain journey.
+          </p>
+
+          <div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap;">
+            <a id="btnDownloadQR" href="#" class="btn btn-outline btn-sm">📥 Download QR PNG</a>
+            <a id="btnPrintQR" href="#" target="_blank" class="btn btn-secondary btn-sm">🖨️ Print Packaging Sticker</a>
+          </div>
+        </div>
+
+        <a id="btnViewFullTrace" href="#" class="btn btn-primary btn-lg" style="width:100%; text-align:center; margin-top:8px;">
+          View Full Farm-to-Shop Traceability Audit →
+        </a>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom" style="border:none;">
+      <div>AgriTrace National Produce Verification Registry</div>
+      <div>Farm → Shop → Customer</div>
+    </div>
+  </footer>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/public.js"></script>
+</body>
+</html>

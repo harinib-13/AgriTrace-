@@ -1,0 +1,8 @@
+# AgriTrace Data Science Package
+from data_science.cleaning import clean_agricultural_data
+from data_science.feature_engineering import engineer_supply_chain_features
+from data_science.price_analysis import analyze_crop_prices
+from data_science.demand_analysis import analyze_crop_demand
+from data_science.shop_recommendation import recommend_shops_for_crop
+from data_science.anomaly_detection import detect_supply_chain_anomalies
+from data_science.analytics import compute_supply_chain_kpis

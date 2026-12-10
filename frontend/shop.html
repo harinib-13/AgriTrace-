@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Manager Portal — AgriTrace</title>
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/static/css/dashboard.css">
+</head>
+<body>
+
+  <!-- Top Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="/" class="brand-logo">
+        <div class="brand-icon">🏪</div>
+        <div class="brand-text">
+          <span class="brand-title">Agri<span>Trace</span></span>
+          <span class="brand-tagline">Shop Operations</span>
+        </div>
+      </a>
+
+      <div class="nav-actions">
+        <a href="/public-trace.html" target="_blank" class="btn btn-outline btn-sm">Public Shelf ↗</a>
+        <button class="btn btn-secondary btn-sm" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="dashboard-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="user-profile-badge">
+        <div class="user-avatar" id="dashboardUserAvatar">S</div>
+        <div class="user-meta">
+          <div class="user-name" id="dashboardUserName">Shop Manager</div>
+          <div class="user-role-tag" id="dashboardUserRole">SHOP OPERATIONS</div>
+        </div>
+      </div>
+
+      <ul class="sidebar-nav">
+        <li class="sidebar-item active" data-section="dashboard">
+          <a onclick="loadSection('dashboard')"><span class="sidebar-icon">📊</span> Overview</a>
+        </li>
+        <li class="sidebar-item" data-section="crop-requests">
+          <a onclick="loadSection('crop-requests')"><span class="sidebar-icon">📥</span> Crop Requests</a>
+        </li>
+        <li class="sidebar-item" data-section="inventory">
+          <a onclick="loadSection('inventory')"><span class="sidebar-icon">📦</span> Retail Inventory</a>
+        </li>
+        <li class="sidebar-item" data-section="transport">
+          <a onclick="loadSection('transport')"><span class="sidebar-icon">🚚</span> Inbound Transport</a>
+        </li>
+        <li class="sidebar-item" data-section="qr-codes">
+          <a onclick="loadSection('qr-codes')"><span class="sidebar-icon">📱</span> QR Codes</a>
+        </li>
+      </ul>
+
+      <div class="sidebar-footer">
+        <button class="btn btn-outline btn-sm" style="width:100%;" onclick="logout()">Sign Out</button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+      
+      <!-- Section: Overview -->
+      <section id="section-dashboard" class="content-section">
+        <div class="dashboard-header">
+          <div>
+            <h1>Store Requisitions & Inventory</h1>
+            <p>Accept inbound farm harvests, schedule transport couriers, and generate retail QR packaging labels.</p>
+          </div>
+        </div>
+
+        <!-- 5 KPI Cards -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon amber">⏳</div>
+            <div class="stat-info">
+              <h3 id="shopStatPending">-</h3>
+              <p>Pending Requests</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon green">✓</div>
+            <div class="stat-info">
+              <h3 id="shopStatAccepted">-</h3>
+              <p>Accepted Crops</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon blue">🚚</div>
+            <div class="stat-info">
+              <h3 id="shopStatActiveTransport">-</h3>
+              <p>Inbound Deliveries</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon green">📦</div>
+            <div class="stat-info">
+              <h3 id="shopStatDelivered">-</h3>
+              <p>Delivered Batches</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon purple">⚖️</div>
+            <div class="stat-info">
+              <h3 id="shopStatStockKg">-</h3>
+              <p>Active Retail Stock</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Incoming Crop Requests Panel (Quick Glance) -->
+        <div class="panel">
+          <div class="panel-header">
+            <div class="panel-title">Inbound Crop Requisitions (Farm to Shop)</div>
+            <button class="btn btn-outline btn-sm" onclick="loadCropRequests()">↻ Refresh</button>
+          </div>
+          <div class="table-responsive">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Crop ID</th>
+                  <th>Produce</th>
+                  <th>Available Quantity</th>
+                  <th>Farmer & Origin</th>
+                  <th>Status</th>
+                  <th>Accepted Qty</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="shopRequestsTable">
+                <tr><td colspan="7">Loading incoming crop requests...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Retail Inventory Panel (Quick Glance) -->
+        <div class="panel">
+          <div class="panel-header">
+            <div class="panel-title">Current Shelf Inventory (Ready for Consumer Sale)</div>
+          </div>
+          <div class="table-responsive">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Produce</th>
+                  <th>Quantity in Stock</th>
+                  <th>Delivered Date</th>
+                  <th>QR Batch ID</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="shopInventoryTable">
+                <tr><td colspan="5">Loading inventory...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Crop Requests -->
+      <section id="section-crop-requests" class="content-section" style="display:none;">
+        <div class="dashboard-header">
+          <div>
+            <h1>Inbound Crop Requisitions</h1>
+            <p>Review harvested batches allocated to your store. Accept required quantities or decline.</p>
+          </div>
+          <button class="btn btn-outline btn-sm" onclick="loadCropRequests()">↻ Refresh Requests</button>
+        </div>
+        <div class="panel">
+          <div class="table-responsive">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Crop ID</th>
+                  <th>Produce</th>
+                  <th>Available Quantity</th>
+                  <th>Farmer & Origin</th>
+                  <th>Status</th>
+                  <th>Accepted Qty</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="shopRequestsTable2">
+                <tr><td colspan="7">Loading incoming crop requests...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Retail Inventory -->
+      <section id="section-inventory" class="content-section" style="display:none;">
+        <div class="dashboard-header">
+          <div>
+            <h1>Retail Shelf Inventory</h1>
+            <p>Stock currently available in your shop ready for customer purchase and QR traceability scanning.</p>
+          </div>
+          <button class="btn btn-outline btn-sm" onclick="loadInventory()">↻ Refresh Inventory</button>
+        </div>
+        <div class="panel">
+          <div class="table-responsive">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Produce</th>
+                  <th>Quantity in Stock</th>
+                  <th>Delivered Date</th>
+                  <th>QR Batch ID</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="shopInventoryTable2">
+                <tr><td colspan="5">Loading inventory...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Inbound Transport -->
+      <section id="section-transport" class="content-section" style="display:none;">
+        <div class="dashboard-header">
+          <div>
+            <h1>Inbound Cold-Chain Fleet Status</h1>
+            <p>Real-time delivery milestones from regional farm gates to our store docking bay.</p>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="table-responsive">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Transport ID</th>
+                  <th>Crop & Volume</th>
+                  <th>Courier Driver</th>
+                  <th>Origin Farm</th>
+                  <th>Status</th>
+                  <th>Last Checkpoint</th>
+                </tr>
+              </thead>
+              <tbody id="shopTransportTable">
+                <tr><td colspan="6">Loading transports...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: QR Codes -->
+      <section id="section-qr-codes" class="content-section" style="display:none;">
+        <div class="dashboard-header">
+          <div>
+            <h1>Produce Authenticity QR Stickers</h1>
+            <p>Download and print individual packaging stickers for consumer scanning.</p>
+          </div>
+        </div>
+        <div id="shopQRGrid" class="features-grid">
+          Loading QR codes...
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Modal: Accept Crop Quantity (Partial or Full) -->
+  <div class="modal-overlay" id="acceptModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 style="font-size:20px; font-weight:800; color:var(--primary-900);">Accept Crop Order</h3>
+        <button class="modal-close" onclick="closeModal('acceptModal')">&times;</button>
+      </div>
+
+      <form id="acceptCropForm">
+        <div style="background:var(--primary-50); padding:14px; border-radius:8px; margin-bottom:20px; font-size:13px; color:var(--primary-900);">
+          <div>Produce: <strong id="acceptModalCropName" style="font-size:16px;">Tomato</strong></div>
+          <div style="margin-top:4px;">Available Unallocated Balance: <strong id="acceptModalMaxQty">30 KG</strong></div>
+          <div style="font-size:11px; color:var(--text-muted); margin-top:6px;">
+            ⚠️ You can accept a partial quantity (e.g. 15 KG). The server ensures total accepted across all shops cannot exceed the original harvest volume.
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="acceptQuantityInput">Quantity to Accept *</label>
+          <input type="number" id="acceptQuantityInput" class="form-control" placeholder="Enter quantity" step="0.1" min="0.1" required>
+        </div>
+
+        <div style="display:flex; justify-content:flex-end; gap:12px; margin-top:24px;">
+          <button type="button" class="btn btn-outline" onclick="closeModal('acceptModal')">Cancel</button>
+          <button type="submit" id="confirmAcceptBtn" class="btn btn-primary">Confirm Acceptance & Create Transport</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/auth.js"></script>
+  <script src="/static/js/shop.js"></script>
+</body>
+</html>

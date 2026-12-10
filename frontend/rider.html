@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transport Courier Dispatch — AgriTrace</title>
+  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/static/css/dashboard.css">
+</head>
+<body>
+
+  <!-- Top Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="/" class="brand-logo">
+        <div class="brand-icon">🚚</div>
+        <div class="brand-text">
+          <span class="brand-title">Agri<span>Trace</span></span>
+          <span class="brand-tagline">Cold-Chain Logistics</span>
+        </div>
+      </a>
+
+      <div class="nav-actions">
+        <span class="badge badge-fully-accepted">● Driver Online</span>
+        <button class="btn btn-secondary btn-sm" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="dashboard-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="user-profile-badge">
+        <div class="user-avatar" id="dashboardUserAvatar">R</div>
+        <div class="user-meta">
+          <div class="user-name" id="dashboardUserName">Vikram Singh</div>
+          <div class="user-role-tag" id="dashboardUserRole">FLEET COURIER</div>
+        </div>
+      </div>
+
+      <ul class="sidebar-nav">
+        <li class="sidebar-item active">
+          <a><span class="sidebar-icon">🚚</span> Logistics Dispatch</a>
+        </li>
+        <li class="sidebar-item">
+          <a href="/public-trace.html" target="_blank"><span class="sidebar-icon">🔍</span> Public Customer Trace</a>
+        </li>
+      </ul>
+
+      <div class="sidebar-footer">
+        <button class="btn btn-outline btn-sm" style="width:100%;" onclick="logout()">Sign Out</button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+      <div class="dashboard-header">
+        <div>
+          <h1>Regional Courier Dispatch Console</h1>
+          <p>Accept inbound farm pickup broadcasts (First Rider Wins) and progress transport milestones.</p>
+        </div>
+        <button class="btn btn-outline btn-sm" onclick="loadAvailableBroadcasts(); loadMyAssignedDeliveries();">↻ Refresh Routes</button>
+      </div>
+
+      <!-- 3 Metrics Cards -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon amber">📢</div>
+          <div class="stat-info">
+            <h3 id="riderStatAvailable">-</h3>
+            <p>Open Broadcasts</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon blue">🚚</div>
+          <div class="stat-info">
+            <h3 id="riderStatActive">-</h3>
+            <p>Active Deliveries</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon green">✓</div>
+          <div class="stat-info">
+            <h3 id="riderStatCompleted">-</h3>
+            <p>Completed Trips</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section: Open Broadcasts (First Rider Wins) -->
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title">
+            <span>📢 Open Delivery Broadcasts</span>
+            <span style="font-size:12px; font-weight:normal; color:var(--text-muted); margin-left:8px;">(First Rider Wins Concurrency Protected)</span>
+          </div>
+        </div>
+        <div id="availableBroadcastsList">
+          Scanning for broadcasts...
+        </div>
+      </div>
+
+      <!-- Section: My Active & Assigned Deliveries -->
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title">My Assigned Routes & Checkpoint Progressions</div>
+        </div>
+        <div id="myDeliveriesList">
+          Loading assigned deliveries...
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/auth.js"></script>
+  <script src="/static/js/rider.js"></script>
+</body>
+</html>
